@@ -1,0 +1,640 @@
+{
+  "generato_il": "2026-11-29T16:13:26.041Z",
+  "data": "2026-11-29",
+  "edizione": "sera",
+  "id_edizione": "2026-11-29-sera",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "Tra tragedie quotidiane e tensioni politiche, Italia convive con un'inquietudine crescente che investe sicurezza, istituzioni e individui.",
+          "type": "plain"
+        },
+        {
+          "text": "tragedie quotidiane",
+          "type": "deepdive",
+          "detail": "incidenti, atti violenti e lutti improvvisi che segnano la cronaca nera"
+        },
+        {
+          "text": "tensioni politiche",
+          "type": "deepdive",
+          "detail": "disaccordi su bilanci, infrastrutture e ruoli delle istituzioni"
+        },
+        {
+          "text": "convive con un'inquietudine crescente",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il bene comune è fragile come un vetro in una notte tempestosa.",
+      "autore": "Elena Vianello",
+      "approfondimento": "Il dibattito politico si concentra su aspetti tecnici e finanziari, mentre la cronaca nera registra frequenti incidenti stradali e atti di violenza che segnano la vita quotidiana dei cittadini.",
+      "fonti": [
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5sSjVOMlY3djBPMjNDb3Q5cjk1UnBQOXdUNHRFVkkzaVA0TklzNXpYQUtudDQtbHdwbnVETkVHNWpWYy1IRHRmZzZ0aEhkMVBNNGtXaEh6WHpIaFZIVU5Ud1N1LTNKRzFSRHBzd0UtTHVzQWhwa2ZHMlh3?oc=5"
+        },
+        {
+          "nome": "Tgcom24",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPY1Q1Q2p6SlpyREQyamE4QzFqVUVyR3RBX25sQUd6T20zWVFqdHhjWHJ1ejB0WEhWcG4wUGRlaWljTm9udHdKTzYyMTZnLVk2c3Iyd2JvLUtxTlhVUjZIR29PbHZCZFVrSk12OHMyXzNEbUZ6WVczaXp4QXYxTlhGTUhtME82LWR0SzQ1WEg1M19zV0NEdC1IWU0zS19iWEHSAWhBVV95cUxOcDRoVDltbmIyODR2VUJ0clFDRnFyQjlfWm1ScGF4SWJrSDhKRXp4dlBEME12cXJ0dTE0ZmwydDI2SFhqeDZjYjdyeXNfOW00OU9QNjNGNnhyWi0wNFg2SnJBR0didEs3YQ?oc=5"
+        },
+        {
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclo3TnlLckpSQmpNVXV1dE45RGE5YXBqQ1p0WWhfOTJvM2dpSzMxYS12YjBpVldHMmtkODcyWmxuOF9QWDJYc01RZ2F1UmdMMkNEU3p3eVpWendpMXFRNXJZS3RyZWIybWdlQkhXSTNoZ2dYN1oyOXJpUlppekhNUE5YUjhCbW1lUDB2VGg4WXRHRW1yNTNLd3pra0tBR2JpdWgtTVBGdE9ld1RjM2JIVFhQV0dkWjF6bzZBMzA3UWdtQQ?oc=5"
+        },
+        {
+          "nome": "GenovaToday",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TdGMwT2Nua01OcFNqaGQyMUMzaktkclYwZlpreGZyem9qZlhXNFp1dEZKdE5WTTNkWUU3U2pCdnFVdm5BV2RVc2RZTVJXX0ZaV2g4b1JSamV3d3JLeUx1VmllWEdCMHMtdTdTazN3?oc=5"
+        }
+      ],
+      "parola_foto": "storm clouds"
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "Il mondo è in tumulto: ",
+          "type": "plain"
+        },
+        {
+          "text": "Spagna",
+          "type": "name",
+          "detail": "Elezioni in corso con alta affluenza e mobilitazione."
+        },
+        {
+          "text": "Ucraina",
+          "type": "name",
+          "detail": "Guerra in atto con raid e vittorie tattiche."
+        },
+        {
+          "text": "Cop",
+          "type": "name",
+          "detail": "Clima e ambiente con delegati e fallimenti."
+        },
+        {
+          "text": "Cina",
+          "type": "name",
+          "detail": "Pressione militare su Taiwan e tensioni globali."
+        },
+        {
+          "text": "tenta di trovare equilibrio.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il caos è la polvere dalla quale la storia si costruisce.",
+      "autore": "Aldo Montanari",
+      "approfondimento": "Le elezioni spagnole e la guerra in Ucraina evidenziano la polarizzazione globale. Le conferenze climatiche mostrano difficoltà concrete nel trovare accordi.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeFd3RjhGUmF5eHc5VUh5anhFR19Ub3pyNHFISXg1UjRxUnBtdkNxMEdZSlFGUFg1QjVscTVhSURSU0FGc2NQelgybWFERTE1eDQyMmlzSjFaN2xQekUzWHFMWDBKWUxRVlp2eWFjTGMzbWxpa2k0bXZ3SWdTQjl6dDg2V2JVem5ncXU2cndQbUpkVktFbWdJYURxY9IBoAFBVV95cUxQZ3MxZUJnYUs2R2FLOEdpM1ZNdWY5MDdqZlFidHBNczRlVzN5ZWxDVDAzZlhENG5NbFRSY283WjdzLU9YV3JvNHR4TTFBczd2TWxqbmF3Z2w3VXdKakdCZ3FnU2FDTE1RaTdiVy1GU0pCVERKMW1NOUkwUjVHcmk4a0tRREN6ZXRQNDRCUjNNU19TYS1BUTFDSVYzMVoxYXZx?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWdFZnBBX0xuRUJHcDRWN3hwM0hHeEI2MnJTY0FUcVRCam12NFJsVEdsaU0wV0RvY0RrLTh6Zk1zR01QZWFzaGs0eWtFRlZ2Qkxac1drZkRMWURLU1Y3TkQweXhQczV3aXFPTFo5WlMwRDFKeHp4MTVQVW9kUDhtSEdPUE51amQ0?oc=5"
+        },
+        {
+          "nome": "Il Foglio",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQT3pQMXBFeEI0dU1SLURPdEdxcTNKS2UxYXZkRXZUMlBUeldMTzVHRnB2dmRzemVRdVFHNzZEandXRFlzMEJLXzNZSUJvM180d2dUWmkwdVpSOVV2SGtyWGNRRWdOUTQ1cGswTm5IZWhjWmdBZ0U2SUF0NE1vZk1abF8wUXlxQXJtSTdha1ZodVJLWmUwUVV6dFJZdjhHdFRuVlgwVXVZR1h6WDdEYjJxRDZkUHFZU3hwZ0FrWjhBOXdIX2pOWTA1NVhHdnE1Q2M3UDhVSXZVRWE1dEpQRjl0LTBlTkNROUF0YlNKeFM3amZMQm5GLWExVjk0ODhkaHVDWjh2STl2alo?oc=5"
+        }
+      ],
+      "parola_foto": "global protest"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "Le tensioni geopolitiche e l'esplosione tecnologica segnano il presente",
+          "type": "plain"
+        },
+        {
+          "text": "Kiev",
+          "type": "name",
+          "detail": "La capitale ucraina è al centro di una dura guerra contro le forze russe."
+        },
+        {
+          "text": "Trump",
+          "type": "name",
+          "detail": "L'ex presidente USA è coinvolto in scandali finanziari e inalbera un forte antagonismo."
+        },
+        {
+          "text": "IA",
+          "type": "unusual",
+          "detail": "L'intelligenza artificiale sta trasformando vari settori con rapide innovazioni."
+        },
+        {
+          "text": "Theranos",
+          "type": "name",
+          "detail": "L'azienda di Elizabeth Holmes è un caso di frode scientifica."
+        },
+        {
+          "text": "data center",
+          "type": "deepdive",
+          "detail": "Queste strutture sono fondamentali per il calcolo ad alte prestazioni ma consumano molta energia."
+        },
+        {
+          "text": "elettrico",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il progresso è una trappola per chi non ha la prontezza di mente per usarlo.",
+      "autore": "Elio Monteverdi",
+      "approfondimento": "L'uso improprio della tecnologia e il pragmatismo politico rischiano di offuscare la vera scienza e la giustizia.",
+      "fonti": [
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNXzVzUENyZjhLTnVLUWd6VVdjM0NBLWtBaE5BWllPazhIY0FPdXZZcGFJN1NOZGdxUDU4UWNYZTh4VlduSnJmVHZHVlNnVmd6UXpocE1kcmZPY1p1elpySWljYVBwcGcwdnRXTlJ2cjBuZEtJeE1nZ0VhU3FlLXVaRnhTWk4wbTBRNmFUU0hnWHlCQThIa0I1dElmUzNMeXE5NmloOXNjRkNwSWx3WmFGZ1FMeXFwOGdwdzJEUUdn?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQUWthT19HamhYX2ZHTG9NRXkwcWZyaEJtMl9qYWF5dXl6ajJZMFBxTEF6Qi1qakJIN2QyZnMzck9janlKNXBsMGtLLXdDRDB5dGJSdG00YndMWjZ6UGMxeEdyZE1tbWVOMEMyMEZjSEl0SzBFVHlNR0xuNm9yWjB0MllDUUZ6RzhyRnR4NzNTLXdPLUh4a1BKVGJGaW1TYy1Ydjd3SFpOMmRYeEJEMnYyUnNZbjIzWDdac002cC0tbS1ONlhHN0UwcUZtVzdLRS1VYlloaG5JOGhaQUFUeWozMEFlMXdweEQybTNPVlhlRThma0xPU3dZUnFvNWY0MHJVZl9QVElIWEd5OWtqY3VYamJyQW55aU1na2FYcTY4WURNcVg4dnNqWEJKZE5lbDJWdFQ1eGlIcTlkbUFhdDlrTjJ2TEMwcHPSAcwCQVVfeXFMTzdtNWZTRm5vWm1EZ3ptemNIRTY3WDU3TS14REFCLUpDdzJET2xTWnhGR0d4N25YVzlLME84bWc3c3ZDZTRPcGxnRGZVcTR4ZmNCalM4TUNaeFJNbjBiVmprOUQyU0hXUFB0UVRNMzZaSnJ6LTVsU0pYNWRBUlcwTGRmN3JzUXY1VDg3OW01QW5XaTVZV1I3WThhUDBCa0d0YXdpMWtuQnptbzV3U2ptRkxCRHhFQkk4bVFEUkVYVHdvOFppWmRIVjJNZ09BUm9zaUVodVQyWEQxcUVaU3psbzBzOUxHVUJNYkZEemRHUXhlcV9JLWhqVUxKVTdwQlJwbmotV3hLVHEtaXV4TmM2bmlZZE1rV2MwYURVSXVTSnF2dXJMaFZhUTZHb251ck5PYTVXSmZCVWF3cDV2UGw5dmtVMVRVZFdiMW15NUY?oc=5"
+        },
+        {
+          "nome": "Il Post",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZQm9sR1BWdVJndzRwZmRmcVhIRTNLNTlZRXcxQzBLZjRBVEh0dmJtMUR4WXFoY1ZCWFF5NGpOZVpzWGZkNXFFMmRvMWJoYTJUY1F0MjZMUmJmTzlySE44VGFmdlVUcDBvWU81S25jZU4wRnBH?oc=5"
+        },
+        {
+          "nome": "selectra.net",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNGxBOXdWYUs3YXk4LW1ER1Byc0F3Sk9HY2J4SVZwMXVQM3lWMjNaLXZtVWpVZ29YQ1d5RGoxNHNzOXBXV3Y0c3B1czR0R1lTT2xlaGFwXzVTY3ZYLVplaF8zcmNwRWp4MWk5bFpucGdMbUVNX1Azc2YtUEw4VHAwUEtrUjlmOVdOQXV3cFJ1VDdwRWdsd1VHblB3?oc=5"
+        }
+      ],
+      "parola_foto": "technology network"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "MotoGP Valencia: Fernandez vince, Marquez secondo nella sua ultima gara e Aprilia conquista il titolo costruttori storico. ",
+          "type": "plain"
+        },
+        {
+          "text": "Davis",
+          "type": "name",
+          "detail": "La competizione di tennis in cui Sinner spera di vincere l'oro mancante per i Giochi del 2028"
+        },
+        {
+          "text": "e Coppa Italia",
+          "type": "unusual",
+          "detail": "Un termine tecnico per indicare la massima competizione calcistica nazionale"
+        },
+        {
+          "text": "concluse in un weekend di alti e bassi sportivi, tra trionfi e traguardi storici, interrotti da un ricovero. ",
+          "type": "plain"
+        },
+        {
+          "text": "Inter",
+          "type": "name",
+          "detail": "La squadra di calcio che ha battuto il Genoa 4-0"
+        },
+        {
+          "text": "domina il campionato con una vittoria per 4-0 contro il Genoa. ",
+          "type": "plain"
+        },
+        {
+          "text": "In chiusura di stagione",
+          "type": "plain"
+        },
+        {
+          "text": "la scena si sposta a Bologna",
+          "type": "plain"
+        },
+        {
+          "text": "per la finale di Davis",
+          "type": "plain"
+        },
+        {
+          "text": "con Italia e Spagna in campo.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'ultimo respiro di una leggenda non spegne la passione, ma la accende ancora di più.",
+      "autore": "Ettore Bianchi",
+      "approfondimento": "La stagione sportiva si chiude con due eventi di rilievo: il titolo costruttori di Aprilia e la finale di Coppa Italia. La scena si sposta a Bologna per la finale di Davis, con Italia e Spagna in campo.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNGZuSG1NNHJpTW9uQVF4NnM1cWk5Y2dmbDI0ak9uMF84VjRJbnJISHJLSmhkcUxDMW92QUlxQ0xWVTJWNGFpeEFPel9wbmo5ZXU5X3JwWjEzZ1lSYkJfR0lXSXpMaXNPcDVfeFNDbjExT2c0TF9ZdG5RbWdXLTFScWZyYVNVZTFndzNjYlppSzFXWlhOS3BMQVdQcnJBS0RWeU1rM2NOc3BNMUlLQ29qdG11NkZZUdIBuwFBVV95cUxNdE1VM3p5bEtQaGdrRWtVX0ZxYm1jTWhKYmhVZzZ1SVJCMkR0OC05aThqdFZNYVhXQ3M1VHdFV1ZVT3pnQ0tvSzhRMERLV09GSU9idEpRM2dqSFJzZXdBWWVkVG9qdjBrcjlQQmp1UktfZkV6OEViaXNIR0tWWVJoX3NTZDJMYmxrdW43U09BTnJWbDZ5NHg4b1dzWHFBUW9PWmx1OF9sZGZ6NUUtRjBzd0tJWUpJazVmcVl3?oc=5"
+        },
+        {
+          "nome": "La Gazzetta dello Sport",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUVJuLUprOUZOV3Q4ZDJISnp0SHltSnRtUkZJTDA0c2V6TmZHSHJYMVFraWRISzhVdWNJVGtJckJwdG5ybTRPNHk4anI0d3lfY1ZNWFdkYkZaZHJWTThjaWlEaExvZzVwRm9jUFlVQTE1OGQtWHRCTjB2MXpYUzlTaUk2UzZCT3RDUUpvZlZPd21mYWVFRzdURnF3OHdLVVExRGlyLXo4aUVvQ0wx0gGyAUFVX3lxTE9CdV8zOWVGOHFCTUJWaHcyQmZDOWpaS3c3ZTNva2FRMXM4STFaS2RFLXN1WTMyRGR4OFQ1dXJPTi1hVURKT0dPdlZtVUp6cFpZcVVpamlWdXlnMldrcWlJOElld2FyRktrTENaMWhuekFDMXJoYXNwWFZFQkQ5MkpHcDg1STlyTnlwalVsQ3l6Y0pXQXhfT2JRT3RuZFl3VWllYnFGaTdRcDlWQktieTlFaXc?oc=5"
+        },
+        {
+          "nome": "Inter.it",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBzX1BkbXRGR0ZUUm4tb3I0SW5ud0pNX0JqeWR2WUVNMjlqZUhDeF80TERSTlNPaWdiZ2l5ZjYtdm50ME9yYS1MRWdKSEhQa2h0eEllOGNR?oc=5"
+        }
+      ],
+      "parola_foto": "championship trophy"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "L'attualità gossip ",
+          "type": "plain"
+        },
+        {
+          "text": "2025",
+          "type": "date",
+          "detail": "L'anno in cui molte celebrità hanno chiuso le loro relazioni."
+        },
+        {
+          "text": "è dominata da ",
+          "type": "plain"
+        },
+        {
+          "text": "blind items",
+          "type": "unusual",
+          "detail": "Le 'soffiate' sui vip che hanno creato un fenomeno sui social."
+        },
+        {
+          "text": "e ",
+          "type": "plain"
+        },
+        {
+          "text": "social media",
+          "type": "unusual",
+          "detail": "La piattaforma dove le notizie si diffondono più velocemente."
+        },
+        {
+          "text": ".",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'ombra di una celebrità è sempre più grande della sua luce.",
+      "autore": "Elena Vittoria",
+      "approfondimento": "I blind items sono voci anonime che alimentano la curiosità. I social accelerano la notizia fino a renderla fatti.",
+      "fonti": [
+        {
+          "nome": "Vanity Fair Italia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdnV3YmltV0tiSVMxb2xlaGJ6dU1QSzVJSU1uaFNzSUhMX05meXlXV2MyR1dEekF6QWNScEJ1Q0dRdW5RV0prak9qblllNTNrajN2aFhyNTZiOVFuY2JoNThWN0xhdUU2MVo2ZjRLOU9fRkJzV1c3bGppRlA1UzBNX2dQZjNfd1U?oc=5"
+        },
+        {
+          "nome": "GQ Italia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40ek52b3l0NS1LbW1IamxZUzc0TVE2R1h3TldpdjdBcGJTeE1mTjJOVk5JVkhPSmVRM3h4Wm9WOXRvc1pBTENIU2xzMFdOTEJ4ZXJHYXpqSGh2dFVVZnlyeVlidlVPRHlEQW9kVm5DWHlab1dmMVA3MFpfREw?oc=5"
+        },
+        {
+          "nome": "Focus.it",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQb3RMRnIta2JGNUU3VjVyTE1QYXZoYU5lM2ZZalhOOG9Rbm9JYko2dTNFeUJGcjhiVTZxRHNwSHVnQkZyNzBsMWZJUmhkaHRLWnVjRDN1bml3c0kwZ0pZVVZISWdGa2ladllDNjZGNkVQQ3BaVm5jYk9fQXJMNVhpM2UtZFQ1RjA4V0E?oc=5"
+        }
+      ],
+      "parola_foto": "celebrity crowd"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "La sinergia tra moda e design si espande con la Fashion Graduate Italia 2026 e la Milano Design Week",
+          "type": "plain"
+        },
+        {
+          "text": "Fashion Graduate Italia 2026",
+          "type": "plain"
+        },
+        {
+          "text": "Milano Design Week 2026",
+          "type": "plain"
+        },
+        {
+          "text": "sinergia",
+          "type": "unusual",
+          "detail": "Connubio creativo tra due settori apparentemente diversi."
+        }
+      ],
+      "aforisma": "Il vestito è il corpo che parla l'architettura del mondo.",
+      "autore": "Elena Vianello",
+      "approfondimento": "La convergenza tra moda e design ridefinisce i confini creativi, trasformando gli spazi e i corpi in un unico linguaggio estetico.",
+      "fonti": [
+        {
+          "nome": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RlJJelF4ZmVLdjNUU1lmN2FMczdPUnk4ODJPTE9TOF84UC03RS1OU3NZWDZmMy1qaHFuVXh5bDF3UUk0T29Rdk9ldHFYdFRISDVYZkpIbng5NTA?oc=5"
+        },
+        {
+          "nome": "AD Italia",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3pmaHpFeHpjazlvUXc5VXFidFJEcHZZOWRsN1Z1cElXZkJDdmRCOENheVd6OGFRNm1qdU9hNlJ5dU81THVqZzc5Q3NVSzFqQ0F3NWRIeWw1U0lUT19DMGFLNTNMTF9DVC1DMDZFY2xCSUItX2FFVXFGWVVsMVVlZklqa0Fjek0xQV9aOVZSVzlIMHMtWjMtWjM4Zw?oc=5"
+        },
+        {
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGo1Vi1iZmcxTmpkXzZYU0pxc0hRd0FCMFZkaWxGM193QjZqZkRRNG9mTVpyZ0NXeEtQUktocFpwWHQtajg2S2tLNnRnTXJocUxmN3p6dEEtSXhqSzA5bi10S1N5Z2lBQXhuanl3dnpJNm9tRWRUdmRCWEh1c09hRW1aa2xMM000aUZ0U21ZMlk4VTVrVk9OWGZUUTcxbXdJazkzVmdmbVdnY1VzMkRLdmZGQQ?oc=5"
+        },
+        {
+          "nome": "Esquire",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0JaUmNFU2s0ZV9GYzluaEFuQWhRcEYwaGlqTDdTaWRWNmlma0NwWDVvSDcwY21VaWlDNTQ4b2wzelREMW1EdFpvalNHbUcwRVJyeWM1RE1lWkdoYnNDLUZCOWx1MURoTWtpaE9vVU50TVhabjNqTTc0czVzc2ttUkNFRDN3OWFscUE?oc=5"
+        }
+      ],
+      "parola_foto": "fashion architecture"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "L'Italia vince la finale di Coppa Davis contro la Spagna e la politica estera è turbata dall'uccisione di connazionali",
+          "type": "plain"
+        },
+        {
+          "text": "Coppa Davis",
+          "type": "name",
+          "detail": "Trofeo di tennis che mette in palio lo scettro mondiale della disciplina"
+        },
+        {
+          "text": "Lorenzo Musetti",
+          "type": "name",
+          "detail": "Tennista italiano protagonista della vittoria finale"
+        },
+        {
+          "text": "Iran",
+          "type": "name",
+          "detail": "Paese che accusa l'Europa del ruolo di spettatore passivo nel conflitto"
+        },
+        {
+          "text": "Kuwait",
+          "type": "name",
+          "detail": "Luogo in cui sono stati uccisi degli italiani in un attacco"
+        },
+        {
+          "text": "Giorgia Meloni",
+          "type": "name",
+          "detail": "Prima ministra italiana che chiede al mondo di non portare il conflitto nel Mediterraneo"
+        },
+        {
+          "text": "La Cicciolina",
+          "type": "name",
+          "detail": "Ex pornodiva che si candida a sindaco di Roma"
+        }
+      ],
+      "aforisma": "Il successo sportivo e la tragedia politica raramente si fermano alla stessa linea di arrivo.",
+      "autore": "Elena Rossi",
+      "approfondimento": "La vittoria italiana al Davis Cup ha unificato le storie di Musetti e dell'intera nazione, mentre le tensioni internazionali in Kuwait e le ambizioni di La Cicciolina a Roma mostrano una nazione divisa tra gloria e complessità sociale.",
+      "fonti": [
+        {
+          "nome": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdHhDcldYNUFKZnJyUF82cDRWN0xQdHdtMW5TTjRaR0V4RlBzS2JhWmNfZnhuZXRQUTc3bHJha0RWOHExa0R3YTlOekMtWmNEWi1WampVQ09vUXFESkVCV2RQZV9tMHBfTVljWGo1VFZCYWRhVnM2b0lwYjdKYnZ1MnEtdXVfZ01URm1PTTZaNEMtekQ1SnpSWGxTczFFRmQ2WFFQaHZEajd5S3NxSzNkTUt30gG3AUFVX3lxTE9fSXNRRW1FZk9ObV93Q3NtbU8za21KOWNnczRYOF9PMHAtWDdEbkJVaDFURTZzbVZzZWI2UEk2aWFNUzdmOWdSYmh6UzBjY1lWa3RpdmF1TmNrT2toV19aejNySm13LUxiQnhnNnZ3eVI3MHNnb3B4M2NlaDJ0ZlpPSU01RmlOYndjR0lCSzNnNlhYOEtacVFvSTdtd0w1LTk4SndmOTRaZ3VtZDFSOUFrN0NmelBaTQ?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MMmptWE9BMk55aGRxNDRoUDUzNWRGbF9LSjlhalFucGtWR0tBV2FSaGphdmJkY2hURl9PNFJXZFhTR1Zwa3pyQWZGS1ZPUjZwaVhmV1R1cUlidl9fRG5mYm0xcw?oc=5",
+          "paese": "Regno Unito"
+        },
+        {
+          "nome": "The Telegraph",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUUNqZTl2TklMZFlqLTJUYUtRbWhFTEdqWlVONVhuRnA3TS1rcTVsSU1yODRmbl9LWGhUMTFfMlNvM1lJdFdhMEpBOWpjdlZ4QThJc09LVkZ1Q1l2c1VNVjNRVDN0SWV1YjFlTzhpV1ZybHpOQmNidnAxd3IzeUdzYk1uUy1Pbnl2TzQxLXA3bmFidEhaNFYyWmdSOUMxS3d5SlVPMVJ5Q2JBZw?oc=5",
+          "paese": "Regno Unito"
+        },
+        {
+          "nome": "Joyn",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOd1M3NWlUUmltYk1QMTcyVTZPcmFOeFJ5SVpZUlBONFYtb18tQjEtNEhNdHlhNnFKUnhLeEgtQ1A0TGw4Rzh1RlR2RFpOU2dEbFBkYU5IMkFQOTVmZXRqZGdCc0I4QmFnZXh5SC13Nkp0MXFVX2lDS3BNWkphQldMVjF3UUxVWmo3ZkJJazVGOXVkTkx0VjRj?oc=5",
+          "paese": "Germania"
+        }
+      ],
+      "parola_foto": "tennis stadium",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "La cronaca di",
+          "type": "plain"
+        },
+        {
+          "text": "Rai 1",
+          "type": "name",
+          "detail": "La rete televisiva che ha visto cambiamenti invariati e ritiri importanti."
+        },
+        {
+          "text": "ballando",
+          "type": "unusual",
+          "detail": "Un termine onomatopeico che indica il ballo competitivo, ridotto a un verbo in questo contesto."
+        },
+        {
+          "text": "con le stelle",
+          "type": "plain"
+        },
+        {
+          "text": "28 novembre",
+          "type": "date",
+          "detail": "Il giorno specifico in cui si sono registrati i fatti principali."
+        },
+        {
+          "text": "Ornella Muti",
+          "type": "name",
+          "detail": "L'attrice che ha deciso di ritirarsi dal reality show."
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "Fialdini",
+          "type": "name",
+          "detail": "Il personaggio televisivo cancellato da un programma."
+        },
+        {
+          "text": "segnalano",
+          "type": "unusual",
+          "detail": "Un verbo che sintetizza la presa d'atto dei cambiamenti e delle notizie."
+        },
+        {
+          "text": "un mondo",
+          "type": "deepdive",
+          "detail": "L'ambito della cultura e dello spettacolo, che oscilla tra tradizione e improvvisazione."
+        },
+        {
+          "text": "in cui il ricordo",
+          "type": "plain"
+        },
+        {
+          "text": "Mike Love",
+          "type": "name",
+          "detail": "Il leggendario cantante dei Beach Boys, scomparso recentemente."
+        },
+        {
+          "text": "si fonde con",
+          "type": "plain"
+        },
+        {
+          "text": "la realtà",
+          "type": "deepdive",
+          "detail": "La quotidianeità televisiva che alterna momenti di gloria e crisi."
+        }
+      ],
+      "aforisma": "La memoria è il cimitero di chi resta e il tempio di chi parte.",
+      "autore": "Elena Velluto",
+      "approfondimento": "La televisione diurna italiana è un palcoscenico volatile, dove i ritiri e le cancellazioni sono altrettanti spettacoli in sé. Il ricordo di Mike Love e il dramma di Fialdini mostrano che l'attenzione pubblica è un flusso continuo, capace di esaltare un talento e di cancellare un personaggio con la stessa rapidità.",
+      "fonti": [
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOc2o0Y01qQ01BeG1zUWVUY29SaU95cE5GWEJpbWw1WUNDa0hfbGQyaDdfSHg1eW9QSmNzNXZVaVN6MG83X1JKQ2Z5R2I3UlpCd0lVeGhFalZCREY0TmNjby1aa05wYXU5dHFDeVdkLVo5X3d4TmpGbmVNWXRPTExLdUxYR0RMVHBiMjhfSzVDN21URVZ1c2JHRDdZbGxHTXFSS2NvbkdLZW9sSDZNd3BHNjNwTlktX0poUWRkQnFHTW1ZRWtQVURNNUtfUHZyTW1JUTNvZWwxT3RiSU9yckZQRF9qNXPSAeoBQVVfeXFMUHctcTVETlNNdC0zTHhLbnhXUXVaWkpVU0lBWS01UEtkN1gtaTVZVzRDay1yb1FoOWRwTFFiZUQ0Uy1CaE9fdThISXlLQkxUcldmRzJBcXl1Yi14UzdHRTJaajdVRUdIblFIZHJESXJ0SnZfM2RJeWZvQ0RUN0lZc0I4bVVUTTlRZnVKaFJhN3VHVENFaVp6VmdiTUItUTNiTzF2RjFkX0ttUzd1ZjI2V0k0UUZIWk12RWEwMWlNZmkzUEYxZ0ZQZWRaMk5SeFBtUmgtYUxTVzVveTFOT2tCd3BBdUJlbE44MnhB?oc=5"
+        },
+        {
+          "nome": "La Gazzetta dello Sport",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXZrcVdLemhSSnZrUTZZUGFiTS1VcVhRTDNReklBa0RQQ09JVjduZVV6NXhST3B4XzhfMGlONHRaNWN4RnlrLVUtWEQ0aHNzRlpVSVFYa1Mzd1ZtRkVaVzBTTzNGNzNaQ2F3MjVLRHRWSTIwNVNodWpuR3g1ZTNXUlR6OHBnTkY0Q0wtcllUT3FHSERDckhDUWNlS0pLcDlqZkJRQm9oOXNqc25KR0xNNUhfYXl5TTExOUhuMHFWdlJEOWNBaW9fR2dJSUJURG1pZmFFdjBEc3o4YkFXeC1xV2Job9IB0AFBVV95cUxON0JuOGRzUm52YUpMZ1RhWkxFQjNIbDBvY3kySWN3ekRiSEwtVk5oT3lZYnYwYVZNeHI1bndPRy0tSEd1R3ZmZ3I4emxwQTdJS05NZzNVTHkyckZsS2JjVlFKcVBndDBDUE8xLTIzTldOSHBrOXBGbG5fNTN2TTJpcS1GTUwxRWo5eVFibVg1blNjU1FQVWY4X0RKWEs4T1dEWVZHR21SYWtILXR1SWtxRDluRHVIdDNmbkxLa2NmQU1aYWRYclpmU3I3bXp3dTVo?oc=5"
+        },
+        {
+          "nome": "Libero",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMGZPcjgxb1V6ZnNYQXgwUnlmcHAtLUJQM0NJeDhSSmdGa3E4aWRONlJIZEdvWlJ3dWc3S0VpMzJlTUt1YkhYY3lydVVsblpFOFdsNHBHMFU2aHNhdHplM2NFY1JPQjhrOUs4Y1VmLUZaWmgzcWlnWm1VcXlxRHFBVnVneXYwT1hJekhFYmFXRk1aSmdHTERQaTcyaldaRmk3YmZVT2s5b09nVzk1alVTcUxSTkRmdkwxRlZR0gHAAUFVX3lxTFBCXzNSTEJGT1JqOVhuWlVRX09IbUt1MXlTRm1QeUZvVXUzUEN1Vnh3UnVFaXVTWFpHeDcxOF9uTU5JSTQwS1JkXzA0S29KV2hfLUFqVFRYUlNycVc2OUdMUzJfd2xQX0xMZFhlNUJnV2hrSVNBZDV3ZFd3YXYyS0Fqei0xalRFX2NGbGNYcmZaVXJvdmhpdFBrUmY4Y3hTcnhBbDNGOWdKMnM3N2wxclF1NkZHR3ZoWk5iQ0NvNURqQg?oc=5"
+        },
+        {
+          "nome": "Il Messaggero",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMm54Q1h0V2QxOUt5emg4WnA4aFVsWkwweWhwTDdoMktuLURxMTRLMVREbGJTN3E2Rzd2dzduRC1tSWNiazcyT2k2U1NMU2lCeUYwU0Iwd3Zib0hHTWt3WktBV2h2dnNIQU1qN0V6RlpFbWR5SjNjREl4RHh4QldNVjJ5VEdERHdhbnRsanNMWmp3Z0hyMnJXem1MZXJxTGphQkl6dlZrVERpQ2luTWFjbGx1MNIBuAFBVV95cUxPd1RTNnk4REJpR0FjeWlMdmRfNU9hNTZXMnlLdzhlc3FRdldhbWV3WE9Ka2VNc2ktRTdySTVBYlV1eUdjS3F0VnQxSlVPN0hxSmtXNW5xdEpmdFQtVGswWmpKeHpKb3Nqd2pEMmJSWnlhY21fS3c5Sm5ndGt2VThjam1GeTdKNzQwSGpoV0paR2JRQTZSQzVCbFpoUi1MejF1U2lsWmZtUEw0a3VqNzh2NUtDTmgwc05t?oc=5"
+        }
+      ],
+      "parola_foto": "television studio lights"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "Il clima e la sostenibilità ambientale rappresentano la sfida prioritaria",
+          "type": "plain"
+        },
+        {
+          "text": "PAESC",
+          "type": "name",
+          "detail": "Piano d'Azione per l'Energia Sostenibile e il Clima"
+        },
+        {
+          "text": "sostengono le strategie",
+          "type": "plain"
+        },
+        {
+          "text": "Unife",
+          "type": "name",
+          "detail": "Istituto di Scienze applicate dell'Università di Ferrara"
+        },
+        {
+          "text": "per affrontare",
+          "type": "plain"
+        },
+        {
+          "text": "ecocidio",
+          "type": "deepdive",
+          "detail": "Danni irreversibili causati dall'uomo all'ambiente"
+        },
+        {
+          "text": "e adattarsi",
+          "type": "plain"
+        },
+        {
+          "text": "all'ansia",
+          "type": "deepdive",
+          "detail": "Preoccupazione crescente dovuta ai cambiamenti climatici"
+        },
+        {
+          "text": "ambientale",
+          "type": "plain"
+        },
+        {
+          "text": "dei giovani",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'uomo distrugge la casa che deve abitare.",
+      "autore": "Elena Vivaldi",
+      "approfondimento": "Le strategie PAESC e i contributi di Unife dimostrano come l'azione istituzionale e la ricerca scientifica siano cruciali per mitigare l'ecocidio e sostenere i giovani di fronte all'ansia climatica.",
+      "fonti": [
+        {
+          "nome": "Comune di Napoli",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFRLWldBQUVSQVU5MlBiMGJNRHctTlhzM0N0Z1F4ejJnWm9EdlhqQjlMaUphUFlRWTZYaU5NRmUzSU12QzU4aGxYd0hHTGtkV1kzT05UcF9iTGNENFc2dWZKeWRRd1Q3SFJDNGxsMGhYU3hieFlCY3FTN3BBOTlHQ3NLWV9DOUVPazVtUUg4RkNuNExSOGlpZVdLR211eG12bElYb195bHFfdjUybFpvZndWb1pPeVFseDhoX2pPc0RMRThpSHpxWHVCSnFxNHRtS1FlQmtwcnZ0UWZOcG10V2NGNGR0bmFLYnNGQ1BJQzJiVFFGWE55d2VCLTMxNHYtRlE?oc=5"
+        },
+        {
+          "nome": "Università degli studi di Ferrara",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzJHal9FTTU5QmlBRkVEeUNmX2RjRFJ0SlBiMXU0VWV0N21Ob3lxYnFyaGFidkEtSEx4elBnT0NmQ2NpQWZZREtxTHY2NHlNUHVWYzZ1OW44OUlNOGF6bW9KUG5fNDJ5LVNVZi0teUNfUFk1eWMtY2JqWHk5TlFscE1VSWYxUHFId0dkNA?oc=5"
+        },
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNDVNWWFROTVmWnphbjltUHVtWFpzQ1c1U004TXNoZWlDTGhIRFVza3ZqNzJUekdwYXFIQkZ2Mk0wX1hhWm9kRTJhdkF2aHlWWDlWZS1DdjNWRUVwYXA2WE9wc3ZtVnVQT2FRR0FXOEp0TVRYdmU2S05ESVE?oc=5"
+        },
+        {
+          "nome": "ESG360",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbE42YURCRVd6YnFJcFNmTm5ZRmhSaVpzUkV5a2tOcnNZekltY01BTDRTeW5IR1ItalJ0OGMxcl94UHhwbkREOS1Qa3VxdDcyV0hNNWVrVGpPSDB5QWVaVHZ4ZnFOYm92Rk1fM2tiZ0hvR3lTNVg1SlpNZU5idG5lemZpVFJ4MVFWZFhxTzNXZEIzYTRfNzN0T05CNE9WMl9RR1E?oc=5"
+        }
+      ],
+      "parola_foto": "green conference"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Le Borse europee",
+          "type": "plain"
+        },
+        {
+          "text": "Black Friday",
+          "type": "unusual",
+          "detail": "il boom degli acquisti in vendita"
+        },
+        {
+          "text": "La Carta d'Identità Elettronica",
+          "type": "plain"
+        },
+        {
+          "text": "dopo un inizio negativo, rialzano la testa",
+          "type": "plain"
+        },
+        {
+          "text": "Euro 7",
+          "type": "name",
+          "detail": "le nuove normative per le auto"
+        },
+        {
+          "text": "BCE",
+          "type": "name",
+          "detail": "prevede un aumento dei tassi"
+        },
+        {
+          "text": "e un calo dell'export",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il valore non è dato dal prezzo, ma dalla utilità.",
+      "autore": "Elena Vittoria",
+      "approfondimento": "Le Borse registrano una volatile giornata con il Nasdaq che recupera dopo una forte discesa. Intesa Sanpaolo inizia un'offerta lenta su Monte dei Paschi, mentre l'export extra UE cala.",
+      "fonti": [
+        {
+          "nome": "QuiFinanza",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRjh6MldQaGNVVVgwNHpPUkRNa0l0aDBMNmR2THVVMUNNdXVlTjRGcmFlOUZWaW9OSGtpbzhkT3dyNEhDdU00ZENfaExtTjRBRDlvckNVODJwQnQ4WVN3UjloRHFDVG54M0Z2NHNrM1hQYTQ1R1dNWFJkYllrYTUzeWt1UTg?oc=5"
+        },
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZmd3NmFxeDFlSF9qVzVKbS14UTNNV0s2SXlob3YtNjRCZE5BTkxRb3dXSjhLS3RXZXpxZEhMQTVaMi1rSXNGaHlXeXBDV082alNCdm1QQWJaVGVhNEl4TklIc2ZLVEx3bG9BVVBHMVViWWtkRTBJTnc2QXVqWDE2YXNIdw?oc=5"
+        },
+        {
+          "nome": "Eunews",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbGRucGdSZGFaRU5JOTk5NWIxYTIwS25GT2lnWlBaakJQMXhDdDhwblFrMmt4RklWUVp2aUU2N2RiQXF6TkRWZngzY0UtYU5XZ0UtVkpOaU9RTm1MQzNXZVBVMnBXeUhodm9DYlplOGNaSGFfX3VsX3A4UEdPRXVaSlRnWE1wamZjM2NOU01ldHBxZUk?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNdEszcjVqRXlQbG9sRm53RUZZVnR5OE41NGlxeEhvOEUtM2xGa3pkZFRxbTBYdFFEM2sxRm9DRUJuVElWYUttamdBdzZVN2o3UURLUjByQ3F6Z2g5elhGWVRRV1lVRElUTnFfaVpVV3lIYm5lNWZpTDZMYnRqSWw0ODVkU1dzQXAxTjViMW9WaGIwY3AxNDB2ZWZxOHlEblNXQnpteUItWE9PeVNndjJYdDRNVDJfN0xEelhfM3RHUW02TmdQamloVkJYakdLaFBlOWFPT2xvWnNfSG1PTlFPTUk2NC1WR0tuX2lvRlpfdENmcWZWLW4xYmdnT01zZTdPRHRZLUtzZVV6VWFnNG9sWXdFWnVST2FVaUhQbXJBazQyTnUxbUIxSnlKSjYzbkZ5UEg00gG4AkFVX3lxTE40UWljSXlfZTYzSEJyQWFtVmFTSGtzc3hXMXZENTBiZVhBMC01a05YeDZOeWpubElfVXdGUFkxRDJFaVpfLWlsVi1WWm82U3l3S1o1WXh2bWxMTm04V21OeEsxcG53U0J4UmZFVExYcENDSm0tTGtmUHdoeXgzTUl6ejBQQ1prMTNnNVJFdHF4Y09tYlM0c3hERldyR0N1Vkg3dmozUER6cF90QlgxVnAweU9UM2NEaHg3bXM4MGhwYzh5cUszR1ZXejlnUG1LUjJ1MERNcWlGWEMyRE5tZGNoUklFcGQ0blpDZERfYVNsc2N5VVlwa25FbUFOa2NIUUVmcVF6MXg2UUVpV3VtWUVYaDd6RVFsVDQwR3RLRE1NbUpWUV92Zm9PamlqYlpuYmdqRk91TTNlMQ?oc=5"
+        }
+      ],
+      "parola_foto": "stock market",
+      "stale": true,
+      "stale_da": "2026-11-28",
+      "stale_ed": "sera"
+    }
+  },
+  "errori": [
+    {
+      "categoria": "Economia",
+      "errore": "[HTTP 429] The service may be temporarily overloaded, please try again later"
+    }
+  ]
+}
