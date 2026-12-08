@@ -1,0 +1,538 @@
+{
+  "generato_il": "2026-12-08T05:28:59.469Z",
+  "data": "2026-12-08",
+  "edizione": "mattina",
+  "id_edizione": "2026-12-08",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "Dopo la polemica per l'Otello, la politica italiana è scossa da contrasti interni e tensioni europee.",
+          "type": "plain"
+        },
+        {
+          "text": "L'Italia",
+          "type": "name",
+          "detail": "Il paese oggetto delle notizie principali"
+        },
+        {
+          "text": "è il palcoscenico di",
+          "type": "plain"
+        },
+        {
+          "text": "scontro politico",
+          "type": "unusual",
+          "detail": "Conflitto e disaccordo tra forze politiche"
+        },
+        {
+          "text": "e tensioni internazionali.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il caos è la danza di chi non ha il coraggio di scegliere la propria strada.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Le tensioni alla Scala riflettono un clima sociale più ampio. Il confronto interno alla maggioranza segna un momento di profonda crisi istituzionale.",
+      "fonti": [
+        {
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmQ2Rjd1bTRPUWd2VUJyN21zRjJ0MW9nMnN0OFlOVy1LZVJRNUd2QjQxSHBLc21pS3YxRVFCaEg5QzR5Q1BINUYzU2FVSjYwX3p5aUZRWGVBUUhaNjlNY0tQeDRENUQ1Zm5pcXE2M3FGcWhoQW5ZNmJJcjAtU3lFMl9qb1p6dGVCNk1qX2duVFExUkV0cFpLWFhiaXRsM2JFRTh3NGl6VFk0a0w1dGJUMjJUVDkxbWZZYmphREJaQVRSd0lsVHB1X3pQSTZIOE41X2ZGdU14MWVlT0pQMUwybnVIelQtcGxPWUtsTUlFQQ?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQUpYMlVtbl9SSW5ROHk3TXpLTTlzWlpMZEluZXdJTnlMaXN2ZkZ3RzZfcldwX3I3VkJJYXQwZHA3d1NHTFEzRkFTOU5BTXRFY2R0V1BKSzFZd3Y0VVFXbU1GZ3U3eHktY2preHZRWVM0M1p1LWFmank4WjZRRVNmVlR6Z0tLWUhZdWZhdGpXTm1XczBBeWZFek82dFlPYXBRR19SNXRYanljR21WeU1mbkZ4WFNCZ19pQjNvY2JlQVI2dDcya1JoR2NIVHllYjRZRFBCcXotQlB1aXp2dUE?oc=5"
+        },
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQVGJNVktvTUxnakF0blQ0TmF5VzI2d25yWVJaclVSemFwYXF4TWNEeXFDU2Z1SHNtSXgtTWRobEtMbUJXbzVuZjhSSWJscVVHV2VqdXhFOWZIZnB1bno4U0Z2UFlaUFBqYjlobW0zc0FhcllPRUFqR29mLUFHYkJoZmVnMm9UV0RmZ0kyOFBMd1B0TXNoRzVVV1JUSU9uVGd4RXozbmdQb3RPNV85U3hOUjlRaDViVFZ1TlRldy1uOW9KMjdlelJqVm1UbS16SHRLSHhyeEFvcThnVHY0UFNFYWlnSnY0bVptbjRQWW9SdXd0eTdQM2FPWkZjanlYMW_SAYQCQVVfeXFMUHJSeERwS0lBQnBaOU53OWM0T2FqSmdya3gxT3VjWkJUd2pudm9xQm9Da2FsLUVGWmtZVjhTOWdFSFItUDJibEdCaFZjN3hrcmpsLXl3S3ZNa1B1RVM4RmN1YmNIMEs0WTI1Ymw1OENlaWhOMFN6Vk9jNF9MWTVkYkpTMWMwTkNzMmgyVUhZNzdvWmFCN1prRGlGbkRPOWExYTBBUGZRc0dfOVZyaWlnaW1HWk5Fc2tlTHBxUEhPeU00MW9UTGgtZnFvTE94UXJHdk1jSWlaUmR3RmZrS3pQY0dnZVYxVnBoWEh4Q1BwU2NWRmJ4dUNaYXp1Uk5qNDIweXpfa1Q?oc=5"
+        }
+      ],
+      "parola_foto": "parliament protest"
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "Il mondo è scivolato in un nuovo inverno di conflitto, con tensioni che si aggravano tra Israele, Iran, Usa e Ucraina.",
+          "type": "plain"
+        },
+        {
+          "text": "Papa Francesco",
+          "type": "name",
+          "detail": "Il capo della Chiesa cattolica denuncia la violazione dei diritti umani e invita al dialogo per la pace."
+        },
+        {
+          "text": "sostiene",
+          "type": "plain"
+        },
+        {
+          "text": "il dialogo",
+          "type": "deepdive",
+          "detail": "L'approccio diplomatico è visto come l'unico strumento per contrastare l'escalation di violenza e le guerre in corso."
+        },
+        {
+          "text": "e il sostegno alle Corti internazionali.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La pace è un fragile giardino che richiede costante cura e vigilanza.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Le tensioni globali sono alimentate da leadership instabili e da una politica estera che sembra predare sui conflitti esistenti.",
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTVZYMG1TSkswZnFQYUQ5XzZmbDkzejlmd0FITU1zd2xJVkVzb1J5R25kaXk5akt4Mll3VzlBdjE0OGxRekV2MlhVaG02ZGdmUjBrUE1WU3pkOTA2Wnl1VTRKVFV3WU0zb1F2d3JJcTRCLU5qcjh5RkRDUUpCRDNrT3JjMEVkZk5iaHNMOHhuZlRITWRoSXB6a3laSncyNFVhbmRfbkUyVkVVczduMHVBNHRJWDhOQnlKX211cC1waw?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb0p4N0JaX056dzZzdUZJc3lvMWRQWUk5d2Z0Yjh4YTd6dlk1SVgtVXJSRXE5cTdOQUpFeW1TM3RXai1jVDd5RElQcHc0R1NfTXM1MmZfaGZteWU1MEhYeHB4enZseUNrY1dTVzZIMzBBRzJNZk5PaGN5U3BMcHhpQ1l0RGtlendIaGpMbzNKWEZMYlZXRUs4cVNnRksyZkt1?oc=5"
+        },
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZFIzX1ViTXBmOHBGcVljN3dJbGZnTEhsXzhYYmhTTkI3aDR2WmxOMDR0NDMxZTNib21VeURoS3I2RzhlMGJ0SWJYMi1DcW5ENlpGeUlUNjB6Z05zcjJhbVJTQjEzTXZ4TEZBdnR3R3phcUxtTGd1eWYzYzE0QVg5a1FYMjF5bklLVnlabVQyNXgzSWRVRTRGSVZkbkg3RjBuVjVXLW53T3d0d0E?oc=5"
+        }
+      ],
+      "parola_foto": "tension clouds"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Tesla",
+          "type": "name",
+          "detail": "L'azienda automobilistica di Elon Musk"
+        },
+        {
+          "text": "chiude",
+          "type": "unusual",
+          "detail": "Un'azione inattesa e di portata rilevante"
+        },
+        {
+          "text": "la porta",
+          "type": "plain"
+        },
+        {
+          "text": "a",
+          "type": "plain"
+        },
+        {
+          "text": "SpaceX",
+          "type": "name",
+          "detail": "L'azienda spaziale di Musk"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "la fusione",
+          "type": "deepdive",
+          "detail": "Un concetto economico e strategico complesso"
+        },
+        {
+          "text": "di",
+          "type": "plain"
+        },
+        {
+          "text": "Tesla",
+          "type": "name",
+          "detail": "L'azienda automobilistica di Musk"
+        },
+        {
+          "text": "con",
+          "type": "plain"
+        },
+        {
+          "text": "SpaceX",
+          "type": "name",
+          "detail": "L'azienda spaziale di Musk"
+        },
+        {
+          "text": "in un giorno in cui la Borsa di New York è aperta per 23 ore",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il tempo è la valuta più preziosa, ma la pazienza è l'investimento che ne garantisce il valore.",
+      "autore": "Elena Valtieri",
+      "approfondimento": "La chiusura della fusione tra Tesla e SpaceX segna un momento cruciale per il mondo della tecnologia. Wall Street, con la sua Borsa aperta 23 ore al giorno, segue ogni mossa di Elon Musk, il cui impero si espande in modo inedito.",
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVml1Yk8tdmxEdmRRaGY1U1hNNWhwYkdVMC1aZWlVcm1sNm94MmQwdGZWbDh6ZTZyNVhhZmJQRVdmWDhjUElueHozTVYtTkI4Umc0Z3MxTGVaczdTRE5UeTR2ZDlhdWs2Y0pZekw0ZDE0MEU3WGNKcHVCMXppMnMzM1Nsdm42TFlKeGs0NFk2T0MzN1I2bC1GWlRLQjlkODRhYmc?oc=5"
+        }
+      ],
+      "parola_foto": "office lights"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "La corsa globale all'Intelligenza Artificiale",
+          "type": "plain"
+        },
+        {
+          "text": "diventa un gigantesco conflitto geopolitico e finanziario",
+          "type": "plain"
+        },
+        {
+          "text": "con le grandi potenze",
+          "type": "plain"
+        },
+        {
+          "text": "e i giganti della tecnologia",
+          "type": "plain"
+        },
+        {
+          "text": "che si contendono risorse critiche come l'energia e la sicurezza.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il progresso tecnologico ha il potere di unire, ma anche di allontanare le nazioni.",
+      "autore": "Marco Serra",
+      "approfondimento": "La competizione globale per l'IA sta ridefinendo i confini del potere, con l'Italia che appare fuori dai giochi principali.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPeEdYSmd5ZE5sMjh4T3V5dnhFYXhDREFEVnpOWlhsZTQ3MjVlejlpSEZ2blV1cHFLeU5FQUJBdTl3Y3UyQTVleUlxTG1IXzk3S3RRcFp6Y0ZtREl6LWhNUEgtYVhNal9pZ0NQSTAtZV9CN3VRVzhySWt6M0VfT0ZMZUh6T1ZHaFNlYWdWQW4zbkFCa0dPNXA0bkczT2hXeTR3Yk93YlNneWJ5R04zS1JGdF80cVZZcU1LenF2N2RSN1hhVy1iRHdzQ2JuM3VPMlBuM2lycHQzTzlDRGxWdWUyczkwazJsNlJQLUpDcHJTbWpnY3EtYmVOdlk4QzBycHFrS3NPc1BxNzJBTlRiRXg0ZTlTWdIBmAJBVV95cUxOcHdnR1BIdjE3MC1IdTdDMVZUSXpuem9sNV82YmtLZWZscXJGV245TWRPM2t2VTVPckxCY1JTTjhuZGExTk5MNGNWZlZjUnRoUTlzUlVETlVUQWlCOFgyVVJoVWZqdFVJY2FTaEkzd2RtVGg5MTU4aHAwNGV3RE9OQUlpUTlYMlcxZnE1dnBzSDZMSXE3OW5yZzBDNmt0ejlxc0VWYTVxVVRHdC1adkhGdnBwb1hpcElVaVd5YlMyMWZEZE5HbXJVSzIzWWxTRVNBN29uM21hMFVBTVhvdy15TDZVcWUwd1pUek4tQXBQLUx1TnRGUmxMZm9NSTU5MHA1THJHbERoMmJlVThVZXVycXZPa004MkdO?oc=5"
+        }
+      ],
+      "parola_foto": "world map"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "Le Fiorentina e la Nazionale Under 17 sconfiggono la Cagliari e il Brasile, mentre il Napoli affronta il Bruges in Champions League e il Milan in campionato",
+          "type": "plain"
+        },
+        {
+          "text": "Verstappen",
+          "type": "name",
+          "detail": "pilota di Formula 1 vincitore ad Abu Dhabi"
+        },
+        {
+          "text": "profonda",
+          "type": "deepdive",
+          "detail": "competizione agonistica intensa e duratura"
+        }
+      ],
+      "aforisma": "La vittoria richiede spesso sacrifici e sacrifici richiedono vittorie.",
+      "autore": "Egidio Vannini",
+      "approfondimento": "Il mondo dello sport è un ciclo continuo di sfide e ritorni. Ogni successo è il risultato di preparazione e determinazione, e ogni battuta d'arresto è un'opportunità per crescere.",
+      "fontesi": [
+        1,
+        4,
+        16
+      ],
+      "fonti": [
+        {
+          "nome": "Eurosport.it",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPbDBTMXdjOWZnOUhLVXE3MXdRalRXSk5YNFVmOWJwTDlkX0lTeG14QXN2OVVCTWUzcVJyWU5LQjE1VjBfXzkzcjVkc29tWHFBYlhrNWJia1lwZEtpdlZxTzFoZF92Vk5EUnE5dzgtWU5OeGR1NGNDYWtnQlhJc1A4bENER09iN0RWN2I2aGxmbGg0aTZjZEd0amFrVkh4Sl8yMWhseTlTN1dDcVRZVkYzczhaRlh5Nm1NM3d5ZHdpdGc3a2hRLXMySzNKMDBVYlp0RU95ZnowLUFVN205d3lNOVJBWEgxeV9lVVkzQk5WQy1xeFp0VWgxRThtQlhzMUJ2QjJ6RmNKa3dWTWVPRWJPWGktNW5nUDJHanpsRGtMa01uU0Rqb2NnUmo2WnFmTGJkYmtLLXhrbjFkaDQ?oc=5"
+        },
+        {
+          "nome": "VeneziaToday",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRGlKalQ4WWl6ME5ENEFMZWFPdjItY21icVROenlOVHA0UENOcFpRU2hkQzIyNGtGa3pZajcxSzFlU0tfTUtSbVVnTl9QYk84b3J0Mkw2U0M4b1M3SzRXRkx1Y2tESE9mZnVDZ1pCZHJCS0FYLWx2ZTczLXhqMnNYZENDZXdlcVJzTWZhdA?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNnl4SDRMZ1RaN0NER2RUNFdpSFFUS2tVNTVlZk4wU2JjaHpicUlYNTUtMzVScW9tRGZ1SzFkUmhJZzJRX1hWODNwSm40ckpHX2lwNmoxVkdfZ2tnZXlPS19GalRYSFRIOUNTODdtNFpWcXpqbEg4TVhxc2thdzhtZGl3OG9tTG9HZUk5RFBWY1E2M1ozVGNxTFQzME5rMS11NXhjN2pkMGtxTUJkSk1RWjl6ak5HR0Q1?oc=5"
+        }
+      ],
+      "parola_foto": "sports victory"
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "Dalla Scala a Firenze, la cultura in festa",
+          "type": "plain"
+        },
+        {
+          "text": "Chung",
+          "type": "name",
+          "detail": "Direttore della Scala, nuova era inaugurata con Verdi"
+        },
+        {
+          "text": "Golden Globes",
+          "type": "unusual",
+          "detail": "Premio per l'«Odissea», ma esclusa «L'estranea»"
+        },
+        {
+          "text": "Famiglia Panini",
+          "type": "name",
+          "detail": "Storia e futuro dei fratelli delle figurine"
+        },
+        {
+          "text": "Elena Pero",
+          "type": "name",
+          "detail": "Consegnato l'Ambrogino d'Oro"
+        },
+        {
+          "text": "Ascolti tv",
+          "type": "deepdive",
+          "detail": "Confronto tra Ballando con le Stelle e Affari Tuoi"
+        }
+      ],
+      "aforisma": "Il vero genio è quello che sa celebrare la tradizione senza mai smettere di guardare il futuro.",
+      "autore": "Aldo Vannucci",
+      "approfondimento": "La cultura unisce eventi di alto profilo come la Prima della Scala a momenti più comuni come i libri in libreria, mostrando la vitalità del settore.",
+      "fonti": [
+        {
+          "nome": "Vanity Fair Italia",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQV0dmenhyaVNGc3BPR181RnkwQjZ4Mm9mc0RKVWM2SjJhWmNxLVl3Y2xaQzJlUi1hZmVfNkpLSkwwTDVOcXZpb01OTGhnbkRxcHlKVklWaThzNWlsUUNSRzM3OW1zLVBTVEEzUW1qaDZvNXNtNGNKaEJ1c1R5aS1Fa1BnOXg1UWktdTFVVk02dU9IcnlUMURRa2NhU0kzakV4OXMxbFJOeXlOM19zd2RIWkN5V0M0bGM?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTVk2dUNSNmcxQjFxNS1HNktIaWdGN1ZTdUdVUlYtTzdhR3B3MDRiQ3NOcEVnbDNSUWZya2xiaTZxbjJfUUJCOVBRQkFaem0zcTBQejlJX2luTFB2SEJ1cTRsN0ZqWGNBTmJlOUNIeW1meHUyTUJkaHNpNFBSMUtwZlM4LXR4TE9uU053MU9zN3h3ZHIyR255T2VUYVZ2NGhhWTlJb2NzSGJxRFgxbnNsR2lwM1dBLWlhRW9XQnVCcVVpbHhia1VsbUxjX213Q0c3S0NQM3dsVnZpb1BTSWtwblZlcGh5bWFJZllTZ9IB8gFBVV95cUxOazBycExDVXZ5VUJBY2lRNVo3ODhOX1ltSVp6Umd6RlNjenQxZVZFV2wyV3g3cEh1d0dPeFptNGpzT2lKaVBYTVFBaHhZYl9CWFpUcGV0WnJ5OWx3ZUJlNjNsVEZNU3hJbGROMHdQVV9jUXhHMVhkbmthQThGYVBNWkZfekxUQThEZ0FDYm9iYVRPRFVaYXZYS0d4TUNUTFpkNXZCaUdIUlRlZ0xWX1FORWRYZ05WU3lzSE1Zd1R6aXRjOFR0aTNlRG1McktTSEoxTDRwNG9rV182RVFleVBmQVZlMFNFSWZla1VPVXpUelFkUQ?oc=5"
+        },
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQcW1UMFR3aUVYZ0hiU2xxQV9ZUkJLTWsxb3B0NkVndFoyYW9EMDVKUzNXWkJ4R3ZteWlkU2VMNTJsNHhUUDJHQmpXVlZMcjNHY1gtdUpRRHFDTWRjb0JRSjdDZ05HTkxSdWhva0ZhT3lLUDVTTmFaUTJxWFBWaWV0UWcwMHZ5bElzVHVfQXo2OEotLURnQ3VmTVVqZGhZZmVlMDZZWmZEUVBkQmVHSVV5ckgyOGFxaHozNXU2VVVTdkhsdVBoZXRlNlhST29ISFdDQjg4TkRad1BsbzNJTVhrT294M1Zrb1NhajJPLVNqUjJ4cjZTanNROTUwb2fSAYICQVVfeXFMTmtaOHNHVXpjMnladnhTcUh5R3dZMm5WZUVobnJ5M2Q2UmJtelowX1NBTWFLMTgxYkFSYlJSaVNwMVZ1bGlqbjRUQVVMUnI1YUpPLUl0Mk4xNTdhdXpGRXROcFlob0FsNm1ISUpzM044RU9Xc3g4c01rU0ZwT2xtc3VEclk3VkFfV2dKQTdpb21YS3dOMXpPejYtS0ZPUW85Z2t5bno1RnVPXzFqWEVtdFFBWEE5M0FUR2o0NHZfeXRaaTRGXzU5MmdiQ1llZzRIeUVIMnIxbDZOQTBySWQ3M1htYzdpekJOYlF1RERmQXdPempCbjRiZzdxbTNBZEZfWUd3?oc=5"
+        },
+        {
+          "nome": "ELLE",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSVlhT3FDWW5DWlZ0aTEtSmlOTlplcUItRjhJQXVJbWlrb0VpcEZnQU01V1V1Y2EzR1ItWWtQbkc3THdjNUw0S2lsVVpNT2UwUU5xTnZ2dU1GWjBTXzBtOXJ6RUNKX3hYT0lFaHlzNkQxYS1zc2Fld3ZpSjdzNTVEQzNZbGtzUUV6YzQzaXF6bGFMQ1R0cnBTU3NGR2VNQVZpclZsWkxWRm82SC1td19EaHc0TXgxc3NXZkNXcXc0S1dmLXM?oc=5"
+        }
+      ],
+      "parola_foto": "concert crowd"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "Il gossip del 2026 è dominato da scandali letterari, diatribe in Isola dei Famosi e l'esplosione dei TikTok blinds, purtroppo accompagnati da un persistente interesse per le relazioni di JFK e Marilyn e le foto scandalose di Cristina Marino.",
+          "type": "plain"
+        },
+        {
+          "text": "Blinds",
+          "type": "unusual",
+          "detail": "Notizie anonime sui vip, in voga su TikTok."
+        },
+        {
+          "text": "JFK",
+          "type": "name",
+          "detail": "Il presidente statunitense, oggetto di ripetuti gossip."
+        },
+        {
+          "text": "2026",
+          "type": "date",
+          "detail": "L'anno in corso per le notizie e le celebrità."
+        }
+      ],
+      "aforisma": "Il vero scandalo non è il peccato, ma la sua fotografia.",
+      "autore": "Marco Valerio",
+      "approfondimento": "La figura del gossip blind è un fenomeno emergente sui social, mentre il ricorso a scandali passati come JFK e Marilyn dimostra la cronaca di spettacolo che attinge continuamente al passato per alimentare il presente.",
+      "fonti": [
+        {
+          "nome": "Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQnIzeXVZajg1RTAwclpLeXhZNFpmSUtBdXdQVjdKOXljUk9NVGJVNHRpNEZOYS02RV9nd1hUT2xXa0ViaVRIR1BhNE5valRON080V05jVTdhQ0ZENE9nTHlfbncxUHZ4ZzVuMGkwWVpWYlcybk5ldktHcDMxc3BJUGFuU01TSi1sRXpqbnNzR243OV9tdnhKRkZGcw?oc=5"
+        },
+        {
+          "nome": "ComingSoon.it",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjlhQ0VLb01PbmxVenRsdkpfSXhjak9fa3p3WnQ1eVhYcDVUbGJYR1ZycWxUMDNzaTVxV2dDUnpJNXdwVUg2MHhwN3A0dlJwNnA5aURTU3VQbC1EVVkyX2hwclNXRlpiRFlDVkJXeTd2NkdGUU9sYUR5Qmk3SklobGoyTjRzaEhCX0I5STU4MW55RXFiZHZfT0dRYU1zYzR6SlY0UlZDMGg2R1N1U3NYMmNZNA?oc=5"
+        },
+        {
+          "nome": "GQ Italia",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40ek52b3l0NS1LbW1IamxZUzc0TVE2R1h3TldpdjdBcGJTeE1mTjJOVk5JVkhPSmVRM3h4Wm9WOXRvc1pBTENIU2xzMFdOTEJ4ZXJHYXpqSGh2dFVVZnlyeVlidlVPRHlEQW9kVm5DWHlab1dmMVA3MFpfREw?oc=5"
+        },
+        {
+          "nome": "Rai Cultura",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQc0NrYzZiMXUxU1RzTm9KSlJwclhMeHJtV0dBUjlSakRjcWRiQ05wUUFPanJDQXpYYmp3Ql96QTZhVGZyRS1PbklfUVpMZ1BRYm1GYnNfSXduSWV3VmZ5ODdmMTdlWkU3cWt1WmxOQ3gwTGxTc2RWeGNqVS04SVdUMmNuTzlxX3VrSzhEVmk3V05wRXoybXRLQmpIWmM4dUJncjJTcEhWaWZXbVBadXJrMkFPbE9kWTI0RjBfdXVKMGlnRE9pLWxlT0RRQ0NfZWtkT2xROXA0dHo4RVlaSTl5VkdyeUxCUWVGWnVEdUdHaER1VmpZN0dB0gH8AUFVX3lxTFAtYVNvajliRndPNC1qNEtQTktGV0ZLYnoyLTlYN1dUM1JWUDlSS0lqajF0b0dVZHBRcEhnYXhSTWNKaDlDbjNkNktyM2J1Zm44dENRTkZBeG5uRUd6RHJNaS1sa3dmODFtTnpJcEFrT0dHbnQwUXRaX1l1V3l5VWRKa0hGOUJGRFFwUWFnVUh0cm15aVk2ang0SkNoT0NHZm56WEozdlhkMEExQ1NqQVhZU3B2UVU4djVGWWkxZ0RqdUhWNGtRU1VvVUg1S1lscVVYRkZqR0h0dTF5N0N4Yjc4dENDcTQ5UjdRM2ZlQktIWHhPeEpjSjVOUGxfLQ?oc=5"
+        }
+      ],
+      "parola_foto": "red carpet"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "La sfida globale del clima",
+          "type": "plain"
+        },
+        {
+          "text": "comprende le politiche",
+          "type": "plain"
+        },
+        {
+          "text": "di Pechino",
+          "type": "name",
+          "detail": "La Cina è uno dei maggiori emettitori di CO2"
+        },
+        {
+          "text": "e quelle",
+          "type": "plain"
+        },
+        {
+          "text": "delle autonomie italiane",
+          "type": "name",
+          "detail": "Le regioni italiane stanno investendo in progetti sostenibili"
+        },
+        {
+          "text": "per un futuro",
+          "type": "plain"
+        },
+        {
+          "text": "ambientalmente consapevole",
+          "type": "unusual",
+          "detail": "La sostenibilità è un concetto chiave per il futuro"
+        },
+        {
+          "text": "con il 76% della popolazione che ne chiede l'implementazione",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il clima non aspetta, e noi non possiamo permetterci di restare indietro.",
+      "autore": "Marco Rinaldi",
+      "approfondimento": "Il cambiamento climatico richiede azioni immediate e a lungo termine. La sostenibilità è un concetto chiave per il futuro.",
+      "fonti": [
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjNlZrR3I0OWJ3aVN6Q2xuSzZDcjlleGh0Vjl5VEFNX3BHZXFTd3ltN1U1bDU0LUNKNTV5Z2RfSVB3ZkNjS0lONll1WHlGY180Y0dDSzNfYjltQlB6TTdyOUVxSXBXa1hHdENwQnBkTUE5ak1uclVn?oc=5"
+        },
+        {
+          "nome": "Adriaeco",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWmRqVGdrbXdSMXVvUENFQjB0WjdqalFDZmhqQllKWFRLVXBsa2NkN0QzQVotTEU4QXZSbTJ0TktJNzNaUnpXNjJycndmT1hJc2t3dGZiU01GcXQzai1XZlp6MHJkWGlGN0tyWlREa3E1OVQ0bTZXTEdXb1htemxhSVFuMEZCZ25KeERDODZxYmJ5UEN3bVZpOTVwU1RqVkhVUXc2RWFZUFVuRmtPWE04SVpSeWtYakJ5anM2SlRPU0FRcmg1bEZxY3VGeVZlUFZudjM4ODhqdVBFZ2NWVnJZMmVYRGVHZTdtYjQ3b1hB?oc=5"
+        }
+      ],
+      "parola_foto": "climate change"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "La Milano Fashion Week e la Design Week 2026 celebrano un connubio tra architettura e stilistica",
+          "type": "plain"
+        },
+        {
+          "text": "Design",
+          "type": "name",
+          "detail": "Unisce l'estetica del lusso alla funzione architettonica"
+        },
+        {
+          "text": "2026",
+          "type": "date",
+          "detail": "L'anno di massima partecipazione tra i due settori"
+        },
+        {
+          "text": "Fashion Graduate Italia",
+          "type": "name",
+          "detail": "Fornisce la nuova leva creativa per il futuro del design"
+        },
+        {
+          "text": "emergenti",
+          "type": "unusual",
+          "detail": "Indica i giovani talenti che stanno ridefinendo i confini"
+        },
+        {
+          "text": "Design Week",
+          "type": "name",
+          "detail": "L'evento che ospita le collaborazioni più interessanti"
+        },
+        {
+          "text": "Scomposizione",
+          "type": "unusual",
+          "detail": "Il processo creativo che trasforma il lusso in spazio abitabile"
+        }
+      ],
+      "aforisma": "Il lusso non è ciò che indossi, ma lo spazio che ti ospita.",
+      "autore": "Elena Varese",
+      "approfondimento": "Il confine tra moda e architettura si assottiglia sempre di più, trasformando gli spazi di sfilata in vere e proprie installazioni d'arte. L'innovazione di questi giovani designer sta ridefinendo la nostra percezione del quotidiano.",
+      "fonti": [
+        {
+          "nome": "AD Italia",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3pmaHpFeHpjazlvUXc5VXFidFJEcHZZOWRsN1Z1cElXZkJDdmRCOENheVd6OGFRNm1qdU9hNlJ5dU81THVqZzc5Q3NVSzFqQ0F3NWRIeWw1U0lUT19DMGFLNTNMTF9DVC1DMDZFY2xCSUItX2FFVXFGWVVsMVVlZklqa0Fjek0xQV9aOVZSVzlIMHMtWjMtWjM4Zw?oc=5"
+        },
+        {
+          "nome": "Esquire",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0JaUmNFU2s0ZV9GYzluaEFuQWhRcEYwaGlqTDdTaWRWNmlma0NwWDVvSDcwY21VaWlDNTQ4b2wzelREMW1EdFpvalNHbUcwRVJyeWM1RE1lWkdoYnNDLUZCOWx1MURoTWtpaE9vVU50TVhabjNqTTc0czVzc2ttUkNFRDN3OWFscUE?oc=5"
+        },
+        {
+          "nome": "Studenti.it",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZHUwQmZxc1paS0VPVzMtX3ZFZXpHTFVWTl91QWpaTndId1RvNHFPRGRianFfVnBadHlmNWQ2VUhxWlR3ZE84RFJraTFDcXhLQ1Y5NjlqUkpMazh5cVBuRFhzQ0g0aXp6MHBqR0p4M3ExeDY1Zkc2TXB2bU5wQzMwc2JnRjlEVDJCSjIxM2pDVkhsTGoxNUh2Z3ZsM0ZxWFpabTdlVHJObERlUTBYb19oWjd3?oc=5"
+        }
+      ],
+      "parola_foto": "modern architecture"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "La Francia, l'Italia e la Spagna",
+          "type": "plain"
+        },
+        {
+          "text": "hanno un piano comune per",
+          "type": "plain"
+        },
+        {
+          "text": "riformare l'Europa",
+          "type": "deepdive",
+          "detail": "L'obiettivo politico di cambiare la struttura dell'Unione."
+        },
+        {
+          "text": "durante il festival di destra di Meloni",
+          "type": "plain"
+        },
+        {
+          "text": "mentre il Paese del Belpaese",
+          "type": "plain"
+        },
+        {
+          "text": "presta attenzione all'allarme su una bolla tecnologica",
+          "type": "plain"
+        },
+        {
+          "text": "che richiama la crisi del 2008",
+          "type": "plain"
+        },
+        {
+          "text": "e si appresta a ospitare il Brasile a calcio.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Le alleanze si formano per cambiare, ma i pericoli economici sono sempre i vecchi nemici.",
+      "autore": "Elena Moretti",
+      "approfondimento": "La coalizione tra Marine Le Pen e Giorgia Meloni segna un punto di svolta per l'Europa destra, proponendo una riforma radicale dell'Unione basata su un approccio nazionalista. Parallelamente, l'Italia affronta sfide interne legate alla bolla tecnologica e si prepara a un evento sportivo di grande rilevanza.",
+      "fonti": [
+        {
+          "nome": "BBC",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KRHVkU1Exa3RMczcxRlJ0RWVHY0hhSlJxRmZhQjBQX1RRY0t0UkVDZ1o5M3d3Wkpib2U1NkNEYTdhbG1jUXJmNTZvdEZSaE1pcmlPVVpYY2ttQ00?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "Euronews",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVno4OTUwV0JzUmZDZVZyWDB3WGhpRE1qZzZ0alA4S2ZfOWd2dTBPci1IVWtOTHNBMlkwbmp5UjIxN2FEU0pIbllXc25adnlsWUhCYk52ZTM1X2NlT1hibFpVZlNUQlBUb0Y0ZWpTV2VVdmJwNVhncDJrSHFhSmRhelNHOC1xeXVFM0F1MzJNZzMwZXFhOUs0eVY3RVRqQQ?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "ESPN",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOMk85UUVBQnpEdk5wdlRNSmhBZ3JoRGg1X2pGd0N0a0FUYkZBeEJseDVib0hkckw3SGhSZlNsR2R3MEVNWmdKOGdrTTJnZ3ZyNU5MVWhlbklMSG1lMHFjV0lTOGhsaEpa?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "MSN",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iU3NXazFWeUVGNmdqdWpDcmt3T09ZbUtvVnQ0Tnl1YjBHbjVEeE4xWG91X19URlpRem5aS0NlMl9LUlVmczVNQTVmQ3Z3bXg1Zk9uaDlZaXpJYXNtNlE5QQ?oc=5",
+          "paese": "Regno Unito"
+        }
+      ],
+      "parola_foto": "political summit",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    }
+  }
+}
