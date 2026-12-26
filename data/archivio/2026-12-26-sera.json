@@ -1,0 +1,598 @@
+{
+  "generato_il": "2026-12-26T14:05:17.503Z",
+  "data": "2026-12-26",
+  "edizione": "sera",
+  "id_edizione": "2026-12-26-sera",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "Il mondo è segnato da lutti, incidenti e perdite di vite umane, mentre i confini tra professione e privato si assottigliano.",
+          "type": "plain"
+        },
+        {
+          "text": "Il freddo",
+          "type": "unusual",
+          "detail": "Espressione tecnica per indicare le basse temperature e le condizioni climatiche avverse."
+        },
+        {
+          "text": "e il caos",
+          "type": "unusual",
+          "detail": "Condizione di disordine e incertezza tipica delle notizie riportate."
+        },
+        {
+          "text": "infuriano ovunque",
+          "type": "plain"
+        },
+        {
+          "text": "dal lago di St. Moritz",
+          "type": "plain"
+        },
+        {
+          "text": "a Milano",
+          "type": "name",
+          "detail": "Città coinvolta da una violenza in strada e da un caso di manipolazione."
+        },
+        {
+          "text": "e a Termini",
+          "type": "name",
+          "detail": "Stazione di Roma luogo di una rapina e di un tentato omicidio."
+        },
+        {
+          "text": "dove il ghiaccio",
+          "type": "unusual",
+          "detail": "Riferimento al cedimento del lago e alla fragilità delle condizioni esterne."
+        },
+        {
+          "text": "si spacca, i ragazzi aggrediscono e un professionista viola i confini",
+          "type": "plain"
+        },
+        {
+          "text": "senza che le istituzioni possano sempre prevenire il peggio.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La vita è un susseguirsi di fragilità e scelte che definiscono la nostra corsa.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Le notizie raccontano una quotidianità fatta di incidenti, violenze e imprevedibilità. Il clima e l'ambiente giocano un ruolo chiave in molti eventi.",
+      "fonti": [
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUlRreWh2bmFrUjVpRC1qc1pGR2JPY1gwS3lmSWpYZ0tPZ0JCdFQtV1FhR0ZmajJBUnItWVdrQUhjVkNvd3RJMHl0dDNVRmVrVEpxU2dIUmRIbnR5cmhKVmdpYnRMMlo5WldpQmZqS1JNR0NyeE85SW9sdWpTTjMtS1VyZ1R1dUxHZkl6WnpSS0RjTTkwaU0xTFpDQ3duaDJEeHdzZW9fVWRiWGxjcUtVc2JjUEdZel85aks1OHZUU25yLVVQbUEyNmwtYzZPRWVELTVjZ3R3Vk9YZlRTdjA4MFg5TE9LZFF5aloxdmx1ejdkOGk4Z1JXVUczSF8wSjTSAYQCQVVfeXFMT1ZHalI1dzl3T0Z5aXlTcmZZWkphUW40cXB5ZnF5OW1sZWJEbnhUOTVIbTU0djlnWUNJZlZZRGEtY1JDNW5TNzUzZ1ZqdlBCc3BjR0Z0RWxMQjlOY1Z6V3VMUUE4Y19VdGRJSTRMc1RzS083RWFJX29aZTZhYUtybHFHNWlsWFBfZVV3bmRpUjh4alFjX1pmZ1g5N1U2N0U0d05QazZGRzRpenNCb2MxX1VRS3lHQnhnRnpmbzZoNms4cDhoTFVmczNOUkUzNTNGMFlOWWU0TzNfVlliSXpHREsxMFZsSW8xWFNNeFlxS054MnlrSFRqVS1xSkVBbG5pUnZJd08?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5ULXdFVmljZW9GWTJkSG8zaDJkOU5xXy1UUkFtOE1GLUNTcmFpQ2I0eGFtMHJwWGt1Z2Juc1lhM09ETFhqYUIzSWZFWWg2Um53c1dzdDByaUZETkVZSTZhdmJtcllYMWxLNTBDLWhFMzFKdTZsQ2JTTEh6NTkydw?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa283S3Z6X3V3VVJTMWc4LVlwWWZVbmJFUDRYTno0OERRTlAwRC01aFRCNlBrYUhKcUhBaXlWZUt4OU40bHM3MUVCRzdCanhBbUMwMFlxR09KT3JmTHg5Ump1UEVUSkdzWWdrcDJ0dDh6SUI3WW16NXB6T0ZhRk0tNGVscnNpQ3FyWVdBeDYwSEpBWXM0YmdPYVNZakZiRUoyY0U4U2RYMkxTUFp2?oc=5"
+        },
+        {
+          "nome": "MilanoToday",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE92VktsUzBXaUppT0pkbXhrR05pZ00xYnhsVk04WTdMcmZZbDdaTTdmSzc2bVc3NFBsem9iRm9yVkdMbjdvWTUwZUZzQUJldEc1bzFVaHZzU1JuVjJvNGIydHZ2Z2UxYWtFVDJYZmNKRk1DU09yQmc3Uw?oc=5"
+        }
+      ],
+      "parola_foto": "stormy sea"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "Nessuna tregua",
+          "type": "unusual",
+          "detail": "Definisce la situazione di conflitto in Ucraina e le tensioni geopolitiche"
+        },
+        {
+          "text": "hacker",
+          "type": "name",
+          "detail": "Indica gli attori informatici che colpiscono le infrastrutture digitali"
+        },
+        {
+          "text": "sanno",
+          "type": "plain"
+        },
+        {
+          "text": "colpire",
+          "type": "plain"
+        },
+        {
+          "text": "la sopravvivenza",
+          "type": "deepdive",
+          "detail": "Concetto denso che lega le guerre reali a quelle virtuali"
+        },
+        {
+          "text": "in un mondo sempre più instabile",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La guerra non è più solo sul campo di battaglia, ma anche nei codici di sicurezza.",
+      "autore": "Marco Valsalvo",
+      "approfondimento": "Gli attacchi informatici e le tensioni geopolitiche si stanno intrecciando, minacciando le infrastrutture critiche.",
+      "fonti": [
+        {
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNkpra0ZDMHFsX24yd29KR1FyaGJ3NktFQWtKeHZ1bk9SSG5rcEJIY0FodUZoVWVZTnB1ZjduMzlZVnJUa1I3TVVPNTBiSUtEOHZ5bnhaV1FVUGxHa2ZtVFhFbUlIUnB3ejZDNWpkZ3lDMFp0ajBOSVc5V1hSNWFtc04wT3U3VkFhc2pQb25EdmZ3aGxyWDlmaHREUTlsU2tsbHZXWTkzME5Rdw?oc=5"
+        },
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVnZFSkZZb0w4MmhyNjBKZmFzWXlPbko4MWNoUkc0dHJmNGVMRVlmanlTbG5fQXVpeGVDUzNkeXh2ckVKNFA1dFJGSjNNc0FyR3V0VTJ2Z0FGRDRpSjh3a3NlMDBvYkpnRy14azMyajlZSFoxd0RnUE15WVZPaGxMcFpfSTMyQ3BHMGliNmZjZ1dmQ2p0WEE4eF9DOGZhR2g2QTlLdHVULTFWZGkyWW1NdHFsOVJyMFhyVVFOVmxDUnJnWnJpSGdKbFAyNW1CamE2Tl9mZjJQSXJWSG0xS3otbGRITW1rcHJCTGfSAe8BQVVfeXFMT3VsVFpTVkFWSHBKbU1ScldxZzU0ZncyMHhKcWZycFl1bU1MN0piMzJHa01BSGZZRHY3VHJnYlNOdElQeXZBaHEyR3FySUFNUWYteFFVOUxfZjVkVUZhRHgyN1VBaEVrYXJqMU9YUnBORjJOWjg5S0JzNmtwMVVTM0JuMnBLS2RqOWhQbWNlN09Uc0JTMV9pNzBDM1R5UjQ2MzZFdzUzUEw5bEhNMWVobzF3cWZuOWtBUFVFVnNMLWg5YUpROTMzdjVabUQyZjh4RFpkUDNmX1VWemJIeVctMkJ5YmpzSkR4eVhVMWF5bHM?oc=5"
+        }
+      ],
+      "parola_foto": "digital warfare"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "L'Inter spazza via i dubbi in sci con Franzoni terzo, mentre Bonucci rimane in Nazionale e De Bruyne cerca privacy a Napoli",
+          "type": "plain"
+        },
+        {
+          "text": "Lutto nel calcio",
+          "type": "unusual",
+          "detail": "Evento tragico che colpisce il mondo calcistico"
+        },
+        {
+          "text": "LeBron James",
+          "type": "name",
+          "detail": "Leggenda del basket che batte il figlio Bronny"
+        },
+        {
+          "text": "Doping",
+          "type": "deepdive",
+          "detail": "Il caso Munyai e le sue conseguenze"
+        }
+      ],
+      "aforisma": "Vincere la propria storia è la vera sfida.",
+      "autore": "Egidio Moretti",
+      "approfondimento": "Il ciclismo professionistico è un mondo di contraddizioni tra gloria e scandali.",
+      "fonti": [
+        {
+          "nome": "OA Sport",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLVc2SmVlSkc2eVd4LW82bXRTNXM5UFpfQ2ZEcEttYlA0WGdoVl9jdlFUV2syRUloM18wa1JsWmY4STE0YzR4eURHVGdNRlBPcjJnOG1sTjU3Nlh6VjAyUUNwQzl4NDhydXg5d2JhWEVhS1ZrOU5GU0o0eDNLZXduN2VrXzdkZ1RwcS1vZWFXb0NibGRzanVENlpyLVI1YS1EZDF4cmw0d2l1WGtBbEx30gG0AUFVX3lxTE02ZUJDNkpudGtmVnNXWERtQ2Fpc1BvQWZjWUVINEhrbnJIZVRIeTFWYVkxWUh3aGo0SDdWLXZ2ZEhBZ2U0bDMxTXc0UHkyVTJCVGg0OEphV1VyQVlDUzhDQlZMTTNGSmVvcVBBaTFIYV9LZkRScnJTQ1lxSXhIU1Bwbmx1WFZYeTdDUDA5QXViQTUzdDI4c0ZMMWh1cGNEMHZXV2xJZk5hMGk1REJ5dGduVVJoTw?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQ1h2OHllRkFPYy1xdGhfazM0a0NuYmJaQjkyRkxGeDhFZ2wzZlg1RmFMUXlJNVJhNW9yUmlkLWszcy1mTkNoZ3o1eUkzZFpJRkJpOEN4dTlDeGRTaVdVSXdFenQ4MVNWOW50YXFQd0xKOVpzT2l1c1kzcmRyRVhYYXRnLTR2dklkX0d6X0FlZEhSMVI2UmlyR2NR0gGfAUFVX3lxTFAzMGh6T3dHVmV6Nmo2TDF6STZZYmh2aE0waU1Bb2VNMkhHQlVqWFhzdC1LcEp2RXNOMjNzQmxnQXM5RVJlMjJ4VmZvUUVJWkc0blYyTFd5cjdrdGQ2M2Qyb1ZYNEFENTJhcHNyRTBiSzBYV3VkZ25vV2hyOEdYMGdNWjZxRk0xSGNRTm1FeGpkTmVnTDJmMEc0VURPSmtiZw?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNUlRreWh2bmFrUjVpRC1qc1pGR2JPY1gwS3lmSWpYZ0tPZ0JCdFQtV1FhR0ZmajJBUnItWVdrQUhjVkNvd3RJMHl0dDNVRmVrVEpxU2dIUmRIbnR5cmhKVmdpYnRMMlo5WldpQmZqS1JNR0NyeE85SW9sdWpTTjMtS1VyZ1R1dUxHZkl6WnpSS0RjTTkwaU0xTFpDQ3duaDJEeHdzZW9fVWRiWGxjcUtVc2JjUEdZel85aks1OHZUU25yLVVQbUEyNmwtYzZPRWVELTVjZ3R3Vk9YZlRTdjA4MFg5TE9LZFF5aloxdmx1ejdkOGk4Z1JXVUczSF8wSjTSAYQCQVVfeXFMT1ZHalI1dzl3T0Z5aXlTcmZZWkphUW40cXB5ZnF5OW1sZWJEbnhUOTVIbTU0djlnWUNJZlZZRGEtY1JDNW5TNzUzZ1ZqdlBCc3BjR0Z0RWxMQjlOY1Z6V3VMUUE4Y19VdGRJSTRMc1RzS083RWFJX29aZTZhYUtybHFHNWlsWFBfZVV3bmRpUjh4alFjX1pmZ1g5N1U2N0U0d05QazZGRzRpenNCb2MxX1VRS3lHQnhnRnpmbzZoNms4cDhoTFVmczNOUkUzNTNGMFlOWWU0TzNfVlliSXpHREsxMFZsSW8xWFNNeFlxS054MnlrSFRqVS1xSkVBbG5pUnZJd08?oc=5"
+        },
+        {
+          "nome": "Sky Sport",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPakhKZm9CVWVMTU5KN251SFdqREc5bmxlajg5MTlvd3JCOUxIcjAxeTRMSjE3Qzk5T2xDdXVGZm0wSUJnMmRCa3NfVTBfTEdxUWdzTXRtdkstQkdwdEZjMFo3UG1ZNEphNVdtSmh5cElrd0dEQkh3UEZvQkFoVEFldw?oc=5"
+        }
+      ],
+      "parola_foto": "sport stadium crowd"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "Vista la Milano Fashion Week, le vacanze dei vip, il gossip di Halloween e le notizie su Isola dei Famosi, l'universo celebrità è un mondo di stile, scandali e vacanze da sogno.",
+          "type": "plain"
+        },
+        {
+          "text": "Blind items",
+          "type": "unusual",
+          "detail": "Notizie anonime e riservate sui vip"
+        },
+        {
+          "text": "Natale 2026",
+          "type": "date",
+          "detail": "Il prossimo grande evento per i vip"
+        },
+        {
+          "text": "Isola dei Famosi",
+          "type": "name",
+          "detail": "Il programma di reality più seguito"
+        },
+        {
+          "text": "Manuela Arcuri",
+          "type": "name",
+          "detail": "Una celebrità che fa notizia"
+        },
+        {
+          "text": "Venezia 2026",
+          "type": "date",
+          "detail": "La Mostra del Cinema aperta a tutti"
+        }
+      ],
+      "aforisma": "Ogni gossip racconta più di quanto l'immagine pubblica mostri.",
+      "autore": "Francesca Neri",
+      "approfondimento": "Il gossip è un fenomeno sociale che lega il pubblico alle celebrità, creando un'identità condivisa.",
+      "fonti": [
+        {
+          "nome": "Today",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1xdFlJSnhwVUp5bXA4dWdJWFZkd0JWdnh5QUpvTXF1c2ZSQ3JBUTJ4NUtsZnc5MVBNUXZLM1JtT29ZbnlaLTR0SkdkSjVJbnRBQ1RDaUxCb0ZiLVMzOUZIUFI0UkFSUFRFZmoySNIBbEFVX3lxTE1pUTlZN3liQ2ZfT0RRckM0ZlJ2SjF4NWxNLUxsQXBwRnVxbENOVC1kREF4NzJSanFsUVpLM291dHphZUhLX2xuMi1HY2x5ODcyWlcxdTVMbkJZdGJpN1hKcTJSbFNLWUNQUEVEQw?oc=5"
+        },
+        {
+          "nome": "Oggi",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzR5MURfU2VxUEU1bVo4ZzZqS0JDZTBYaWIweHNMdEpDTlNqZzhkNmljUHVOY2FLejJOQkh3cTBUTGQ2MmVrQXMtRXd1X2lhM0hHanJKci1QNW9OT2xWb2lsZ0hDUUZHOHp0ZWhCS0hJeHRRaEhVeVpzRjB2WHdHQ29ZNVZldHRpOWFKY012TnpibUxNNk9Wbk5BUmZRUWRyZThncS00OUhIZTJZWnE0Z09RNjFoQU5SMGRyZEhZNTB3OGZydDlMbHByUV92Xy05U25fMTB6T2d1QWd0eDBpVXhlcFZwUQ?oc=5"
+        },
+        {
+          "nome": "Vanity Fair Italia",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOLVM5ZkN1Vm9MZG84aDBJRklnTVQ1cDJGSjl5dzNXeU5zTFItc3ZsUmtBOGtpcDlwTGY2RVhJR24wRTdTeGxHX2lrYm8wcUllMk5XYjVQN09UWVp0X2NfcjVkTHU2WFF3N0JRZ2J5SHBLRlNiZlZ3RWlldHZDdTA5RFRFZ05NeDVidDM1ZWx3?oc=5"
+        },
+        {
+          "nome": "ComingSoon.it",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOd2hOZm9LdGhBVGVrNlVqQlNsUGo0enhCRGI0SHpBanNEa2VLRVMyaWZFb29iNVRsWmtseWJlZWxNWE1VV04tRXhLNkw1SnByWkVCOUZIdXA5aEswR0RQb2pyclpGeEVpMmNXLVUyWExsd1RqZHRONjBLUUU0R1VBZTBIdzdMZXRsUVRfZ1BuSFVnVHFGN3NwQWZucXRlaU9xZzZlVmVOMmlBaGdCbG1R?oc=5"
+        }
+      ],
+      "parola_foto": "celebrity party"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "La moda e il design si fondono sempre più nelle iniziative educative e professionali di Milano",
+          "type": "plain"
+        },
+        {
+          "text": "Fashion Graduate",
+          "type": "name",
+          "detail": "Il concorso che dà voce ai designer del futuro"
+        },
+        {
+          "text": "2026",
+          "type": "date",
+          "detail": "L'anno chiave delle iniziative selezionate"
+        },
+        {
+          "text": "esplora il lusso di domani",
+          "type": "plain"
+        },
+        {
+          "text": "per celebrare la tradizione e l'innovazione",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il lusso non è solo ciò che indossi, ma come lo crei.",
+      "autore": "Alessia Moretti",
+      "approfondimento": "I progetti di lusso uniscono moda e design per creare esperienze immersive. Le borse di studio e i concorsi preparano i nuovi talenti a questi scenari.",
+      "fonti": [
+        {
+          "nome": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RlJJelF4ZmVLdjNUU1lmN2FMczdPUnk4ODJPTE9TOF84UC03RS1OU3NZWDZmMy1qaHFuVXh5bDF3UUk0T29Rdk9ldHFYdFRISDVYZkpIbng5NTA?oc=5"
+        },
+        {
+          "nome": "L’OFFICIEL Italia",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNV0dLRVFPWVBOYURiTjc3ZHN0ZjNhQ3dLUHRTT2RvWHNzbGItYWdpQ3lsYWJzTlBHbmJBT0cyLUxMVzkxQ19Jd1Q1cGJReUUxbGtoN2dOejJ2U29FRXJFOWtJbU1GMEVENXVxOUx1dzNPakw0RTBlNzMyT09WLXJaYURhNnVVazhmdTNyeVNaY080S1ZrY3lIb3Z3QmxlcndiaVhIQTFVUQ?oc=5"
+        },
+        {
+          "nome": "Harper's BAZAAR",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09nUW44dWVyUEZaNENlZFlDQ3NMM1ZxZ2c5VklGNzVMTjJ5M3dOY2RPSEgzZXR6aVFDNXN2SUNLNjZTZ2FIWHBVSHpTV2NWZlNPZWpDRWlfbU45VjJhRlJrQ3BueDltQ2RBRGJ4ZDNKRi1lRTVJdlVCTHdxZTZMV1dNbVJpTENUdUVGTFRqZFFDRkdpNWk0?oc=5"
+        },
+        {
+          "nome": "ELLE",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lZU5SeUx3Umx5OWtURURuVlY4VWh5RzMtamMwRkY3SV9iemN3SExTOHN2YUJBVkRVR216djA5YTZ2cDM5QlhleVFZOUFPaHpNanBrZmtLSndybjBId2x0WlpFWk00S0w4azlpUVo1b3Y4dUd1U1JSVA?oc=5"
+        }
+      ],
+      "parola_foto": "fashion runway"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "L'Italia affronta un periodo di notevole complessità, in cui unione europea e governo nazionale affrontano sfide politiche ed economiche, dal recupero della biodiversità alla sicurezza informatica, fino ai casi giudiziari aperti.",
+          "type": "plain"
+        },
+        {
+          "text": "Nexi",
+          "type": "name",
+          "detail": "Gruppo di pagamenti italiano vittima di un attacco informatico."
+        },
+        {
+          "text": "Operation Red Deer",
+          "type": "unusual",
+          "detail": "Iniziativa di conservazione per il recupero di specie a rischio estinzione."
+        },
+        {
+          "text": "Pasolini",
+          "type": "name",
+          "detail": "Caso giudiziario aperto riguardante l'omicidio del regista."
+        },
+        {
+          "text": "sentient beings",
+          "type": "unusual",
+          "detail": "Concetto giuridico di entità viventi dotate di consapevolezza."
+        }
+      ],
+      "aforisma": "La storia è fatta di piccoli passi e grandi balzi, spesso insieme.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Il paese naviga tra ricerche scientifiche e questioni sociali complesse. La comunità internazionale osserva con attenzione le scelte politiche italiane.",
+      "fonti": [
+        {
+          "nome": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFNNmMtTEZ2M0wyYVpkcTJaTTdkb1NzN25pYUdtM210RFlxM05kLTdmdlBwMnU0RG85S0NpZmNxTlR3RkIwWmR2N0Q5NmhqT0dtSkJCR0VZMDVVRGtkYlZyRFV0dC1wY196cUQ0bEtFQTBRRVNtQ0w2a0xwYnVZR2NVbkpjajRvejkxRzBNVF9uU3pOVmprQjlYNHR0ZUx1QzdlVWZtYm9WZzFXY0pKR2RpQlJPVmRPbjIzSGp3SEhRZw?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOdWNVYUtFWjhxMnM3dEo0Q3dlNWNieVlDa1dpTVVXM3gyU0tGRzdWM3pVWTltYUpuOU1QTDdDb0o5YUcxX0hJM2lYbWE5NEg3RkVTSnJub3g1WGdQanFwM3dEVjZjdlBOTDZmZ25XMUtQdXBDcENTdno5R1J4MHRXVld5QmxCdmlINS1kZw?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+          "paese": "Stati Uniti"
+        }
+      ],
+      "parola_foto": "parliament session",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "La nave da guerra Usa, avvistata a 12 km da Cuba, è solo un'esercitazione, mentre Teheran rifiuta ogni tregua con Washington e la Russia bombardata Kiev",
+          "type": "plain"
+        },
+        {
+          "text": "Mosca",
+          "type": "name",
+          "detail": "Il governo russo, guidato dal presidente Vladimir Putin."
+        },
+        {
+          "text": "Okinawa",
+          "type": "name",
+          "detail": "La base militare Usa nel Giappone, oggetto di un contenzioso economico."
+        },
+        {
+          "text": "Finlandia",
+          "type": "name",
+          "detail": "Il paese nordico, entrato nell'Alleanza Atlantica dopo la guerra."
+        },
+        {
+          "text": "deepdive",
+          "type": "deepdive",
+          "detail": "Il complesso equilibrio di potere globale e le tensioni diplomatiche."
+        }
+      ],
+      "aforisma": "La pace è spesso solo una pausa nelle strategie militari.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Le tensioni tra le superpotenze e i paesi satelliti creano un'atmosfera di instabilità costante, alimentata da manovre militari e rifiuti diplomatici.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbGVaX081ZVFCaUw5ZzFSUjY1NWZtd0ZiQTJkSFpsMTZUM3BHbV9DLV9ic0Z3SGFDY2Y5RDFEYUJxby16aUdRdzNYVjVoc00ybGRJUkktVFN3UVJseUpKYnFrakRuWVR4TXZMT0NsczB2UDh4eDdfdTFlRGZOcGZUNmYtR0RxQXpvek16aFMxSV92aV9FTHcyckVpTEo1MTlST2dGZXV6ZVZ5WElRajJYczRpTzRsNmV6djhWRDhfYUVJSmFtN0d5YmZpX3RBSXpXQ3FDNGNBNNIB3AFBVV95cUxNd05TdWtFRTlNTzlfV3ZvSEJTaE80V0FpS0VUMF9OOFdZVE5YdzF0dkxzRFhwSHRabTZZQ3piUnBiZm5SWkQzMmdRTFdiR2FSaHJwdUlvX3dId21VVF9HOGNmZXhGT083ZEM0V1hvdjA4dHJRRWNKN3VXS0dRbWtfNVVTeU5iNlN4cnktT3U0Q3daOEl1aDZlY25aX29ScDdwX0NNS1JRSTZUQTVFN0JGM0ZGeGo1Mk9lVGRaVGo5MnhWVnpyZWI3cGN6ZWdOYzdhV2ZEVUl1WHBUZTho?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQMVUzaTExZ09JVTU5Skxoek80ZXVxREl3bllXVEdpRGZWYjYwd25GdFVDdmt6Si1LMGE3RFhpbEljZElNSE8tMHJfdTdBZDhMZmpsZkZqaDFqQm1MN3JQeXlycHg1VXozT3J5VGs5cVFWaEZLLVpONTNWOTRjUFB2UkZHX1g4VVY3MjlvT0tPcmwyb0lLb3NjYkk4ZzVyeUpXYUhrX2lmamFSYjJUaXVHNUhfU0hZRFhfZkR5enJROGh2cjFoTnQ1YkJyenV2UkNwcjlENW5tVm5maGxqdk1MakNyLXRyRVJmYWFSbU04UEthdklpMU5JV0JpU0c5aGvSAYQCQVVfeXFMTjZnTUE5emdfczNEQmxYV21zaXlCTGJPZUVNaHdKaGRqSnVuY19Jc1ZjZ0xDRS1mUlo4aGQydGhzQVcxdnlaZkJfT2hVYlRFLXBZMUlLUmR5RkRMUlpodVVVWFBCdkdtWDZhc2xod1Frck1qX0Y3UVVPQ29QVGZmNGRPZDdUZ2JNdzUwcFc4UkVNYm1oT0JBa0NuTUtzWDFGTjF5TXdQQkRacS1hZHVIQzVjNi05UWNja0phTnFSR2ZnUURxM3VYRnMtRHZrUF9MWnc3QlNveXpZaWtaOFRGS3F1RWtpalpLcEZLem4yekpTMTFfcUhyZ0toSmNEakppaE5XTk0?oc=5"
+        },
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNODR4Q0huOGdQMEx5Qm1jdHFUMFNDVGd5WFQxbEJfWF9NUXZuY05BenZGZEIzMHhMX0NaNkEteGRxNWZLZmJTWFU1SHN3dFF6bG5vT2VuMjN3TWJhSGM0U1RwM0J2enJ6YmZFc01CZnNpMUdvQ2dKcmh6Vk91UUxEUElCcjJHR2tycDFCYzJYc21ES3FLU1Zhc24xZlg?oc=5"
+        },
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTlJfWDZBYlFjQ3BHV18tWk03QnBmbXZheFg3RFZ2eXVCb3dkcktKQWxSWEZ2QUFRRVFUdy1xNWNLcnNJR0hDcmduSlR2eG8wNHk0VmhsbVRHMDk5S29rMlloRFhZN0p3ZnRiNkhId3RRZ1Z0M2RVQ2pJRjNPMW9WSTEza1VYaHowcTJodlJvZ1pkQVlTN0N5cmppSWpXQ2l2RjNwN3hxQlByb3U1b0FyZFZnV3lGaFJ1M0JBRmlOWk41SWdmQXlnak9VOGNWVjRadVRGUEhUV2xCc2E3RnpYbDVlcETSAeoBQVVfeXFMTzQzcWYzclBsZjJzeXRiNXlfT2hrY2RkbTBabGNmSXI1VndkZWpWc2JOTDBPVzU3VEtLNUE2ZnVsMHhHTEltMG9nZVhZamhHNjRBNG5sU2pIa3NCcFVEQTdqNDhYRGJrV2c3OTk4MGNGcXhicksyU1F6dzJrOFRmd0NkSy1uM19wU0VDSTJjV1VyQUM0Vmpzd3k1cWZXRkVybjE5TEN6bEFkS3UyT2xPalQyNjV5TDJsbkJrODRBcTFvTUtsT1U3WkJOZkVqZ1M0aFRwUERFYmJsSDl1cHZVcTN6LXVFNUo2Zll3?oc=5"
+        }
+      ],
+      "parola_foto": "warship"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "La corsa europea ai data center",
+          "type": "plain"
+        },
+        {
+          "text": "di 725 miliardi",
+          "type": "unusual",
+          "detail": "Una cifra astronomica che evidenzia l'enorme impegno economico"
+        },
+        {
+          "text": " vede l'Italia",
+          "type": "plain"
+        },
+        {
+          "text": "spesso",
+          "type": "unusual",
+          "detail": "Una parola chiave per mostrare la difficoltà del compito"
+        },
+        {
+          "text": "sostenere le richieste di spazio",
+          "type": "plain"
+        },
+        {
+          "text": "per non sovraccaricare la rete",
+          "type": "plain"
+        },
+        {
+          "text": "senza",
+          "type": "plain"
+        },
+        {
+          "text": "l'aiuto",
+          "type": "plain"
+        },
+        {
+          "text": "di Nexi e A2A",
+          "type": "plain"
+        },
+        {
+          "text": "di fronte a",
+          "type": "plain"
+        },
+        {
+          "text": "gli attacchi hacker",
+          "type": "name",
+          "detail": "Le minacce che mettono a rischio la stabilità del sistema"
+        },
+        {
+          "text": "che complicano l'equilibrio",
+          "type": "plain"
+        },
+        {
+          "text": "del mercato",
+          "type": "plain"
+        },
+        {
+          "text": "di fronte alla",
+          "type": "plain"
+        },
+        {
+          "text": "Vigilia di Natale",
+          "type": "date",
+          "detail": "Un momento di stress per l'economia"
+        },
+        {
+          "text": "con scarsi volumi",
+          "type": "plain"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "le bollette alle stelle",
+          "type": "plain"
+        },
+        {
+          "text": "per le famiglie",
+          "type": "plain"
+        },
+        {
+          "text": "che cercano aiuti",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'innovazione richiede sacrifici, ma il caos non paga mai.",
+      "autore": "Marco Valerio",
+      "approfondimento": "Gli investimenti in data center sono vitali per l'economia digitale, ma richiedono una gestione oculata delle risorse e delle infrastrutture.",
+      "fonti": [
+        {
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOaW5WUWhmb2lJMUVvQjRLeDRfLURpU2JRa1E1VUliOTY1MjFtS21WREdySXFNbUZWeW03UHhaMGxkQ3FySjVyVWdpQU8wcUhyWnJBNkZIaGZIaFgxZTZUR2JxdDJ2LTJNNnQwQkxkR3BNcWNxc3VjRGdFalRxdWVrZ05HZEhFd0V6cXltdXRzTDRZdGM5TEdkZzA4S3luYzk0c3hqUUJBb191WU50MTFQLTZzU1p2R3czZWVidmFYYmIxT1k1TTR0Njl0c3gzSV9VaXdmTGozLVJKOGNrNk5r?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9uREVSNjlpdWd3M1FtZldmb3ZvTVpuVjk0WHFZUUE5SG1ReHlBeHo1QmZBbnFJYm9yZWhVV1RwQVdTbFNjRW5MejZKamVvTVg0eDh4TE1OVnJMcTBkemUxcU13Y3NnSnd0ZkViUEJubFlPR3k0UDFEaGlMajc?oc=5"
+        },
+        {
+          "nome": "L'Eco di Bergamo",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdE9LX1J6eERkY2l5cm90ckhic2RZeDdDNkFuOWVndTFKYkFqODBMeTd2cExvQmkzZHY5MU12andMcFBnemEzX0ZxaURVU1J1YzhHanU5VlppS1JqREU1RGlac0pEUDlobmF2ZzJsOF9GQ2liMTZ3YWhPN0xGNXR3ZnkxV1FLN0FVaHFfdkhfbUhwZkdNTVZIZzM3cjZ1UXY5MlpWay1kZ3Nqc2ptenZGMG53cENDbHF2TVk3b1Q5X3FFNTN2emZXMFZjVUNRZw?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQa0p0d0oyZHZBRU10dzZSUUZyY09NWG5UNXc3bnhzZVlzUGZhemYzS0R1Z05oOXhER2xTczBfSGlBYmxFLVZ1TWVsNHE4Tmlqc1VmZXhlQzBiQ015bmpHTjBVcEdPY1RkcTNqbEFyaG5EMHVkVzR3eXdTcW9kc0gzLUZSYnI2Y0JPUzhtZXBablRpanotZ0NtODZ3S2tldy03TDNuNWg0WEtqSTNIalVjdDM3OXkxTmstQnZJMVFvZS1GTUlwX0JMNUIzMGhLNUJTUGVvOGRSamVjNTB3TUpuYXg5SjhkQUxKcEFVSi1BSUNRUGVldzN1d25QUWxCbk9aQ2xYa0sxcUQ5SmFVbWFiUFNWOW1sOEdZcmdOdDVvd0JyU0toN0FiRFl3WTBWTW9IVHA00gG4AkFVX3lxTE9xb3hTbGZhQ20ydXA1czkyYUtnMnQ3YmtFc2ZOZ1JyWkdSRXNteVZ2SHVidmRyazFoeDY0cWlhYWtFQ0didy1KS1lDczcya3o1dmtZY3gtclN4X0t2cjljbGxvY1d5LVJMNFBDSkl1TFRidUxxZW85VjE5N1NreVM5cklsSlFQXzZZa3BaNTF6emdtQk9QQlRKc25lX1I0TFJYRDgxX29Ucy1HZHZ3VDV3X3pJMzVHU3NyV2xPXzhObFd6VkNteEhCY1lUbGlkVFZuelZtb3BMOWcyRTFaMlJYbG1OdXJyYm5PXzBNVl9mRjNNNzdEMG95d0h6TzdFMUxWak5fY25UZURCdWdYY1dNd3dLRmtKdVlCaURmeGZ0SDJ5TjdFQnFXWnpXcWJNY2FBbndCZVBPZg?oc=5"
+        }
+      ],
+      "parola_foto": "data center server"
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "Il mondo dello spettacolo si divide tra i lutto per Riccardo Pizzuti e la nascita del terzo figlio di Hilary Swank, con un'attenzione crescente anche alla realtà italiana e alle tendenze future.",
+          "type": "plain"
+        },
+        {
+          "text": "Natale",
+          "type": "date",
+          "detail": "Riflette momenti di gioia e di dolore familiare"
+        },
+        {
+          "text": "Riccardo Pizzuti",
+          "type": "name",
+          "detail": "Attore noto per i ruoli nei film con Bud Spencer e Terence Hill"
+        },
+        {
+          "text": "Hilary Swank",
+          "type": "name",
+          "detail": "Attrice americana che ha avuto il suo terzo figlio"
+        },
+        {
+          "text": "Oltre il presente",
+          "type": "deepdive",
+          "detail": "L'attenzione si sposta sulle previsioni astrologiche e le tendenze culturali per il 2027"
+        },
+        {
+          "text": "celebrità",
+          "type": "unusual",
+          "detail": "Personaggi pubblici che dominano i media"
+        }
+      ],
+      "aforisma": "Il tempo dei fatti e dei sentimenti scorre insieme, senza distinzione.",
+      "autore": "Ermanno Vianello",
+      "approfondimento": "Le notizie di cultura e intrattenimento uniscono eventi personali, come la nascita di un figlio, e accadimenti pubblici, come un lutto. Oltre al presente, emerge un interesse vivo per il futuro, attraverso l'astrologia e le tendenze culturali.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOTl4Z2tocXRQUE8yaDlMRk04SktKeHh1Rm1KWjAyd1phamtnd1dxb0hlOFRseFhPNjMxZFQ3a0QzOVZUMkg3dGFpd3JRME1pRDYyQ3pRdkU3bThnc1JDWVlQWnFTQlVGQjhlZDZ4dlVQNTkxeUF5cGZQMWRuMU5HeTR3cXpYOWtiU244eGVUQkZReUVCZkFSdlQ5XzdiSTFjc0VmUlJkSVQ3REE5Qm5udzBBM0pPQW1PTTBybnc5aGxiamFTdll2cGlsRUpDU1Z5enREVXQ0ZXFrX1R1cGd4VklqMTZJb09ORHRQZlhQU3ZWVm44UkVnZFVJSGdIWG1WM3NnMmxxTWZPTHBwQ0JCSVN30gGXAkFVX3lxTE5hRDFjNjBKRmFoa1pURGplRS1oZkZhZndGTjBYaHFDZnhoblVfMVJabEpKX3dYVVNjVUFoMzQzdlN6b1lzZzVsQ1duY0xnblhjSnltenZLVFMybXVaU3JsRUxPcEpOWGxjQlNUNHBHeS1ob2lRak1rdTZCMThCMVBnVF9MYnlYTW5NS2FaT2JvMDExNEVBZWpYcmVmajFBY0tZLTMxVm5xc1V4NV9Xb1ZPS2VaMjlvaXNoX2VTUERRNE9ZVHhHaGcxRjUzQTUwZTlmaXNTVjdZUEVMUF9CU0ZRVGRjMzVyNk9WNDVMcWFuTGdhRFhhY05Dd3NNanRoTHByYUx6TE9Edk5VSWhjaml5ajNYRkhVYw?oc=5"
+        },
+        {
+          "nome": "Vanity Fair Italia",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPNUR3UjJvTlNqNUpTTk8zZTIwTS05dHJibUNOX0taZ3NGdkRvbzczVW4yVWNnZWNOM1hpTWF2ZVVfUGVlajdjYUVHdjJIcWc2T2t4VXNIRmNDbVF0UXRvc0diOU9ZUzdNWW9UOEE2Slo1VHhOSHdlekxWOFBYTFFFZFB2WlZBTTg1aDVRQjZHR0gtcEgzR0Y2T2NfLVFmQ08wOTVad2NjZGJLUXEyMExqRUNiQ09Nd3B4MFAxbzJLTEs5eFhVM2NJM0VXa3lYR0lCVjRlcmpndU10d19hOUlKOUZHTS0yUEplZWs5X3F0eHB0ZGFa?oc=5"
+        },
+        {
+          "nome": "Virgilio InItalia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSTl1Zmk0YkRrb0pQUndqRUpPcDJ3WkJ4dWhVbUV5QlRoazhUcXl1MHEtTHNOOFg0MmZpVU54dWxNVEYtdExLVGdRQ29rV3B2cm5ySEdLc0lELTlMd3ZiSXFDQjdINkJFNEFMVk1iRVFpdU5pWGVfLWlOSF9FZ3JhYTBxa1ZEOFY0cXptUmloOUpGdUVNQ0ZCN9IBngFBVV95cUxNdFRwRnZpU2lScWUyWm5oWUlrOGtwal80WVlJWXltM3RacHptU3VQTllET3ExcVVSdDJCd2RaeUZLOURyY2hHdVF4SUtxSGc1VUxqUlZINGtLRUQ1YzV4eVVJYWF1d1NJZEJZamhnaVpLWFpyM0NFMDRnU2x2OE1LbEJLTlp2R3VtTS1OajA0R0RtYWN1ZHJVd2w5NUtEZw?oc=5"
+        }
+      ],
+      "parola_foto": "celebrity news"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "La crisi climatica",
+          "type": "plain"
+        },
+        {
+          "text": "in Italia",
+          "type": "plain"
+        },
+        {
+          "text": "Bortone",
+          "type": "name",
+          "detail": "Direttore dell'Istituto Superiore di Sanità"
+        }
+      ],
+      "aforisma": "Il clima non aspetta che si decida di curarlo.",
+      "autore": "Elara Vane",
+      "approfondimento": "La transizione ecologica deve integrare sanità e pianificazione territoriale per prevenire nuove epidemie. I finanziamenti europei richiedono una gestione rigorosa per evitare sprechi.",
+      "fontasi": [
+        1,
+        4
+      ],
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDB4TXVHc3ZJaDY4RHhzZmNkQi10TFdoUnFLS2NRVmptenAzVmdBT1RoVWY1djA5bm04SVNmZUNpZHNQc0JNQWJZYU1icERqVVFsOWZ4NWlGUlo2TUZFWUl5VnFXVGYxWTVxcS1pWmxLZTFZRE9wVUlZczJOc2hWc054Yk9MaW9YclgzRXFBZm44SHBPRmlQMkRrVjdLakxSNzlLMGNoTktTZnBLSDEtR2xpamZvNG8xaE0wNlM3Y0JRcEQ4d3puclZLZ0VvNlJ3dzFuQWpR?oc=5"
+        },
+        {
+          "nome": "ARPAT",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ScE45eGxuYnAtQlhSVmZ1al8yenZDZjBwSkNyd1MwXzAtSXdhWkZxdzNFalpNYWNtYkZIamNPTmZtT0FqMGNSWHpHWHJJYWFtSDFhUDNSTnpLRTdiVkpjN1Zpcw?oc=5"
+        },
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcHZHeEJxdHVuclF6alM3OXU4cXFWRjlyeHNjQ0xWX0dBU2pfVXU1c1BRUWc4eHJLUmc3ZFRYWHlXRW9EU1E3NElHbXM0dldkTUh4WXBhRzRyTjRzaWF4T3FaMGNaRkNBMXROOHpmVnRzT2JYNnZlXzdIM2pjaXBFNkNMWUwxSGxWc0tiZ2NYbjA4eW9Xc21JN2ZyYVFzUng4OEI1T3lLNXY4UQ?oc=5"
+        }
+      ],
+      "parola_foto": "climate change"
+    }
+  }
+}
