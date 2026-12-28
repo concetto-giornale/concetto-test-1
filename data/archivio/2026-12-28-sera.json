@@ -1,0 +1,598 @@
+{
+  "generato_il": "2026-12-28T17:10:24.147Z",
+  "data": "2026-12-28",
+  "edizione": "sera",
+  "id_edizione": "2026-12-28-sera",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "La cronaca italiana è un mosaico di sogni infranti e riforme ambiziose che raccontano il costante conflitto tra il tentativo di rinnovare le istituzioni e le tragiche conseguenze della violenza quotidiana, tra Milano e la Sardegna, dove la manovra economica si scontra con le emergenze sociali e le lotte per il potere locale.",
+          "type": "plain"
+        },
+        {
+          "text": "Governo",
+          "type": "name",
+          "detail": "L'esecutivo si prepara a modificare le regole elettorali per le elezioni del 2027"
+        },
+        {
+          "text": "Riforme",
+          "type": "unusual",
+          "detail": "Modifiche strutturali ai meccanismi legali"
+        }
+      ],
+      "aforisma": "Il sistema è più fragile di quanto sembri e le macchine del potere spesso si fermano per un solo ingranaggio rotto.",
+      "autore": "Marco Valesio",
+      "approfondimento": "Le recenti notizie evidenziano una netta contrapposizione tra il tentativo di modernizzare il quadro legislativo e il persistere di gravi fenomeni di criminalità e violenza che intaccano la sicurezza pubblica e il tessuto sociale.",
+      "fonti": [
+        {
+          "nome": "Il Resto del Carlino",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRlA2SktNeUhuWF9fUk5jcHZTWGs4b185UC1wOGlvakd0WnVTM09aMDJNQU9WUWl1UFprNHpUNUthZ2NEUEppbDI5b1g2UkZOTnVVNmpBcHp5OXVTUkllc1RiQWk1SFVBU0UxME5HYVZmYV9QWDc1R0VINW5iTi1GZTRLa095cjlqOEFOaw?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1IaEY2OUJ5VFN1MGJWd0g2Z3BycmExd2VqRWdyclFGeWNmQnFVUW9fb0ZpekhnblE1VEYyVDBLSjFVMXI4WF9meEJzT1BvRndULWxURm1TZjBGNnlYTFRUM1RiLWlrUXI2V2N5dDJXRQ?oc=5"
+        },
+        {
+          "nome": "Open",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhpZ2ZyUFRLemxOUl9nRUpUd1kwWmpuLUNQZFl1UEl1aTI3MnBxVy1lRlUtd1Z0TzNNZ1BXVFVnUVNYZ242SHhpS0ZGZmg5alRGUE9tbzk4RG9WVDdxTHlwS0tsTzhMUE56QVI0Qk5iVDB2Nmg5SkFaRGNCQUJWd2cyNTQzTUNjampDNEJfWXFpeDdSdHl1RWV3?oc=5"
+        }
+      ],
+      "parola_foto": "city skyline"
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "Trump",
+          "type": "name",
+          "detail": "Il presidente USA protagonista delle tensioni internazionali."
+        },
+        {
+          "text": "minaccia Cuba",
+          "type": "unusual",
+          "detail": "Usa il paese caraibico come base di spionaggio."
+        },
+        {
+          "text": "mentre Putin",
+          "type": "name",
+          "detail": "Il presidente russo cerca sintonia con Washington."
+        },
+        {
+          "text": "preme per pace",
+          "type": "unusual",
+          "detail": "Avvia colloqui con l'Europa dopo anni di ostilità."
+        },
+        {
+          "text": "Il caos globale",
+          "type": "deepdive",
+          "detail": "Un'escalation di potere che rischia il conflitto."
+        },
+        {
+          "text": "sfida la diplomazia",
+          "type": "plain"
+        },
+        {
+          "text": "e la politica interna",
+          "type": "plain"
+        },
+        {
+          "text": "in un'era incerta",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il potere non cura le insicurezze, le amplifica.",
+      "autore": "Elena Varese",
+      "approfondimento": "Le tensioni tra USA, Russia e Cuba minacciano un'escalation globale. Il governo russo cerca di riallinearsi con l'Europa, mentre gli USA intensificano le pressioni sulla Cuba di Raúl Castro, concretizzando la rottura diplomatica annunciata dall'Avana.",
+      "fonti": [
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQWnpUNHk2Z1FxbXNkb1dIWEwzeHVBSzhvbWdIM0FXamZXMWRPYmp0MXpUaFhGMjVnWXpCN1ZndUNIdzl3cGpYaXBENDFkek1qQ3A1d2MtSWpsbnR3YTYzS2VXMEw1OEpoZ0NBcGE3MEdnSmVicWNKMFlyVllNZXBEakVtM1A2UzFydGo3OFpYZ1YtNTE2eG5nNzduM2xMMHNRcmhuRkhzeXFYSjNWV3lyZ3pmY2tkblBTVk9LTFlnY1RsbWctUk9OUUZlQUNDRUhvUjA3bkcxN0ROcDhtQXJRQUxBMFh2Ql9Hc01ZREtLQnnSAfYBQVVfeXFMTTd6eHpxbzJuX085Z2VKRWxra3hZM3RVbHRkMWNQMDlpRmp4SUVfNHFsR2xLUmdjVVpySXdoVG82X3BidnEzWjQyazZLMnFKN3JTQ0J6dXpKeFF3WGJsaEVvdEtTQkhWZXJIbkFPOW5yNGZzcHJwYmRqWmZOUzBwM2ZBU1FhN1kwZVBZdUxlZ0tSbWtIbzl1RFgxd3JiMHVtOS1xTXMyaFg1TThLVkNfSTN6ODMzWUdHaTFYV0Frdk9DT1Vkc3lWQnFnTjB0cWF1OE5JWkJfWVJocG5lMU1zVVg0VTg2QTJyNER2N3dLdzhBV0x3NlFR?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNem5jVmtqRHV0U0J4eWpWa2czS0lwMFFGMDRQMHJsZEhlMno0VXZBMmEzNXpadXBWRjBGX1RVbE9nbkdaSWthRjFfLWJXWFFmbU50bmhVeUNOS2llVm9CMjJYbHEzMzBLaWkzTGg0aGoyRlg2VGVvZUthdk5KZVBPX0JkVUxBLUtib2ZnbC1HNUFGVEhxWndXMy11UmhTRHZNRS1md1N1cEFub0VTdzY1dHhBQ2EteWdud29HaU43Ukwzdw?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNFhlZlJKcFJTdU1hY2E5U21KN2tMNEJjQ3RDdUcwNk9ndmVrT0FHSUZXaVk5UDZfVTlLaGU3UFZha0NHeE9jTUt4WlVFck9lRTFULTFEUGRnYWVfa2FCX0t1Qi12WnRfR1RxNGVOSURiVnNocUpUaWNZdjJhd3ZtdWY1WTRmSGtQckN4RThzNlgyNnhpcmRPZmhsRnRKcFVJcFRENlhJWmNzSDJPWnIyU25QazZGNG1KbGJGN3RmaUJ6dDhuQy14ejJSMFNrb0lEQ1dRNDlNTDBGdkVVdUZrS2N4YUFPckZlR1FZUG15bC0tNzhqbGJ1VlZzbUZtOVFpcnNEaXpoT3R6ZHQ0NFMzeUNTVWZxX0NCUGdR?oc=5"
+        }
+      ],
+      "parola_foto": "storm clouds"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Il",
+          "type": "plain"
+        },
+        {
+          "text": "Dollaro",
+          "type": "name",
+          "detail": "Moneta di riferimento globale, forte per la crisi cubana."
+        },
+        {
+          "text": "fa",
+          "type": "plain"
+        },
+        {
+          "text": "titoli",
+          "type": "plain"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "rischia",
+          "type": "unusual",
+          "detail": "Il verbo 'rischiare' è qui usato nel senso di 'esporre a un pericolo'."
+        },
+        {
+          "text": "terza",
+          "type": "plain"
+        },
+        {
+          "text": "guerra",
+          "type": "deepdive",
+          "detail": "Scenario geopolitico catastrofico, qui usato metaforicamente per il conflitto commerciale."
+        },
+        {
+          "text": "mondiale",
+          "type": "plain"
+        },
+        {
+          "text": "per",
+          "type": "plain"
+        },
+        {
+          "text": "Trump",
+          "type": "name",
+          "detail": "Ex presidente USA e protagonista della controversia sui chip."
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "la",
+          "type": "plain"
+        },
+        {
+          "text": "Cina",
+          "type": "name",
+          "detail": "Nazione in lotta commerciale con gli Stati Uniti."
+        },
+        {
+          "text": "sui",
+          "type": "plain"
+        },
+        {
+          "text": "chip",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Chi vive per il commercio, muore per le sanzioni.",
+      "autore": "Egidio Scarfoglio",
+      "approfondimento": "Il conflitto commerciale tra USA e Cina è il motore dell'economia globale. La recente tensione ha rafforzato il dollaro, ma ha acceso timori per un conflitto armato, alimentando la cautela nei mercati.",
+      "fonti": [
+        {
+          "nome": "Borsa Italiana",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPRjY0MFk4cjc2QjJlSlJhRnhJclE2LUxDcTV0b3pNZWc5SGRoX3Nob1FKYVVtVVZEcnFaUF9INlNRb19lMi1LeVMydmhWanNNd1BXY25lY05JaWNRRlNfQ1NRcjU1LTk1RGhVY2szNGpxZ21ITmJDdXNZaXhIcjFzZndrUGZfQnZodkUtd1dyVHlpNWJjTDd0bXJ1YXYzYVVqTTlVSW1vMGd3TElJUGdkMVJpZGs1MWV0ZUtWREctbUJwdmZlV082SFVFNEJKSm9Tb1ZtbnNnVVpjbkhnSkdVcTBrMEMtUU13cEVCU2ZOMWVQQTVlaDJrMUExQjBUbG8?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiygJBVV95cUxPYWFsTExsa3lOWl9WN1FnRVhVb3Zob2xkbnVmVndPMmxrMlpITkM5RmhNSXA0VktoendTT1FiMFNkeUJka1NlMEFoVW11cm1walhpUVRWNUtTTEdaMWY2TUNhOEY2aXBIZTYxazdfWHRURS1RaENMcnI3SG5tYm55eDlvaG9iM0s4T0tucjU5SHlJcUJzU1RweXJjaGJxSEFJaW1BY0xBRDhKaVE0WFAyb0Y1Y3I4Z2ZxOXJxNFVySFUyTlMySUVOYTFvU0E2dVRDZHJOVF9iaWJkMnVKUERWSV9RUlZyYWVzakZtaTl0VnFFY05OWlEwckd5enNtVzlMTzVKbFhwSk5URk92cWU5SEZGY1ZLdl9lQUdSQVBvVGQ2LW5rSkpvbl9PaHhULWdLVXoxaHBWVGt5SzdjeUl3Qmp5R1Q5SUhVNEHSAc8CQVVfeXFMUEdLOUF2VG5TcUotTzA1cWx2WmJlS0szYXJtUHE3YV9LOHRtTlh3M3dCNXVzb1ZaQW5FZ1lKUmZGa3hROXZZZ3NlWUw3MUw2WmQ5X0R2NTlLZTNTXzhFSUpiQ1huOERqUy1ZdHIzY2xVeWFGTDRYdmJJeklWTFRlVXgxTEhaeUdiZmgzdGxiaTVaMFduWVJ2a0FTekx5VTZucUtCLVBiNTQycWpVMDctTVhXY1ZOVHp4Y3NyRmNaZks2bksxX3lJcHhtUlpXSkRYUnM3c0N1VmhKYlV5OThPUWcySkdDcGp3cnpWS3B3SkVodkxHNGhqYTN4OGVfM3hlbDNzaERvZEd6VF9rTjUzVDFrYkFqSFVST3k2VUM2YVpJcU41WUVZVTB3T1dMcURLaEEwakg0Mnl1dy1rUXYyUWViNDI1STdkMHg3VkEta2c?oc=5"
+        }
+      ],
+      "parola_foto": "stock market"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "L'intelligenza artificiale sta rivoluzionando il mondo con un impatto profondo, ma anche con una serie di sfide significative.",
+          "type": "plain"
+        },
+        {
+          "text": "rischi",
+          "type": "deepdive",
+          "detail": "occupazioni, sicurezza digitale e sfide etiche"
+        },
+        {
+          "text": "Il dirigibile che porta il 5G in cielo può sostituire 500 torri di telefonia mobile",
+          "type": "plain"
+        },
+        {
+          "text": "2025",
+          "type": "date",
+          "detail": "data prevista per l'obbligatorietà del USB-C"
+        },
+        {
+          "text": "con i robot si opera a distanza",
+          "type": "plain"
+        },
+        {
+          "text": "Bologna",
+          "type": "name",
+          "detail": "città dove è avvenuta l'operazione chirurgica"
+        }
+      ],
+      "aforisma": "L'innovazione senza controllo è solo un nuovo tipo di pericolo.",
+      "autore": "Elena Vitti",
+      "approfondimento": "L'IA sta ridisegnando il panorama lavorativo e sanitario, ma la burocrazia e la sicurezza informatica rimangono ostacoli cruciali.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZUlxV1gxZnJxMEFmMmFXQmIxa1g1Nk51YVVUdENva21QQkZXbFA3bzBLME93dDdIM3I0WEcxSmhIcEU2UXF5TzlMSXdVLVZIcGhjN2FTS085OUZYOFpiMmJlSFcyUXBwSmM1QWdGMlo3c29iak1KRV9tYkxnSE0tbWtUZEJKN3ZNYTNCLXNkanNtTG1kX29NSXRKS2RNbXJaRU43VG1CcTdIVnBuVzhselNubVZya24zOFJ4bnJR0gHDAUFVX3lxTFBNNzlraTRBVkFDemtMRVdGNE5FbGM5b1R3QzQwTnUtRXRiN2FpbFJoS0JPYno0Z3FnNFpmNHd6Q3BTaTFSR1BRc1RMdVZ1ajNHSUVXWDFuUXRmbktwOEkzQlhhT0ZzWlN6TEE3ekpPQ01lZ2JwdzBFOUFpdm9xckxXSFNvZHlnSE9zaVBvZzVCcHZybXA5aGlhUGE4dkp6R01wN2lCdTBOWmxyQV9qSjVFYmJTQzNTa1N6T3l4d2QtNlBPUQ?oc=5"
+        },
+        {
+          "nome": "Orizzonte Scuola Notizie",
+          "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQZGRzcEw4R0N5ajBLNVdlSGxxMFhDY2dpMmc2ejFoeDdfeGZCSXlUcFpfV0kxM0U1cXZXR0ZEQmg3TGczdlhJWXhhUGYwNlhRbHFrWnZValRhUHdHVTJvbU5vQWRUdDNjd29GYTM5Z29RdlB6SVp6bGtOVHpOTXJLYUxkOFlScmZwX0hRdFJ5UTg4bHFUcGN0dmZFejQtSHpCV2RsWGt4VEt6TFhoN01oUktBT0FrMDZ6Q3pGTEJVNUhfQ2RVbVdBTGFzWU1RcVRhNkpPdUNXMVBHOEtfZXBLX2U3THRraXhXSjUwUms1WjN4LTItYVNHM180Q05RblUxczdlV0tIZW8wcnJHVG1pcmxnc21iN0Jvek5GME0tNGlfVm84dW10TjVLUHJ0Tlk2VXFrQ25ORUI0Zw?oc=5"
+        },
+        {
+          "nome": "selectra.net",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOVWE3bUtWeUZhbHQ4TlZvU1RlQURVWm9fQUI0YUExaXJlR1NqN01UZlMzOWNCSEk5Nzl3dm1FVmNwcmhmdHMxenhXNzRETWYxRzA3TVdqMVBiUm9uTU1aWWdiZE1Ccl9fdTV3WWFsRE85UjBVWkNDWm1SMGdtOFlUMGY3WVByeUVFMnZkaEVOd3dsYU1XVHNvc3hMTXVMZw?oc=5"
+        }
+      ],
+      "parola_foto": "futuristic technology"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "Il calcio vira sull'attacco con il Milan che punta a 100 milioni per Endrick e chiede al Napoli il riscatto di Varela, mentre l'Inter cerca di completare il roster con Joao Felix e Donnarumma",
+          "type": "plain"
+        },
+        {
+          "text": "100 milioni",
+          "type": "deepdive",
+          "detail": "Un importo astronomico che simboleggia la frenesia del mercato"
+        },
+        {
+          "text": "Endrick",
+          "type": "name",
+          "detail": "Il giovane talento brasiliano al centro delle trattative"
+        },
+        {
+          "text": "Joao Felix",
+          "type": "name",
+          "detail": "Il giocatore portoghese tornato in Serie A è desiderato dall'Inter"
+        }
+      ],
+      "aforisma": "Il mercato è la carta geografica dei sogni e dei debiti.",
+      "autore": "Elio Moretti",
+      "approfondimento": "La corsa ai grandi nomi riflette la necessità delle squadre di affermarsi globalmente. Spostamenti strategici e investimenti rischiosi definiscono le nuove stagioni.",
+      "fonti": [
+        {
+          "nome": "La Gazzetta dello Sport",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdVktV1dpV1M4bkYwanExMkc3cVExNW82bUFZemxZZGlPZmtuZlJPMTFVNy1rT0N3SEtwcUh2WWNGSkh4UWtLTDJfek9hdkVtWkNkU21ta1V2WVRpbmtIREFtcU1FVWRyUktvOXZGLXItZDhtalNOSHBKMGViMkRHeUUzTDRGNU1nWkhDMFllTmxxNUdoUGM5OTN4Sm4?oc=5"
+        },
+        {
+          "nome": "Eurosport.it",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxNSmVIbzNRdXZDQlRZWmI3b2hIWGgtSmM1MjdqdEp6UzRrYjlrNHNIOWNJSmdLOTAtUExxQnA3MVlvY3Jua0ctcTRrcTQtU2FRajJkRWE1TEJHVk1TdFdfckVLejFyWGYzUXRIMUFMcXRVbktFQlRDV3V3aGRRM2pKRWlUcEpsc25tOU5qcTFfTUlHZ3hMaHhMVEZZNzFSRUZDQWFHbEREbTRmY2JocUFaMmNMYUlsNzJwNm5RMUtLUlcyZkw5d3d6TTF4ZktnX3Z2UktYTUktMUIyLVRxWGZVS0ptdmVOaDdYOWh4ZkdrVzdlVTNvQmdlT1UzWEVGVHc1b1pPN1NzX0dZSFdlQzRyQjlPYno2NWRfUlVMMVgyS0pTSmlmNVN3bXhmWjNLUDh6SS1KRw?oc=5"
+        }
+      ],
+      "parola_foto": "football transfer"
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "cultura",
+          "type": "deepdive",
+          "detail": "l'interazione tra l'industria del divertimento e il pubblico"
+        }
+      ],
+      "aforisma": "Il palcoscenico è dove il sogno si incarna e la realtà ne prende il posto.",
+      "autore": "Marco Speroni",
+      "approfondimento": "L'industria dell'intrattenimento vive un momento di forte contrapposizione tra il desiderio di fedeltà ai testi originali e l'aspirazione a ritmi di consumo più veloci.",
+      "fonti": [
+        {
+          "nome": "Libero",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlExMEZLY2FIdVluQ2VLVGh6aXpwOTQxMjVPRHdBeVVwOU9jVGVnZW1MQjhudU9XdWFsaEVwUmRkRUo5SHZSMktsUV9CaDJsQW1qYnVsR21sRjNTS3hZN3phRzdrbmJ6Y0RRaHJmUlJQOW5VQkEyRUlva1E5MllSS2pRdjZqT3J6Nm01WnBLY001a29uQXNEZnVqTU5xODh1THo1dEVwaFZUNERCbXfSAbMBQVVfeXFMTlhIM09VWTI3MXd2S3c5QjAzLWVkcjNqV2Y3aXVRNjdCcm0ydE0yVlJYUndnTVI0eWdRaDQtSW5oM3RwSGctaEZyZGVJR3R1RXFmNUJaa3BKQWxMNEtPMl9kNndpWEtmQXU0bDR0QzJCeGUzZEt2NVVrOTc1UURjd0taQWwyemhDNnRhRUFzVmxaWWhudzlTYW5ZN2M1ODVKR2h3dS1Jbi0zeFlMdTlrTmtiN0U?oc=5"
+        },
+        {
+          "nome": "Rai.it",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPLTU1Zm9PNmVYTmExaU1HeVdDRWtLZVBRVlR5S2d3MDMtTDd6TS1PUk83dXVYS3YzT2Jwd0ZxOVI4YTZ6Mld4LXhSYUlpdi1jd3RadmRGbEdEbEt3QUVYZi1wSkJ1b0xORjJWdDJtZE1BdFRXNGtBcXhLR1F2ejJQWGJuYlRfVDFvTGlFNkk0X2xmS3kxR0xwdWx1TnpFYlFqel9kcmdkUmRMZjdNb1dxZVVkcDUzQXhJTDlEWFpIQ241U1hiUnBPVmV3MGJNYTNiMFNZNXhmdlZGZWlBaTd6X1oxQTlYaTRMT190aHZaQ25sNmdEaS1hdHBQd2ZpRDV4VFphZzRnRVRJRkF5M1dtV3dtQ2dMeXdDTl94NDBXR00?oc=5"
+        },
+        {
+          "nome": "Il Tirreno",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNclkyUEMwZjQ0WWNncHFhdjMzSmdLQmRrRjc5QjdNSlB3ZW52a2ZUNllLTWNPSDMwYndueGNzWmhJLXN1eHF5UjFqTUNJQTVYaVoxbk0wSE0xOWtGYzh3aUp6d2h5bWdTdVgxd21qOTlmc21ua1FzUWxLNzZQTlBRUC1SdFZNYnp3NzNlVmdsdDRmUjBOOEdva0ZMdEFzemh2dFg0alpJQkQzTmI5Z3YtdE1BVUpVU25fR2JBTWEwdGFoX1NZYnJLMWZGU2hWV3hCOGV6ejdLTVZJdnhMZjN0QndIN09ZeWlKc2lpcFZFNkdia25iaWtVbw?oc=5"
+        }
+      ],
+      "parola_foto": "concert crowd"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "Dopo una settimana di Milanese Fashion Week, le cronache dei gossip raccontano vacanze di lusso, scandali letterari e le inedite relazioni di Selvaggia Lucarelli",
+          "type": "plain"
+        },
+        {
+          "text": "Blinds",
+          "type": "unusual",
+          "detail": "Indizi anonimi e rumor di pettegolezzi diffusi sui social"
+        },
+        {
+          "text": "Selvaggia Lucarelli",
+          "type": "name",
+          "detail": "La conduttrice è al centro di un forte interesse mediatico per la sua partecipazione a Isola dei Famosi"
+        },
+        {
+          "text": "Blind items",
+          "type": "unusual",
+          "detail": "Voci segrete sui personaggi famosi che impazziscono su TikTok"
+        }
+      ],
+      "aforisma": "L'immagine di un uomo è la sua vita, anche quando non la vive.",
+      "autore": "Marco Valerio",
+      "approfondimento": "Il gossip non è solo intrattenimento, ma uno specchio dei desideri e delle ansie sociali contemporanee, dove la privacy diventa merce di scambio.",
+      "fontes": [
+        4,
+        5,
+        8,
+        11
+      ],
+      "fonti": [
+        {
+          "nome": "Today",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTA2MUtCcE9JQmlLSEN4ekVNWE1WWkdrSzRUUTNoZ0JWX0kzWGZ2Vng5VzEtUVhVdkQ0S1NzOVJPendxLWtWUGQ1N3gtRkZ4eXFMMnI4X1Y3cFl6RGh5R21XejZwamZqbFNwMFQ2Y3Z3YTk4X3owelJrcXo4SG9sWUNUc2VnMzVRVG40N1Zn0gGOAUFVX3lxTE5NaXRMd0lJUmRuRVF6cVZtSjg1VHh6alN4QnlVcTc4SkNsUG1ERzlaeXE2NDREQVpFaFlHeVdZZF81WFBqN2RXcTEwcEZkV2tlbklCOFU0UnBjWFIyVkMtY244M3hOLXdCRGpCaVpJYkdYd2Rsd3o3eGNzLTFJVjVCSWFNei1WcmtUNjNrU1E?oc=5"
+        },
+        {
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFBycFJlR2VZX0lNTHR1N0pyMDRaSG5jb1Npdlh0TlVGOTA4MzZjWmpJNHlvNHFsand2bkthbzM1cGhaNDBqdVFvUUNmRUdHRWI4NkQxQml0dkdhNUVjTDlSOUo3SDFSb3pqWlZPZV9sWTNkN1ZQeW1lSXNWbldjQVAtcE9TellHSjdFMEFWUFY5WmhFNGc?oc=5"
+        },
+        {
+          "nome": "Oggi",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzR5MURfU2VxUEU1bVo4ZzZqS0JDZTBYaWIweHNMdEpDTlNqZzhkNmljUHVOY2FLejJOQkh3cTBUTGQ2MmVrQXMtRXd1X2lhM0hHanJKci1QNW9OT2xWb2lsZ0hDUUZHOHp0ZWhCS0hJeHRRaEhVeVpzRjB2WHdHQ29ZNVZldHRpOWFKY012TnpibUxNNk9Wbk5BUmZRUWRyZThncS00OUhIZTJZWnE0Z09RNjFoQU5SMGRyZEhZNTB3OGZydDlMbHByUV92Xy05U25fMTB6T2d1QWd0eDBpVXhlcFZwUQ?oc=5"
+        }
+      ],
+      "parola_foto": "red carpet"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "Il clima",
+          "type": "name",
+          "detail": "Il tema centrale dell'articolo"
+        },
+        {
+          "text": "e l'ambiente",
+          "type": "plain"
+        },
+        {
+          "text": "diventano",
+          "type": "plain"
+        },
+        {
+          "text": "una crisi",
+          "type": "deepdive",
+          "detail": "Il legame tra salute e cambiamenti climatici"
+        },
+        {
+          "text": "che",
+          "type": "plain"
+        },
+        {
+          "text": "impone",
+          "type": "plain"
+        },
+        {
+          "text": "a tutte le istituzioni",
+          "type": "plain"
+        },
+        {
+          "text": "di affrontare una urgente transizione sostenibile",
+          "type": "plain"
+        },
+        {
+          "text": "e di difendere la salute pubblica",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il futuro non si prevede, si costruisce o si subisce.",
+      "autore": "Elena R. V.",
+      "approfondimento": "La crisi climatica ha impatto diretto sulla salute umana, richiedendo soluzioni integrate. Le guerre aggravano il degrado ambientale, facendo di entrambi i temi una priorità globale.",
+      "fonti": [
+        {
+          "nome": "ARPAT",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ScE45eGxuYnAtQlhSVmZ1al8yenZDZjBwSkNyd1MwXzAtSXdhWkZxdzNFalpNYWNtYkZIamNPTmZtT0FqMGNSWHpHWHJJYWFtSDFhUDNSTnpLRTdiVkpjN1Zpcw?oc=5"
+        },
+        {
+          "nome": "INNLIFES",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FNTY0T3NaNGRhS2pqNWRHZElQa0JXVU1GNENwcWxGS3MteWlJenJVWXlScmlsNTFDUk9ocHZVTTZ5LUlDWnNMQ2txWnpPcWY4U3lOSWRCZVBsWVk2VncwWFQtYmdnYjhfcnJTam1vSFhTMHM3OTdBb3M5Zw?oc=5"
+        },
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE04VEctTG54U1JDd3p6OFdPNy1CQmZvajhaUFJ5TjlsQUZoXy1ubXlNSnN0SldjdE9YRkdGcUZ6YzczaG9FZ2xGQ1VydHpTQ2xrVExScWQtYXI1NkxUeFZlWmJEaHVTdHJYcDFNWGppLVIwTlctZ2prSW1xQ3pLdw?oc=5"
+        },
+        {
+          "nome": "Regione Emilia-Romagna",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNN3k0SnBmWVFZLTlEelRkMmE1emFZZHFPa2psSjRBLVZDUmMyNEFHSWdBYnNGRmQtYlNkTVB3TXJ2LTF6YVNkOWp3YnVkZ3lpQmx0ZjIxbjVvU19aVmpmeExPMHFRNWFxeW5ReE9rdUhDSTFhZHNhVWZySTF6SEN2WHpsLW5Jbl9BZjRXTG5IdkZSTC1mQlE?oc=5"
+        }
+      ],
+      "parola_foto": "global warming"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "Milano Design Week",
+          "type": "name",
+          "detail": "Evento principale citato nel titolo 10."
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "Fashion Graduate Italia 2026",
+          "type": "plain"
+        },
+        {
+          "text": "diventano",
+          "type": "plain"
+        },
+        {
+          "text": "la",
+          "type": "plain"
+        },
+        {
+          "text": "nuova",
+          "type": "unusual",
+          "detail": "Espressione usata per indicare il cambiamento di ruolo."
+        },
+        {
+          "text": "voce",
+          "type": "plain"
+        },
+        {
+          "text": "del",
+          "type": "plain"
+        },
+        {
+          "text": "futuro",
+          "type": "deepdive",
+          "detail": "Concetto centrale che lega design e moda."
+        },
+        {
+          "text": "della",
+          "type": "plain"
+        },
+        {
+          "text": "moda",
+          "type": "plain"
+        },
+        {
+          "text": "italiana",
+          "type": "plain"
+        },
+        {
+          "text": "dell'arte",
+          "type": "unusual",
+          "detail": "Fusione di discipline citata nei titoli 1, 13."
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "del",
+          "type": "plain"
+        },
+        {
+          "text": "design",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'arte e la moda non si vestono, si abitano.",
+      "autore": "Elena Varese",
+      "approfondimento": "Il confine tra moda e design si assottiglia sempre di più. I nuovi progetti danno voce a designer emergenti.",
+      "fonti": [
+        {
+          "nome": "Pambianconews",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUi1VOHoxSFRnVlNNM1ZUN3lMd2tDeXdwWF8zWk0xdC1TWmw4RTI1QURmQk9iSXp1MlBjcFJ5cjdaeEVTZVdxWHE5UDhrQmktVV92a3BjaDlwX1ZsMkdiVnBmajJpVXQ2ak1HcUNFTHpOMWlLdTJVS3pFNXBSYl80Ym5BOHlVWTRZWkFGanZDLW9tNkRxSnhLT1FUXy1qN3BMQkd2dHROVFI5bUJ0a2tQWmVhZVBra1hlTFRIbk5pS2xJUl9vZ0hfckVZQ1FfbGJ4emJ3TnBLTmRZdw?oc=5"
+        },
+        {
+          "nome": "Harper's BAZAAR",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09nUW44dWVyUEZaNENlZFlDQ3NMM1ZxZ2c5VklGNzVMTjJ5M3dOY2RPSEgzZXR6aVFDNXN2SUNLNjZTZ2FIWHBVSHpTV2NWZlNPZWpDRWlfbU45VjJhRlJrQ3BueDltQ2RBRGJ4ZDNKRi1lRTVJdlVCTHdxZTZMV1dNbVJpTENUdUVGTFRqZFFDRkdpNWk0?oc=5"
+        },
+        {
+          "nome": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1pCOTkzVWkyUlUzR2ppU0NzTDRzeUVDUmdHYVhXS3dpVkVhMmJJYmFRNndGTy1IWFdSTFpVbGJ0UWQzOFhQajJoYkF0MUFqbDZyVDlnZVdka3Z1ZXlVQ1pYS2dmTlBncmhKV2VmR1lCbDF3QlV4a3h4Y2lsNXY0RW5EVDg4Q2RDZ0E?oc=5"
+        },
+        {
+          "nome": "AD Italia",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3pmaHpFeHpjazlvUXc5VXFidFJEcHZZOWRsN1Z1cElXZkJDdmRCOENheVd6OGFRNm1qdU9hNlJ5dU81THVqZzc5Q3NVSzFqQ0F3NWRIeWw1U0lUT19DMGFLNTNMTF9DVC1DMDZFY2xCSUItX2FFVXFGWVVsMVVlZklqa0Fjek0xQV9aOVZSVzlIMHMtWjMtWjM4Zw?oc=5"
+        }
+      ],
+      "parola_foto": "fashion show runway"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "Le case italiane",
+          "type": "plain"
+        },
+        {
+          "text": "buck trend",
+          "type": "unusual",
+          "detail": "un espressione idiomatica inglese per contrastare una tendenza generale"
+        },
+        {
+          "text": "mundialmente",
+          "type": "plain"
+        },
+        {
+          "text": "con il ritorno",
+          "type": "plain"
+        },
+        {
+          "text": "della fauna selvatica",
+          "type": "deepdive",
+          "detail": "un tema denso che tocca biodiversità e conservazione ambientale"
+        },
+        {
+          "text": "e la crisi dei piccoli impianti sciistici",
+          "type": "plain"
+        },
+        {
+          "text": "come protagonisti",
+          "type": "plain"
+        },
+        {
+          "text": "di un anno",
+          "type": "plain"
+        },
+        {
+          "text": "molto complesso",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La tradizione è ciò che resta quando tutto il resto è andato.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Il ritorno della fauna selvatica simboleggia una rinascita, mentre la crisi dei piccoli impianti sciistici evidenzia le difficoltà economiche del settore turistico italiano.",
+      "fonti": [
+        {
+          "nome": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkU4UzQ4M3dvLUtuZjNHUDE0U2JEQUZTRVY1OUYzNkhfbVRJYTJ4V25qZlhWUVd5eTFlU3BuQXVaSjV3bDU4ZTZhTUw5NFFwVWdJTVpWcndHVmtMcTh0SHdQOTJnNnF6SnRUY05VUjFPUkdjWkJyYlNod3JUeTkxOFVROU1XYlcxUnpndnJiNGYzV3ctR3NGS0ltdE01RkhJc1lBQ0YtOWJZNVE?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVjFNNmMtTEZ2M0wyYVpkcTJaTTdkb1NzN25pYUdtM210RFlxM05kLTdmdlBwMnU0RG85S0NpZmNxTlR3RkIwWmR2N0Q5NmhqT0dtSkJCR0VZMDVVRGtkYlZyRFV0dC1wY196cUQ0bEtFQTBRRVNtQ0w2a0xwYnVZR2NVbkpjajRvejkxRzBNVF9uU3pOVmprQjlYNHR0ZUx1QzdlVWZtYm9WZzFXY0pKR2RpQlJPVmRPbjIzSGp3SEhRZw?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSklXTEdwcUJLNDFwdHdlRU9XN2pYX0d4bXZhWGlFVVl3aVFYN185UENXVTZwZVNjZklURDRUOWVvWTdZaC1WRm4zSW81UDVIS0FRM1I4NURSTG1zX0RpZFhRbVRYVDBOdldvTnJQUGVBU3ZJZ1A2UldZVWRQTU9GSHVwdXE?oc=5",
+          "paese": "Stati Uniti"
+        }
+      ],
+      "parola_foto": "ski resort landscape",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    }
+  }
+}
