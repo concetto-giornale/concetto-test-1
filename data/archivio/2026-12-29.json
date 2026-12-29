@@ -1,0 +1,737 @@
+{
+  "generato_il": "2026-12-29T00:50:13.189Z",
+  "data": "2026-12-29",
+  "edizione": "mattina",
+  "id_edizione": "2026-12-29",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "In un clima di forte tensione politica e sociale, ",
+          "type": "plain"
+        },
+        {
+          "text": "Voto fuorisede",
+          "type": "unusual",
+          "detail": "Riferimento alla strategia politica di spostare gli elettori oltre i confini regionali"
+        },
+        {
+          "text": "e l'accoltellamento",
+          "type": "plain"
+        },
+        {
+          "text": "di Termini",
+          "type": "name",
+          "detail": "Luogo del grave episodio di violenza con arresti"
+        },
+        {
+          "text": "in Italia evidenziano la crisi di fiducia tra governanti e opposizioni.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'ordine pubblico si regge sulle regole, non sull'ira.",
+      "autore": "Marco Verrone",
+      "approfondimento": "La crisi politica si riflette sull'ordine pubblico, mentre il voto fuorisede diventa strumento di sfida. Le violenze evidenziano una profonda disaffezione.",
+      "fonti": [
+        {
+          "nome": "Open",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRkhpZ2ZyUFRLemxOUl9nRUpUd1kwWmpuLUNQZFl1UEl1aTI3MnBxVy1lRlUtd1Z0TzNNZ1BXVFVnUVNYZ242SHhpS0ZGZmg5alRGUE9tbzk4RG9WVDdxTHlwS0tsTzhMUE56QVI0Qk5iVDB2Nmg5SkFaRGNCQUJWd2cyNTQzTUNjampDNEJfWXFpeDdSdHl1RWV3?oc=5"
+        },
+        {
+          "nome": "RomaToday",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQdXVhN1MtQTFvOGhSazNxTS16aDBuSXlvZGJyR2o5SnBBekl5NVROd0NBNVFFVXF1dy1pRlBvNmFkTnJVdC1DRlhaR2VpeTltN3lxczh4SldQZ1FrTmNxeEh4WlJsZWwyaWQySllyQ2NzTUpRMHRLOGU3eVBLYmxGQWhhNUt0QQ?oc=5"
+        },
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPODRsdFlCNWw4cUFadDk2d3N1Wnk3emNfeF9lZHdMbEo2OEVLU3ZiWk1vdEJ6aGhIUWJia3Q0TDJKQ2pHNnJBeVFraThVSDJQbUU0WXBOenFnR2J4Umc1R3UtN2pTZkJ0d3AwbnhSMklHLS1Tc19KTHJyOG1KYS1QSng2OXdCLXE4YUVLS1FLZmYtalE?oc=5"
+        }
+      ],
+      "parola_foto": "political protest"
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "L'instabilità globale",
+          "type": "plain"
+        },
+        {
+          "text": "Trump",
+          "type": "name",
+          "detail": "Il presidente USA ha minacciato Cuba e dimostrato di fidarsi di Putin."
+        },
+        {
+          "text": "con",
+          "type": "plain"
+        },
+        {
+          "text": "Radomir Saicic",
+          "type": "name",
+          "detail": "Il nuovo presidente serbo è contrario alle sanzioni a Mosca ma attento all'Ue."
+        },
+        {
+          "text": "si",
+          "type": "plain"
+        },
+        {
+          "text": "intreccia",
+          "type": "unusual",
+          "detail": "Una connessione complessa e pericolosa tra le potenze."
+        },
+        {
+          "text": "a",
+          "type": "plain"
+        },
+        {
+          "text": "Mosca",
+          "type": "name",
+          "detail": "Il presidente russo promette pace ma avverte i cittadini di Cuba."
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "el Nino",
+          "type": "deepdive",
+          "detail": "Un fenomeno climatico che causa caldo estremo e morte in Bolivia."
+        },
+        {
+          "text": "tornano",
+          "type": "plain"
+        },
+        {
+          "text": "a",
+          "type": "plain"
+        },
+        {
+          "text": "minacciare",
+          "type": "plain"
+        },
+        {
+          "text": "la",
+          "type": "plain"
+        },
+        {
+          "text": "stabilità",
+          "type": "plain"
+        },
+        {
+          "text": "internazionale",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La pace è solo il silenzio tra due tempeste.",
+      "autore": "Emanuele Roccasalvo",
+      "approfondimento": "Le tensioni tra USA e Russia si riflettono sulle relazioni diplomatiche in Europa e sulle regioni periferiche. Il clima e le crisi umanitarie aggiungono strati di complessità a un quadro già instabile.",
+      "fontes": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "fonti": [
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQUEJ2bi1IdWVWXzV5UklpX0czZXQ4Vi0zbXJVVzh1QXd6cVJGcXloUHlRaVpGNGY2SngxSENHcm9KRjU5WUZia3N4NVEwaXFTaG9meS1iLWNYNVhjQnBtWTA4SC1QQXh4eVQycUYyMl9MdjhzY2x4T2I5TEdCLXlCbThEenYtV3laQl9CUi1QT3doNVlPT3ZOMXh3Z3BXak1ZN3ZkekdGV08tTDhTYVYxRWh2bzF4ZmNEck41RHljeHVGSjVlUjl6SFdrZTFHbTIxNXlTUXVZT3lVSnZheFdpNEVPRWJRZDFFeGtTc0N5d2JnYWliSmR5S2txeUZ5dXPSAYQCQVVfeXFMUDBuc2ttOWtsZGVSRW5vS1BjdWprZG5PY1JRZk9YLXQtOVMzbGZ5UkRBa1ZkZmpST1h5T2E3TGdydFQ4MkhxaXp1LUQwbzgzNm45ZUlTV1FMZUxPaktKNDdkWGRlVF9pblZVQk1qd1RxYkR2X0tMY3NGMWtOSjlwVUR1MVdXdUw5STVqZWlGRk1NRXF0dmRQNjAtRjBBRVItUE5ZVFI3ZGoyVnF6Ml9ieWZ0TnNmcUhjbllnQy1Hd0NQZkthVllVZnBDN2dieVpDaEt6VjA2Y0RyRHowakdIczZmdmlsWl84UHdlQnphQlUyWnBvSE00WHFVQkN2VEdUNFNOaXY?oc=5"
+        },
+        {
+          "nome": "Avvenire",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZTRLaFB2aGdaVnRnVDVyUUJHOGNkT3plR21pc3dXYjU1X1hhcEVIWnlENmhhYnV3WXg4cXhRbllhLWJQbWtoWFlvRjRfWHM3dUpLQzA5VjFIUEN3ZE1GcE1xMS1UQlc4MTc1cHJ6SzJJaGxGYmxxNW1DNUp3TGtSbXpiY1FxaEZPcFdwM2RieGRMdE8xVXQwbjU4VjdqeWQ0aFk4?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUlREd3c5bkN3ODV2cExEZFprMktERTlSbW0wN1lFZ19fOG9DSDljZHo5bDhJMmVHRzdNa0dWZFRFV3BiT29LZVNKNkZFVmdXQ0ZEUFV5VnNWRFhNdnM0eFVLQVh3TlZLX2xmaGNQcVlwdVp1ZnlHSEg5aGU0R2xoRjZCOWo0eHNQ?oc=5"
+        }
+      ],
+      "parola_foto": "world map"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Le borse europee chiudono in rialzo nonostante la stretta Usa sui chip, mentre le tariffe del gas scendono",
+          "type": "plain"
+        },
+        {
+          "text": "Prysmian",
+          "type": "name",
+          "detail": "La multinazionale si espande per rispondere a una domanda globale."
+        },
+        {
+          "text": "2027",
+          "type": "date",
+          "detail": "Anno di scadenze contributive e di nuove offerte governative."
+        },
+        {
+          "text": "cautela",
+          "type": "unusual",
+          "detail": "Il concetto guida degli investimenti in titoli di Stato."
+        },
+        {
+          "text": "per il 2027",
+          "type": "date",
+          "detail": "Periodo indicato per l'applicazione delle nuove normative."
+        },
+        {
+          "text": "bonus",
+          "type": "unusual",
+          "detail": "Elemento politico che mantiene una forte influenza sui cittadini."
+        }
+      ],
+      "aforisma": "Il mercato segue l'interesse, ma la politica decide la paura.",
+      "autore": "Elena Vianello",
+      "approfondimento": "Le tensioni geopolitiche sui chip impattano le borse europee, ma la domanda industriale mantiene i sentimenti rialzisti. Nel contempo, le riforme economiche del 2027 pongono l'accento sulla prudenza degli investitori.",
+      "fonti": [
+        {
+          "nome": "Borsa Italiana",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQUDBNQTRESGVPWnRZSmxWeGVNQzlmS05FaXRhOUFwS09WMHJvaXk3RjV1TW9uZkxwNkdTYmpmUzlzTGItdzV2QUcwNW85RUl6b0JLWnNhemdLZkNVQ0hYX0I2WUxVd0NmSjJlYXVXSzdZSVJ2QmlLT0RFZV8xa09LTE5lV2E2eTVYY3AweXV6dUF5QW1xSmtmaGIyRlhHWjhPTEVIMWM2Qnk4UVdDT0NjSVFfTGs5RzdOMlR2Qm95Y3hEWmFXYWI5SWxkY0xfal8wZDVOYUFCMVNjc2lHTWdUOWMxOHdVT0I3eGhPRmpUTk5mN1ZUWlVTVTFmY0RoTzRHc3VpeVI2RDVrVE0wbXc?oc=5"
+        },
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQUxCRlZTZ1F6SXZ4SGRyS1pFWGdVOFpnZkRqVnlPa25UWmZIbDJLaV90b1VXTWRvQ2U2c2VkQl9KbVQyeDlnRHlCOFgtN0VqVTM4Ui1qczJ5RDB2UGZ3NGlIdXB4dXZtNWhfRW4yd2t2S0dYcHFwY3hraHRvTUxFbHVOVHdINE9OdkhRUXQyNkJuTVE1QlJjXzYwbXpZZlFLcWd1UXd3?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMU1OTFQ4RTVjOVRJX2dUT0Vrd1hqM2VzR1pPcmhVVnB1MGdNOUF6TUFyeFNTNmtVOGZ0ZlhQakI5c2w4bnB1R2s2RFJYdUtIQ012RHJVTTRRZGsxbDNTQkJGOExVaUIyb3pXczJ2bHZ3RE1EUDlMR1haY3N6TnZ4UTBzTlJQalh4Q2Y2QnlmZ2s2SDgtNjlhZ2tKc0RWNEZ2V1Jv?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZk8yd19WcEZsQzFLVDZHVWVjZHRlbzV2MThsc0dyaVVGeE9JMzZ5Z3hPUFc1ZFp6bnhTREgwRzExZ0RYMk9NSzFRaTYtWVVybGthdDAzZDBraGYxMmJwelkybVpUR0k2WFRfLWp0Y0p4VjcxOWJ2LWhaczJCUzZraVpZR0NPMjBnTlh2OThrNzlyVjdxQURHM3BaWS1ZTVFjbVR3Ml9TTGQzSVVCdVpfWk5uLWp4eDM0VlBvdXRlbDY4U2JDSFZCSFFiLWhwU1pxTUpSYUpnY3JQR2thSGt3dndWbW9QY2JL0gHuAUFVX3lxTE1sYWI1OXBIMzZYdGFsUENjeE5PWlF6WnRVaGRqT1pEb1d6WXFlWEVuOU9NellFSlVDTDh2bjJ3QUtsMWZseFRXbFpBVWVtZHlaOFFtQ2FTc2pjWTlHUVNsT1NBbnkzaEhGZG13ekpKZG44ZjRzZzRtNk9mR0FmTWhSYlBvQVFVbERVTW9SVldDQkJ4MDdUNVBRZ1FBYm16dFltd2RiVmtxbGl6UzhLdXh6SEpTV09JZjJvQUtFLV9XZk5lV21ZNS1LeU1DeTUzVTh0WXpCMHA5Ym9qQkhSeDQtX1RYeXpNY3BURU9HVGc?oc=5"
+        }
+      ],
+      "parola_foto": "stock market graph"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "Tra la minaccia di un attacco di precisione di Trump contro Cuba e la crescente dipendenza dagli algoritmi, emerge come l'automazione, dalla chirurgia robotica alla navigazione spaziale, stia trasformando il mondo reale con velocità inarrestabile, richiedendo una vigilanza costante sulla privacy e sulle nostre identità digitali.",
+          "type": "plain"
+        },
+        {
+          "text": "automazione",
+          "type": "unusual",
+          "detail": "La sostituzione progressiva dei lavori umani da parte delle macchine"
+        },
+        {
+          "text": "precisione",
+          "type": "unusual",
+          "detail": "L'accuratezza e la targetizzazione nell'azione militare"
+        },
+        {
+          "text": "privacy",
+          "type": "deepdive",
+          "detail": "La gestione critica dei dati sensibili da parte delle IA"
+        }
+      ],
+      "aforisma": "Il progresso non è mai lineare, ma una serie di salti che spesso lasciano terreno bruciato.",
+      "autore": "Elena Valtieri",
+      "approfondimento": "L'era delle intelligenze artificiali sta ridefinendo i confini tra realtà e virtualità, mettendo a rischio professioni tradizionali e sollevando questioni etiche complesse sulla gestione dei dati personali.",
+      "fonti": [
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOYWFQWVY1dFpUckRHamdfY1lvMGc4aUkxNEYwRnBTaUZyQ3VXY1EtTG01d284NFdpbFlFbUNzWTVjcC1PUzhvdThDMzIzNUlrUHljakhSay1ZalU3MlRWZlZVMlA1MF9EOW5RNU45alpNREY4VEFwRElBUjVMYWRMWUdCNUxCMWJ5WnlWSlYtSVZHTUJNbnk5djFiZFpKaEIteEZ4emoxTTE5LVVlTGlnZk12MERObUI1aldBcnRpOGc4SllDcGlVY0VTbEdXRDJlWUxWXzBiWWJOanBKZGcybmxB?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPalN5ZWZ4VWhrYk9QMk1pX1FOWmtCMlFsYVNpMWJ6NjFNdk5YR2F1YTA3ZHNXUDNjc2JyV0N4Vmlzbm4zWUxpcy1KcnlaYUtCczY5R0wtbTFINkdMVnJoUmppZ1pXZWFIbjhJTDZRdGdKYzVvd3B2MXdKSWM0Tk1ZcVBLQWpzSnBUalVnV3QtUEpZU2xOS0RwTFZmMnpGVm9OdnFJQ25sR3lkWVFkenJOX1doVHNMT3RrdmFUcldELXZaU0J0NlNiNnhRRDAzeG5KdXlQTzMyVzZHNldIOW4xUHZSOS1jZURETFVRRVZINTJnbXI4VDFxQl8xTWlhZTNqcEhXVFJOb3VMenJlNzNydlR0QWpKSWJES1hNTTNpUHUzRHJ0dEZCOGFB0gGvAkFVX3lxTE5SbVZibC1sUHJBOHZyR25nX01XTGg2WGhPOGU2WEpVeExGbGprSld5c2ZvNnM3Q2Q0dWV1ZV9Xck1PQ2xibUpLMDdfWkoxT3FEOWt1RGdHT2Y2cHM4LWVPR2hmaEpid01QcDAxWHN2RVJqTHpEYlF4eGItVWV3LW9RVjQ2TUJtY0xONXBEb3J4MUhUdXZIMnA0M2lXZm15UnVUcS1kWTZDLVpyQWZxZjhMNlJROE8ySWU1NXhIZS1wRnFfdU9qbV9Lek1uZjRQUlpRNktXa1Y1MkRBR3AtazFmczNXSnoya3lndkRqSUF6Nm5VV0l6SzZRYUdPZThXSEp5c2syajc2bEswX2YwU29iQlBmMXl2TlpZSWhtTWNCak9nb0d3aTNsNHkxeko5QQ?oc=5"
+        },
+        {
+          "nome": "HDblog.it",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcFdac3RNRVg3bEZqSmhFeEU4WmpqelhnUUZObWs1ZDNnV3VVVE05WXlwYS1hS2d1eWgxZkZPekQ0ZFlPRWltTTRLT0ZHdlJTRUhsXzUxbUxlSkdBY09uaTNTQzNYRkgxZ2pVUXk1bW1zUG1XT3hCTWplcDhYSWRGcWQ1dFRyT0gxdkJObllRZW5mUEp4Z2lONXhnQjJuUHFiYkgycA?oc=5"
+        }
+      ],
+      "parola_foto": "futuristic technology"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "Dopo il trionfo di Musetti e Djokovic, il calcio è in fermento con trattative in corso per Yildiz, Dimarco e il Milan che non mollano l'asfalto contro il Real",
+          "type": "plain"
+        },
+        {
+          "text": "Sinner",
+          "type": "name",
+          "detail": "Campioni in vacanza senza sci ma sotto i riflettori paparazzati"
+        },
+        {
+          "text": "e la Juve",
+          "type": "name",
+          "detail": "Interessate a calciatori come Mastantuono e Stones"
+        }
+      ],
+      "aforisma": "Il talento vince le finali, ma i mercati compongono le partite.",
+      "autore": "Elio Vescovi",
+      "approfondimento": "Musetti sbarca in finale contro Djokovic; il mercato estivo si concentra su giovani promesse come Yildiz e Mastantuono, con l'Inter che cerca conferme.",
+      "fonti": [
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQVXFsb2xYYzNZTnlOVF9laWhjZUJWX2JXYWRxWF9URXhGTjQzOHlVU3dQTzRFR3ZubDdOMXQyUzFoWV9oVjZGODYwVDc3U2gybHd2MnZ6Mkl6U1AwWmM3eWxkckhncjNfU01KRTdwVkZpVWpjWVYxUEZOZm1kRFdIQWtwY3VHakl4cFVOUXhtc0pTdFlPTzhxSUI1Y2w2ajlIMUthbnIyWHVJS3Y4am9rUGExS0VGUjdKdThqZW13dFJYRk9NeENTdmQyZk1DYTNEbHJLLV8zQ0RUeFowMjVNaGVSRjN2R1p2b0RDbG1zLXFsc3RWRGxlVnRxalpMZGN20gGGAkFVX3lxTE1xYTQ5N3kyVXRPTXZ1bk5DYVR3Zmc3a1I4WFUzQ0RKQUhGZ2JpRU9Oa3VoX3FLUXNSQjZjTThWNEMtcTc1Q3VsQ1Y4OHF2cVVYNXBEUngxQWh0N2dGcnpmMjFwdVBmSks2MTBWV1M3dlNKajhWYlNoNmJJdHZoTnUzeEdHcUhOQkpkOERvbVA1SkNkSEZLcGY1MGxRV0dxRGNPTFFhNnpoVUprYTNOeE5od1lUWGx6U2UwemdmQ2FzMGR2c05FaGctTk1jdkpqNUhLZEhjQUgwYkZsQkp2eU9UVENvZ1hEa2tvUWJHSmhQazYyTWEySDNnV1hYZ2x2TjlQVlVtTGc?oc=5"
+        },
+        {
+          "nome": "La Gazzetta dello Sport",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZURPXzhnWkVtbDI1aGRzV1VHV201Ql9RTS1zeENmUTdVNGlmR2hJbnZ5SzBOV1d4SUhGTEpMdTRuS2VsTmwxajNfU0FJZzZVZWJpVG9PdGJkTXpsYW5DTXcybldvY29QbHFLRWNHcnRBSkhoejNlS3FWdlE0YTI5MXAwX1JtUWdnN3lvV2ctNnFITktLVjZLS1FNcXhadmVxbGZNUQ?oc=5"
+        },
+        {
+          "nome": "Sky Sport",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVEtxN0F3bFpNbWk4MWFPcHh4Q3Y2bU9ZZmt0YTllT20xd2FzajNtZ0VOMWdXRlFWMnkzQ29wR3V4Und2TGRKTE9GUUg1ZmpxVUpLbFZRMFhZNHFjTWhKMG51c25CeldibVNkMVBkdng2V1M1NnNJaGhkU1lDX1M3NEljb2o?oc=5"
+        },
+        {
+          "nome": "Inter.it",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMExOcThSNXVNel85ay1qa1dVVk5fblpURzNpRWQ2Z2dZeXVIbjBHa2xFQkJKM1gxSGNTcDBCNFJxZWRaWkFidE9JT1FEUjc4UHpTOVZZeHY0Y091Z3ZPYi1FX2dBWlUyUmFUVU16ZGVHejY1Z25YSjBjRnk2RGpHSHR5eExaVXFldWxDYQ?oc=5"
+        }
+      ],
+      "parola_foto": "football stadium"
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "L'ultimo",
+          "type": "name",
+          "detail": "Il cantante e protagonista della puntata di Affari tuoi"
+        },
+        {
+          "text": "supera",
+          "type": "plain"
+        },
+        {
+          "text": "Ultimo",
+          "type": "name",
+          "detail": "Il concerto-spettacolo trasmesso su Canale 5"
+        },
+        {
+          "text": "su",
+          "type": "plain"
+        },
+        {
+          "text": "Rai 1",
+          "type": "name",
+          "detail": "La rete televisiva che trasmette il film per la domenica sera"
+        },
+        {
+          "text": "domenica sera",
+          "type": "date",
+          "detail": "Il periodo in cui si svolge la competizione"
+        },
+        {
+          "text": "grazie al trionfo",
+          "type": "plain"
+        },
+        {
+          "text": "Francesca Segat",
+          "type": "name",
+          "detail": "La concorrente che ha vinto il pacco numero 3"
+        },
+        {
+          "text": "affari tuoi",
+          "type": "unusual",
+          "detail": "Il programma di gioco in cui si svolge la competizione"
+        },
+        {
+          "text": "mantiene il primo posto",
+          "type": "plain"
+        },
+        {
+          "text": "Mentre",
+          "type": "plain"
+        },
+        {
+          "text": "Don Matteo",
+          "type": "name",
+          "detail": "La nota fiction che ha visto uscire Raoul Bova"
+        },
+        {
+          "text": "abbandona il palcoscenico",
+          "type": "plain"
+        },
+        {
+          "text": "Emma Watson",
+          "type": "name",
+          "detail": "L'attrice che si è laureata ad Oxford come studentessa"
+        },
+        {
+          "text": "si laurea",
+          "type": "plain"
+        },
+        {
+          "text": "ad Oxford",
+          "type": "name",
+          "detail": "L'università inglese frequentata dalla protagonista di Harry Potter"
+        },
+        {
+          "text": "vivendo semplicemente",
+          "type": "plain"
+        },
+        {
+          "text": "Capodanno",
+          "type": "name",
+          "detail": "L'evento festivo che ha registrato il tutto esaurito a Palermo"
+        },
+        {
+          "text": "a Palermo",
+          "type": "name",
+          "detail": "La città siciliana che ha ospitato il concerto con i droni"
+        },
+        {
+          "text": "è sold out",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Le stelle cambiano posto ogni notte, ma la costellazione del nostro destino resta la stessa.",
+      "autore": "Elvira Velluto",
+      "approfondimento": "L'entusiasmo per i concerti e i reality dimostra l'importanza dell'intrattenimento nella vita quotidiana. Le scelte artistiche, dal cinema alla musica, riflettono le dinamiche sociali e le preferenze del pubblico.",
+      "fonti": [
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQVjhKdGU5aWI5aDFGZzQwZDZ3VHM4YjdzbjR6UFBQa3pqWTFJSk9yVjVTZ1ZMdFJ3UXhxU1lJd3NlNWVJRVMtNFZoZDk0ai1KZ0VubF9DdHFuRmFDOWt5WjhrMVNoclUtVnZXNHN6WXRURDlsWThfYThUd2UteGExMVltUXgyV0RSREpOX0xSbUhhUVB0MWxOck4yTkdDbzh1UFoyOVFRdXpHRjV5dmM0aUszdFNOMXhMSGdDdEhZWGF6RzU0ZHc2UHpRSG9wN0xLR3NSRUlIX1k0MUFtRGdxaC1QUUhIU2tGR3E2bXhjRFYxcUQ3bW1oa2dlTl9iRDk5NlZmcW9WbE5UWmFKM0t6cWcxMnFWTl9yX0ZhSWlhMDk?oc=5"
+        },
+        {
+          "nome": "il Dolomiti",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOE1oSW9oeDB2Z2JlTmNlbUhxa2Vhb3pPbXA0SWFmU1VqZmR5M01namRad1FjSHhQNXpMWWh0dVVjNC0xUTd5T3hhV3dGMlNFTmhQMkZIbzRTbVozMktxQkZOOXV2SWlWRTRqampST3NXX28xY3NyYTd3aktBTFBhSVlYcnJyNktS?oc=5"
+        },
+        {
+          "nome": "Libero",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcVRWdkUyVnY2WEVFWDlUNktMb05Sa0d4VnF2SS1fUWV6TlZvTlh2RXVweHVIZGpPcVRkSWlCbFlubm5IT1JmclJYMGxKWHhuNVFJWE1XWW1lQ1pzMFE5cG5UbnlrQ1pOd05ENy0td0diNEJIXzZZRk91T3RCUTZTelFjOWVjRnJaMl82bjJGcjV4cklNT0ozRDNHeUVBZGNaWS0yU3p1amZXRmRid2IyY0hpOHBSSllEaTNHM1JNaDhYNUF1X0l0eEdLbEU?oc=5"
+        },
+        {
+          "nome": "Leggo.it",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxON3NmOThBdTluTmdHVWVSOF9tX0IyNFFSQnpkWG1fU2UwVmgtcFV6TmZ6VllEcERlSzRUakNIa1J0SHRscnY0YXMtYmJ5QnlqUEcwZEhKZUVhYTJUT0dpTklCRV9aMjR6RmhFNTVkM2NpYVRsSjduWG1OU2RKUlJONVc4c2FDMkNDLUVrMmtydllabXVGSHU2Q255N0lzUzhwTVY3Qm5ySGtyWmFUV0dtbEJKMlp0dDgxOWhCRXdTZFVDOGk4aGU40gGvAUFVX3lxTE04R2ZSWkQ2eER0ZUFmS2UtZUFaQjNPT2loYVpZc0pfSUxPSG10U3RJS2ZIUkQtejNobkViNkgxaDRCZHh6UlV1SjNGTkxuc0w5NG1wakFHVklKb0lYbUgyakJINGx4TFp2UVJmY1U1U3daS2dpY0YtbXZSZTFOZl9yTUNCQWZ5RmNrcHl6bUdrcTJFTUZ3TUdHMHJEQjVMRkxMMF9oODZ0bXNPUUlnRnc?oc=5"
+        }
+      ],
+      "parola_foto": "concert crowd"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "Le stelle",
+          "type": "name",
+          "detail": "Personaggi pubblici oggetto di gossip"
+        },
+        {
+          "text": "vivono",
+          "type": "plain"
+        },
+        {
+          "text": "l'eterno",
+          "type": "deepdive",
+          "detail": "Concetto di una condizione che non cambia"
+        },
+        {
+          "text": "spostamento",
+          "type": "unusual",
+          "detail": "Spostamento inteso in senso ampio, non solo fisico"
+        },
+        {
+          "text": "per",
+          "type": "plain"
+        },
+        {
+          "text": "esplorare",
+          "type": "unusual",
+          "detail": "Esplorare con curiosità e scoperta"
+        },
+        {
+          "text": "nuovi",
+          "type": "plain"
+        },
+        {
+          "text": "orizzonti",
+          "type": "plain"
+        },
+        {
+          "text": "dove",
+          "type": "plain"
+        },
+        {
+          "text": "il lusso",
+          "type": "unusual",
+          "detail": "Il lusso come elemento distintivo del loro stile di vita"
+        },
+        {
+          "text": "si",
+          "type": "plain"
+        },
+        {
+          "text": "intreccia",
+          "type": "plain"
+        },
+        {
+          "text": "con",
+          "type": "plain"
+        },
+        {
+          "text": "i",
+          "type": "plain"
+        },
+        {
+          "text": "sempre",
+          "type": "plain"
+        },
+        {
+          "text": "nuovi",
+          "type": "plain"
+        },
+        {
+          "text": "gossip",
+          "type": "unusual",
+          "detail": "Notizie riservate su personaggi famosi"
+        },
+        {
+          "text": "di",
+          "type": "plain"
+        },
+        {
+          "text": "palestra",
+          "type": "plain"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "set",
+          "type": "plain"
+        },
+        {
+          "text": "per",
+          "type": "plain"
+        },
+        {
+          "text": "tutti",
+          "type": "plain"
+        },
+        {
+          "text": "i",
+          "type": "plain"
+        },
+        {
+          "text": "sospiri",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'ossessione per il backstage è solo un altro spettacolo.",
+      "autore": "Elena Vesper",
+      "approfondimento": "Il mondo del gossip non è solo cronaca rosa, ma un barometro della nostra stessa voglia di evasione e di idealizzazione della vita altrui.",
+      "fonti": [
+        {
+          "nome": "Today",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTA2MUtCcE9JQmlLSEN4ekVNWE1WWkdrSzRUUTNoZ0JWX0kzWGZ2Vng5VzEtUVhVdkQ0S1NzOVJPendxLWtWUGQ1N3gtRkZ4eXFMMnI4X1Y3cFl6RGh5R21XejZwamZqbFNwMFQ2Y3Z3YTk4X3owelJrcXo4SG9sWUNUc2VnMzVRVG40N1Zn0gGOAUFVX3lxTE5NaXRMd0lJUmRuRVF6cVZtSjg1VHh6alN4QnlVcTc4SkNsUG1ERzlaeXE2NDREQVpFaFlHeVdZZF81WFBqN2RXcTEwcEZkV2tlbklCOFU0UnBjWFIyVkMtY244M3hOLXdCRGpCaVpJYkdYd2Rsd3o3eGNzLTFJVjVCSWFNei1WcmtUNjNrU1E?oc=5"
+        },
+        {
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGcySTQxLWVCRUpTN2k2N09Hc1BIYThSNVB5aGltRjU2bi0xYzNQaXYydGdwMVE3Zy1aUTIxWk5PUzJRUG05SHg3SWdkbmJsSzI3Z3VMc1MzVGx6NDNDLURubS1JaUFWcFF6WERzaFFpT0M0YkJ1aXU0bXJ0czZPdzRtWldFcU9STFQ3RENDNXAxQk12Y1dWZGxmX1RFVUJwbnhvREJzNU85aENBUE1qYmwwMGM2UQ?oc=5"
+        },
+        {
+          "nome": "Oggi",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzR5MURfU2VxUEU1bVo4ZzZqS0JDZTBYaWIweHNMdEpDTlNqZzhkNmljUHVOY2FLejJOQkh3cTBUTGQ2MmVrQXMtRXd1X2lhM0hHanJKci1QNW9OT2xWb2lsZ0hDUUZHOHp0ZWhCS0hJeHRRaEhVeVpzRjB2WHdHQ29ZNVZldHRpOWFKY012TnpibUxNNk9Wbk5BUmZRUWRyZThncS00OUhIZTJZWnE0Z09RNjFoQU5SMGRyZEhZNTB3OGZydDlMbHByUV92Xy05U25fMTB6T2d1QWd0eDBpVXhlcFZwUQ?oc=5"
+        },
+        {
+          "nome": "Gente IT",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOTF4UzM2cW15bDVLT1hwZkZXUUVTZGpvblpobXZMc2lSZlFYdExFVUhsbjJYZC10c1VoTDlUdFZ4bXZKcEQteVgwYTRpV0xySy1YcHJzaHUyMEpUYjZWOElNcnBnQm5JcUdwOG5oUnpiOWdSbG5DRUZGTzRIbG9QVFNOUzg4dzNoZndoT2tsek5PRXBpMjc4UG5YbFhEZW80VzZIRUc4YUY2UkVDdFE?oc=5"
+        }
+      ],
+      "parola_foto": "red carpet"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "La crisi climatica, inanzi tutto una crisi sanitaria che impone una transizione EcoDigital urgente",
+          "type": "plain"
+        },
+        {
+          "text": "EcoDigital",
+          "type": "unusual",
+          "detail": "Concetto che unisce economia ed ecologia attraverso la digitalizzazione"
+        },
+        {
+          "text": "PAESC",
+          "type": "name",
+          "detail": "Piano d'Azione per l'Energia Sostenibile e il Clima"
+        },
+        {
+          "text": "COP31 di Antalya",
+          "type": "date",
+          "detail": "Riferimento al vertice sul clima che si terrà a Antalya"
+        },
+        {
+          "text": "la sfida della transizione",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Salvare il pianeta è l'unica politica che non ha opposizione.",
+      "autore": "Elena Mazzanti",
+      "approfondimento": "La salute umana e l'ambiente sono indissolubilmente legati. Il cambiamento climatico provoca nuovi rischi sanitari, richiedendo interventi congiunti tra sanità e politica ambientale.",
+      "fonti": [
+        {
+          "nome": "ARPAT",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ScE45eGxuYnAtQlhSVmZ1al8yenZDZjBwSkNyd1MwXzAtSXdhWkZxdzNFalpNYWNtYkZIamNPTmZtT0FqMGNSWHpHWHJJYWFtSDFhUDNSTnpLRTdiVkpjN1Zpcw?oc=5"
+        },
+        {
+          "nome": "INNLIFES",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9FNTY0T3NaNGRhS2pqNWRHZElQa0JXVU1GNENwcWxGS3MteWlJenJVWXlScmlsNTFDUk9ocHZVTTZ5LUlDWnNMQ2txWnpPcWY4U3lOSWRCZVBsWVk2VncwWFQtYmdnYjhfcnJTam1vSFhTMHM3OTdBb3M5Zw?oc=5"
+        },
+        {
+          "nome": "Comune di Napoli",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcFRLWldBQUVSQVU5MlBiMGJNRHctTlhzM0N0Z1F4ejJnWm9EdlhqQjlMaUphUFlRWTZYaU5NRmUzSU12QzU4aGxYd0hHTGtkV1kzT05UcF9iTGNENFc2dWZKeWRRd1Q3SFJDNGxsMGhYU3hieFlCY3FTN3BBOTlHQ3NLWV9DOUVPazVtUUg4RkNuNExSOGlpZVdLR211eG12bElYb195bHFfdjUybFpvZndWb1pPeVFseDhoX2pPc0RMRThpSHpxWHVCSnFxNHRtS1FlQmtwcnZ0UWZOcG10V2NGNGR0bmFLYnNGQ1BJQzJiVFFGWE55d2VCLTMxNHYtRlE?oc=5"
+        },
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPbkQwUDExNEVVQy1CMms0cUg2MHl6X1c5ZngtNU9jUWdWeU8wY01GQm1WWlNLLWk2X25xNW9xRzFCTm1JcldhaTdnMW9LX2cxN3Q4VWhYV2tHRzRaZHJKVl8wMEI3VFBMWUZWN0otbkVMZEF0TlFkNUhFbHhiMGJmSQ?oc=5"
+        }
+      ],
+      "parola_foto": "climate strike"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "La Milano Design Week 2026 diventa il palcoscenico privilegiato in cui l'eccellenza artigianale italiana e le nuove generazioni di designer confluiscono per ridefinire i confini tra lusso e architettura",
+          "type": "plain"
+        },
+        {
+          "text": "Milano",
+          "type": "name",
+          "detail": "Città ospite principale del evento e centro culturale di riferimento."
+        },
+        {
+          "text": "Fashion Graduate",
+          "type": "name",
+          "detail": "Evento cruciale che dà voce al futuro della creatività moda."
+        },
+        {
+          "text": "design",
+          "type": "unusual",
+          "detail": "Concetto trasversale che unisce estetica e funzione."
+        },
+        {
+          "text": "future",
+          "type": "deepdive",
+          "detail": "Proiezione creativa verso scenari inesplorati."
+        }
+      ],
+      "aforisma": "Il futuro non è un luogo, ma il modo in cui costruiamo il presente.",
+      "autore": "Elena Vismara",
+      "approfondimento": "L'evento unisce il lusso tradizionale a un design visionario.",
+      "fonti": [
+        {
+          "nome": "GazzettadiMilano.it",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXcxRlNfaHlscXRianY1d3hSdGNvXzJPTFpsMEV4X0taZVFiRzY4T25Tam8xZy00VHkwdnBEeVZZRXVOd1JxTkFRRnJnRGFxRVlmMVpGUlNLMElUdHhMbkhqTnBVemlZSWsxWnAxR0xoNjNVTFlBX19BTTgwZ1lnZlJyTjRUZXFydGtiUm0xeW94UjF0d2tYMmlsUFFYXzZFakpuaUs4S1FwQ091WWhadHJR?oc=5"
+        },
+        {
+          "nome": "Vogue Italia",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RlJJelF4ZmVLdjNUU1lmN2FMczdPUnk4ODJPTE9TOF84UC03RS1OU3NZWDZmMy1qaHFuVXh5bDF3UUk0T29Rdk9ldHFYdFRISDVYZkpIbng5NTA?oc=5"
+        },
+        {
+          "nome": "Vogue",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1pCOTkzVWkyUlUzR2ppU0NzTDRzeUVDUmdHYVhXS3dpVkVhMmJJYmFRNndGTy1IWFdSTFpVbGJ0UWQzOFhQajJoYkF0MUFqbDZyVDlnZVdka3Z1ZXlVQ1pYS2dmTlBncmhKV2VmR1lCbDF3QlV4a3h4Y2lsNXY0RW5EVDg4Q2RDZ0E?oc=5"
+        },
+        {
+          "nome": "AD Italia",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV3pmaHpFeHpjazlvUXc5VXFidFJEcHZZOWRsN1Z1cElXZkJDdmRCOENheVd6OGFRNm1qdU9hNlJ5dU81THVqZzc5Q3NVSzFqQ0F3NWRIeWw1U0lUT19DMGFLNTNMTF9DVC1DMDZFY2xCSUItX2FFVXFGWVVsMVVlZklqa0Fjek0xQV9aOVZSVzlIMHMtWjMtWjM4Zw?oc=5"
+        }
+      ],
+      "parola_foto": "fashion runway"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "La crisi immobiliare globale",
+          "type": "plain"
+        },
+        {
+          "text": "europea",
+          "type": "plain"
+        },
+        {
+          "text": "si inverte",
+          "type": "deepdive",
+          "detail": "L'Italia è l'unica nazione a registrare un rialzo dei prezzi, sfidando le tendenze negative."
+        },
+        {
+          "text": "mentre la politica",
+          "type": "plain"
+        },
+        {
+          "text": "in crisi",
+          "type": "unusual",
+          "detail": "Indica un momento di profonda instabilità e incertezza nelle istituzioni."
+        },
+        {
+          "text": "prende strade inaspettate",
+          "type": "plain"
+        },
+        {
+          "text": "con il cambio",
+          "type": "plain"
+        },
+        {
+          "text": "allenatore",
+          "type": "name",
+          "detail": "Il ruolo di Carlo Ancelotti è al centro delle trattative per la panchina."
+        },
+        {
+          "text": "e le ambizioni per la ricerca spaziale",
+          "type": "plain"
+        },
+        {
+          "text": "IRIDE",
+          "type": "name",
+          "detail": "Il programma satellitare per il monitoraggio ambientale e la sicurezza."
+        },
+        {
+          "text": "si rafforzano",
+          "type": "plain"
+        },
+        {
+          "text": "nonostante i problemi sociali",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il cambiamento è spesso la sola costante in un mondo che sembra voler fermarsi.",
+      "autore": "Elio Romano",
+      "approfondimento": "Il rialzo dei prezzi immobiliari in Italia segna un'inusitata eccezione rispetto alla tendenza negativa che colpisce le principali economie occidentali.",
+      "fonti": [
+        {
+          "nome": "Euronews.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRkU4UzQ4M3dvLUtuZjNHUDE0U2JEQUZTRVY1OUYzNkhfbVRJYTJ4V25qZlhWUVd5eTFlU3BuQXVaSjV3bDU4ZTZhTUw5NFFwVWdJTVpWcndHVmtMcTh0SHdQOTJnNnF6SnRUY05VUjFPUkdjWkJyYlNod3JUeTkxOFVROU1XYlcxUnpndnJiNGYzV3ctR3NGS0ltdE01RkhJc1lBQ0YtOWJZNVE?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "franceinfo",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWWlTbkxsM3hyM0pELTNacjVSNzBFenJTLWpETmU4X3JwZkZ5SVItTjBSWTYzUEFlMUtBbi1FYlBhNzFEc2F3S2ZFVzdmeHQzbUxtZ1RoZTFkeVZ4cWxRV29reklLZEZCcmIwQ3VkOGRkNzNDejVRVXdnX08yXy1VQnBnOFBFR0FobngxcW1STkV6SmJyWkhrdFg5Uy1ZQlNNdGFUSFJ1Z1RGY0l5WnhOX2xkMkFBbDRyM0FJTEo5SmJFQ2ZNYTZpdHlQWVg0XzhuLXNvVFlpTUVvajM1RGQwUGhGT2o5VldKeHQ5b2FkSmE?oc=5",
+          "paese": "Francia"
+        },
+        {
+          "nome": "新潟日報",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE92ZGlJN3BnUEIxMXZJMEt5c0d1QUwxdEFuZTVWVnNVU29ZbDRPOWV4VG03REMwSld3LVJPYmlDZ0dUUW1OSW56RVVlY0o4LXJOalZOYjdnTHd1N0hGZXc?oc=5",
+          "paese": "Giappone"
+        }
+      ],
+      "parola_foto": "modern skyline",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    }
+  }
+}
