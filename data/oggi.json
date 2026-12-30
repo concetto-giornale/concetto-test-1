@@ -1,444 +1,261 @@
 {
-  "generato_il": "2026-12-29T22:21:06.188Z",
-  "data": "2026-12-29",
+  "generato_il": "2026-12-30T15:02:30.082Z",
+  "data": "2026-12-30",
   "edizione": "sera",
-  "id_edizione": "2026-12-29-sera",
+  "id_edizione": "2026-12-30-sera",
   "categorie": {
-    "italia": {
-      "id": "italia",
-      "label": "Italia",
-      "segments": [
-        {
-          "text": "Il governo",
-          "type": "plain"
-        },
-        {
-          "text": "Meloni",
-          "type": "name",
-          "detail": "Prima donna presidente del Consiglio"
-        },
-        {
-          "text": "ha varato",
-          "type": "plain"
-        },
-        {
-          "text": "la Manovra",
-          "type": "unusual",
-          "detail": "Testo unico di bilancio per il 2027"
-        },
-        {
-          "text": "senza",
-          "type": "plain"
-        },
-        {
-          "text": "tagli alla sanità",
-          "type": "deepdive",
-          "detail": "Controversia sui finanziamenti per i servizi pubblici"
-        },
-        {
-          "text": "in un anno di",
-          "type": "plain"
-        },
-        {
-          "text": "casi di cronaca nera",
-          "type": "plain"
-        }
-      ],
-      "aforisma": "La burocrazia è la storia scritta dallo stato.",
-      "autore": "Francesco Vivaldi",
-      "approfondimento": "La nuova legge di bilancio introduce modifiche strutturali, mentre i servizi sanitari chiedono trasparenza sui fondi. Il clima sociale resta teso.",
-      "fonti": [
-        {
-          "nome": "Il Sole 24 ORE",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSUlxbUFyZlF1a0ZFX2trUzgzTzJKLXFfWHd2Z01NOHpkeW40bUlKYTBWd0lSeV8zamlsZ0Z5Nk5jRFhHeDIxbEh2S0o5Wm5KZ3NBOUFPbkxUdXRQSTVyYmxZZEZ1NWQ5VVZ0MWRMaHhyb05uNkZiWTJWRk9yVVhBaFJBOA?oc=5"
-        },
-        {
-          "nome": "Il Fatto Quotidiano",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXzZGN2ZlM01kcHBoWTlIN0NPeEVkWFFoZkdFQU5vdHljRWRXX212WmYyM3hQc1B5d3JkVVhFUXVLLXJvUlh2Rzh2U1NmMHZiVWpDODFQRkpGcGQ1RVdnOHlKTzVfa1VJUFR1TExmTFBGcDR6cTF2UGxQbzJPUXNRVkU1YzlvNFNYTGZLNTVqTVJMcEdqNEhLWUZjNUdSNGFESUpOWmtfMkFkQ3c5eGhJ?oc=5"
-        }
-      ],
-      "parola_foto": "parliament building"
-    },
     "esteri": {
       "id": "esteri",
       "label": "Esteri",
       "segments": [
         {
-          "text": "Nel caos globale, dove la diplomazia vacilla e le guerre sconvolgono la vita quotidiana, una singola notizia emerge: Gaza raggiunge 75mila morti, mentre Putin e Trump negoziano una tregua.",
+          "text": "La diplomazia globale affronta un periodo di profonda incertezza mentre USA e Russia si sfidano in Ucraina, con la Cina che costruisce una portaerei nucleare e l'Europa che introduce restrizioni sociali per i giovani.",
           "type": "plain"
         },
         {
-          "text": "75 mila morti",
-          "type": "deepdive",
-          "detail": "Il bilancio tragico della guerra a Gaza"
-        },
-        {
-          "text": "dove",
-          "type": "plain"
-        },
-        {
-          "text": "la diplomazia vacilla",
-          "type": "unusual",
-          "detail": "L'incertezza nelle trattative internazionali"
-        },
-        {
-          "text": "e le guerre sconvolgono la vita quotidiana",
-          "type": "plain"
-        },
-        {
-          "text": "Mentre",
-          "type": "plain"
-        },
-        {
-          "text": "Putin e Trump",
+          "text": "Trump",
           "type": "name",
-          "detail": "I leader in una difficile negoziazione"
+          "detail": "L'ex presidente USA, attivo politicamente nel 2026."
         },
         {
-          "text": "negoziano una tregua",
-          "type": "plain"
+          "text": "Russia",
+          "type": "name",
+          "detail": "La potenza militare impegnata in Ucraina."
+        },
+        {
+          "text": "escalation",
+          "type": "deepdive",
+          "detail": "Aumento intenso di violenza o tensioni tra nazioni."
+        },
+        {
+          "text": "Cuba",
+          "type": "name",
+          "detail": "Il Paese al centro di attacchi USA e minacce politiche."
         }
       ],
-      "aforisma": "La pace è un'ombra che fugge quando la vita è già stata calpestata.",
-      "autore": "Elara Vantablack",
-      "approfondimento": "La guerra a Gaza ha causato un numero tragico di vittime, mentre le grandi potenze negoziano tregue incerte. La vita quotidiana è sconvolta da conflitti che sembrano non avere fine.",
+      "aforisma": "Il potere più grande non è chi colpisce, ma chi sa guardare senza reagire.",
+      "autore": "Elena Vane",
+      "approfondimento": "La tensione globale è alimentata da potenze che si contendono influenza. L'Europa, invece, affronta sfide interne come la riduzione dei diritti sociali per i più giovani.",
       "fonti": [
         {
           "nome": "Sky TG24",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OU1V1WG9jVFBwYTVLNXZNamJQaEhjWmxkUkE3UjhVclBRV2IzaGVQSjY5SmtRTFNMZ2Q5SEpLdWx2VVdiSjdMZGdlWER3WkhZWW53QkU1aHJ6aWJtTmtaS3BDU2liOUp3QWV2dENvSDNERmg2TFl4YVNMaw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE51a1pGRWpid2FnMHplYnpkRDlDOGhWMHRHR2pLeWRQMGxubDdYcnRwdWEwRnE1MEhpX1lYYW1HWVNEN2RMLUo5SkFzZnFZUGZuUnlFVy1Zc0dlVl9kS05sYmQwTTByWEk0bG9pMVZJR1pSNHRB?oc=5"
         },
         {
-          "nome": "RaiNews",
-          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNNVFhNXBHcnhxNXc5Z1FmcDg2LUNBTmgyc2d4N2IyTE9LcGtySUVySkhzU2duWkVhN19RdHVnQ0hvcWNPek5ZYzVmMGlnTS10WE9iV25sNHE5bVA3MTAwcXo5RktFUDIyYnBxSG5fLWJlNW96Unk5X3E2RXBNaVFSRVlQcGZQbUY3TkJudU5PY281M2czUkZxdTA3NWN0SkozajFTV1FpMV9UN2E5S180Q1RaLThLbHppYUpIN09YSmlzUGFVSGkyTkl3RHg5eVdCd1pxMmo3YkRrUDZxMGVlb0kweDJ6bmpWVWVlVlRJWjl3UWRONHMwdGR1NkhnZzZNM3lhemg4MGxNNUcyc0lVNldIUkhxUEpBUWZyZjF30gGjAkFVX3lxTE9rMng2WVd3cmttMFFwbk9Uc1o5VmpUazFmdG1sZDVnejE0dDAxa0FveXdsOXZiVkdxNHk2YVZBM1QxZlhuenlqbUk1b0Y4R3AwMUcxS3hCZmJiT0daY3JieHRDZjgyQXd0cWhOd0s5b1dQUlFTcnQ0ZllNY25VSW5ocDBWMi15U2JUc3BRZnh5VTNaRDhONGstams0dkNJZmpCUU4ySlM5ZFJOQTJ6TWljeWppM3hUSlFiMFBMX3FacmZXU3dEYno1dHR2VjYyR3BPWDdPZUl2R0h4dnUzeUVjcklrdUxhRWtPeTJ2X3JLZ3o0NWtRaE9RZEVCQUtGaUJ1bDdhVmcyZUhKaV9ja1JOLW9ncVhNbFFTVTNMS0diYTNiUQ?oc=5"
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbHRpUWZ2bnlveVE0X2puVDk4ZkREcjNiVGpCeUswT2lQYnZVNFVfREVWbV9UYmF3MktrV1ZuYnAtakJKQ2cwQVZEVTFWSWxQa3JoZ0VhblBfVjg4RnFBZ0dEVjczdGQ5YS15cGV1SkxubE1GVy1CWm14UkJhRkZVYXZFckhETThURFB3Ym1LZlZuVHFmbXlYYUowTjZyMzFnUFJZRnBjTFdpcXNzVksxdlJaaW0yQmtkSG1qZGlYMndPVmk3TVlHVENWRjdxOTZnZzZkTWVOQ1dTT09HNnU5Q1NOZWtGMjl2X1AzSWtnamIzdlo1ci02dEJQUHN4MUNucnBGcVNJMDBLMVR4MUHSAZMCQVVfeXFMT1hPVFc2d0tQLXdFanU0U0o5S1ZSWXNReVVJdnZueTdZSUVJcVBMSHFMYUNtUm5lRHV3bXYtN05naEVsbXNVWm9mUGIzb2M5YVN6VXJMYmdKWXIwMlJQWU1CWUZSX0hQell6SVFQZFlOdXZxZUhHTG1wMGZEWFVNazM3YnJLMmVLTXkwcU1CZjI1MnhpNEw2NVQyZ3k3MERyelBld2tnWVdFLU1JQVgtb1NSV0pPb29zaERtRXM4WXhQdDlZZGxWbmw4SVpnNzI3bkpVbnE1UFVPZDJGenVSQ2tCVDZvcjBocUpiZ1RMUUR2RmNlRzNfYUprY2lKSjd6NE1lQ0ZQTDZ3eGpwNjM0aG1mY3M?oc=5"
+        },
+        {
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNNmswckV6dk9DQk9wUlJQR0x3M1JZbHBRUG8xalJOMEFHQkdjVHpzb3NlLUdwcEhIS0dMLWVOdHB3YXU5OUlRUWxJY1RORk0tZ0IybEd5N0dhbWhXOTYtWmlwLXVEaldQQ3pCbzhYbVRLQnRxelM4QVQ3aXFzQUlBUmloQ3BMMWFyVDdOcWdNYmVzSTE3Wkh5T1EtdHp4d3dUNXZVTDRDZkU5T2d6QzFqRTFiam41N2pqeDlPNTlHWVE1STljN0lUZG9UNlhrRG95WGo5Q2lFcEo3cnNNbmRJ?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUHBvOGo1T0ZKYTEzM1Y2WHhMUlUxcWZTOVR3LWNUeEg5cTJUTEJtakczRTltZEZmeGYxRVhZMW55bEVjLWttQ2JzZ1M3YTE0RmNTVkJla3llRFpwUmlJWWQtN2t5UGkwZE9SVTdQVFB3Z251SUhoT1B1X29jM0E2LXA0aFl1UW55SWlvTzhmVkRhUkZkeS12eHZoR1d1M2dGaU13SGhMV1JubnVId1BjNERweFhfMng0Q29RS0ZfdkXSAcYBQVVfeXFMUGVWdkc2NzZGTEpCUkxhNHFZZGR5M0N1SWc0QlEyWXpSMDlKX201Mk5JbWJiNGNPQkNKXy10eWJreWtUTkxwZ0NMSkFuZFJaODBFSTR0OXpMOExxSXNQTXhhc2huelVtblVGQTlPYVNocVhZc1MybHc0cnRPelRvZzlFMnppZ2FYVEpIUzBKTFFjVVdadWh2ZVhYRS1hajY3ZnpfT016WGhkbU5xYTFKWDNzcE1nbVU5a2U1bUJWSGdRNjVRVVlR?oc=5"
         }
       ],
-      "parola_foto": "war zone political"
-    },
-    "economia": {
-      "id": "economia",
-      "label": "Economia",
-      "segments": [
-        {
-          "text": "Piazza Affari",
-          "type": "name",
-          "detail": "La principale piazza borsistica italiana"
-        },
-        {
-          "text": "chiude",
-          "type": "plain"
-        },
-        {
-          "text": "in",
-          "type": "plain"
-        },
-        {
-          "text": "piccolo rialzo",
-          "type": "unusual",
-          "detail": "Growth in low volumes"
-        },
-        {
-          "text": "con",
-          "type": "plain"
-        },
-        {
-          "text": "cautela",
-          "type": "deepdive",
-          "detail": "Investors' risk aversion"
-        },
-        {
-          "text": "e",
-          "type": "plain"
-        },
-        {
-          "text": "nuovi",
-          "type": "plain"
-        },
-        {
-          "text": "bonus",
-          "type": "plain"
-        },
-        {
-          "text": "per",
-          "type": "plain"
-        },
-        {
-          "text": "l'Ecobonus",
-          "type": "name",
-          "detail": "Bonus for eco-friendly renovations"
-        },
-        {
-          "text": "del 2027",
-          "type": "date",
-          "detail": "Fiscal year 2027"
-        }
-      ],
-      "aforisma": "Prendersi cura del presente aiuta a costruire un domani più solido.",
-      "autore": "Giulio Verdi",
-      "approfondimento": "La Borsa italiana risponde alla cautela europea con movimenti marginali, mentre le politiche fiscali puntano a incentivare le ristrutturazioni abitative per il 2027.",
-      "fonti": [
-        {
-          "nome": "Borsa Italiana",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVGFmZjdPd1dyUnhiMmhXaUV3X2Vyc1l6NXd3b2I0RkZVYXVPV1hoVnR2a3dwRDFCSXNBdVpKZTVrU09IZW9hblBHTlprdWptNGhVbFc1UFpuV284RzN6VUFueWZ6LVQ4VVhaX2phZEtpb3VZazMtNUxSeVE1MGd6b0ZmMnNlaEZLTEhYdmp2V3VpaldvTXkxSGlPODlYQWNqZGNiTTRLMEZFaC16ZGJrOU9Sb3U4NlpsZ1lGQkN3LXhLR2ZjSXZWUzlNODR4VUxKcUx4TGVaU1M3NTdfMXhfeHFvdFBKSDRibDNsYUVB?oc=5"
-        },
-        {
-          "nome": "Fiscal Focus",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQOUtROU16ak01U05rSDUtVUVLcV9Wd1pvSVctWUJzb2ZoYVhLVGdnZHZ5c3U0WWpucUJaeGZZQVZsMzBxaWlzNzN0SWsyMnZNWGR3YVc0SW1iX0RBeF9Ob2h6b2xGVUIxRUpUdXlVakVKejlIaHlzTE5iREZuanJuUk9KbnNiUXhRaUkyWHN3cEpPUEQ2QXdSUEFKa1c3TGZMbS1FZzhWNU1Jc2NFTmZSWG1uZmFwRU8xNEV3UnM3MVpnYXhmTHpHUzBUdlFQeHloaTlWWlhjckhiQ05BWXI5SzhLLUlDMjV3cWs0b1hQMA?oc=5"
-        }
-      ],
-      "parola_foto": "business meeting"
+      "parola_foto": "storm clouds"
     },
     "tecnologia": {
       "id": "tecnologia",
       "label": "Tecnologia",
       "segments": [
         {
-          "text": "L'eterno conflitto tra innovazione e sicurezza",
+          "text": "Il proliferare di tecnologie avanzate e il potere emergente di Intelligenza Artificiale creano un panorama di potenziali conflitti globali e vulnerabilità critiche.",
           "type": "plain"
+        },
+        {
+          "text": "Sam Altman",
+          "type": "name",
+          "detail": "CEO di OpenAI oggetto di speculazioni e indagini"
+        },
+        {
+          "text": "Cuba",
+          "type": "name",
+          "detail": "Regime in difficoltà con accuse di droni stranieri"
+        },
+        {
+          "text": "Cybersicurezza",
+          "type": "unusual",
+          "detail": "Sistema critico minacciato da continui attacchi"
+        },
+        {
+          "text": "Starlink",
+          "type": "name",
+          "detail": "Antenna hackerata da studenti premia SpaceX"
         },
         {
           "text": "Google",
           "type": "name",
-          "detail": "Il gigante tecnologico protagonista di recenti cambiamenti"
-        },
-        {
-          "text": "prende il via la rivoluzione digitale",
-          "type": "plain"
-        },
-        {
-          "text": "di Sam Altman",
-          "type": "name",
-          "detail": "Il CEO di OpenAI è al centro delle notizie"
-        },
-        {
-          "text": "con un'esplosione di invenzioni e minacce.",
-          "type": "plain"
+          "detail": "Rete IA compromessa rubando il codice di Gemini"
         }
       ],
-      "aforisma": "Il progresso è solo un altro nome per l'ignoranza.",
-      "autore": "Egidio Spada",
-      "approfondimento": "L'evoluzione tecnologica accelera a ritmi vertiginosi, ma introduce nuove vulnerabilità e dubbi etici.",
+      "aforisma": "L'umanità crea strumenti che prima o poi le torneranno contro, come spade di doppio filo.",
+      "autore": "Elio Verlaine",
+      "approfondimento": "L'IA sta superando gli umani in velocità di apprendimento, ma la sicurezza digitale rimane una preoccupazione globale.",
       "fonti": [
         {
           "nome": "Corriere della Sera",
           "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNR1dqQS1FalJRTkt6dzRjTjQ5Nzc2bUhRYllyaEVRbUdlV2VrWXdYRUduVTc2NC1BUDhtUE0wbndYTmFTT0RzUXVTcXdEZFNxMjA5SE9XUm02Z0RKQm53UVZUMEJPZWZkbmh5UERUYlRWUThmUkhsSzdhamo2WXRTVHBfcncyVEZLYzY3ZUM1WnFGOWZKWE1nNHhDd1lOYll5UzR2eTBiODJQRVNaYW1sOTQ3OW9BeEtZZl9tLVNaQ3FmV3RuSDlBM1JCSy1DRUw1dHE0WFpQUHRINnBqZXc5bWE5UjdFcmlZS0h3Nl9veUhzUUE5cHhDYkN2b0J2N2RLU0l6OWk0UXFNZjlOQlRJR3FwNjNPTG5pTVg5TGM0ZHdlZ242M0VKbTh3?oc=5"
         },
         {
-          "nome": "Libero",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNamVzcWZkdzJaU0RlZjlBak5VS2Z0d3g3b05OTEt4ZkxWc1J1MnVfRnM1a1BUdS0yRlYxeHFscmJrQ0llSUw0SHFNeEc1Q0xOT2FBdEJLRG1VbG5oZU9SdnBScG9ld1V4MHZZRXVKdEw0SEoyd1lueWJReG5PcHhBeGxNOVVfUERNaG0xWU0tWkY0RjRoWDNTczg3Qi1wT0xTZXpDWNIBqgFBVV95cUxOM0t4NV9NRjd5emZIdkJXamhKcjZzT3Q0Wl94aTM5V2FuZ2NDbnZMMmJKU3pQdkx5VUhuZm56TU5yWFRlaTR0NVo2anNabWJTSHNyTS01b1E1dlBGTEY1UndpYmVZSEpGU3NYUzA0S19xUFBVcVhITk1TdGZLU19nQVdaUHEySTVsTmJjYlp6TzJXZWt0WmwzdDc0bTV6SmdZTkdkblhWc1RuZw?oc=5"
-        },
-        {
-          "nome": "la Repubblica",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSEU4bjdqMXZhUnFVM2JTMmx3Y0hiaWFfZDJTbVlJb3UzOHhOUmFTOEgwUGJNb1NwanIxc1JMR25wU3Nxc2JidHdnSER1UTd6NThva3RnN2NRRUpmcHl5WlZsQnlDRnRESUpEV3N5LUpfbUtNUjhReWFPeHZpOVU2MXNPcllzd2hFNk1TNXMyZTRyYW16MkNSZEtjcFd6bzJiSTFnWHJnNVNGSU10YWhxSlZMaHo2UGtCMnF3QTVJR3Ytbms?oc=5"
-        },
-        {
-          "nome": "Il Messaggero",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOb0ZsNkFxd05HOUhac19nZG1BWUpPSWdPazlUeWd5WWVodXNUX0NKR2tTY0sydVZTT0NROVphWGZzRDJHZmVfTkdvZnFUVlVZUjJpNEhid25BY3NrYVFiNy04SlVaT3JLdVFoV1owRDhvX0phYVRYalFBMWdNUUZ2emFwSjg2N1YzQjlJRHdaazBzM2d2SXJFUlptTHLSAaIBQVVfeXFMT1ItdnRtX3drVGt0OUZmUXRhenM3REIwbHhNSVJwOWRwMHllMnJySGJXdEd3VVRZZ1RTSTcxUGplRjdXV0oxNVA1Qmh5SzFfU0ZVaTY5aC1PMG1DcEhSNnQ2VUpKY1dBMzR5OVk2ZVFDYlVZNGdFcTRUc2EzOFUtZGVEaUp0ZG1oM1dqRmlwZ1lMTDJkdlV1Zmp6X2pQYlNqUkh3?oc=5"
+          "nome": "Tgcom24",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYUp1WTJWM3dEOWZXMW1FZlRmaEdfZXdCUHVZM1RmWEM4cU80Qzl6RVMwVHVmXzEyeFpudjEwVnk4VTZaOXl2TVZGV3Y4dEJabXc0amplSHFOc2JsUmp0NTBweklxREE5My1ZTVJKS204YWdMR3l6UkFEaE5vbktISHptRkwxbHBOdzdWbkRUYUdxRnlDVmNJN3ZwSGdHNGNPeFdZdzdB0gFoQVVfeXFMTnR6VWMzTmV6OWVKSmwtZW40TzdUX2N4TjNSMjlXUWFoeWlZY1dTdFdraTJvZGJEZ2tHeVpMZDgtM016enVTclp3c3VYektPYVZrNUlVU0hyRXoxUk1JcHJjV2ZfV3RkT0s?oc=5"
         }
       ],
-      "parola_foto": "future technology"
+      "parola_foto": "cyber attack"
     },
     "sport": {
       "id": "sport",
       "label": "Sport",
       "segments": [
         {
-          "text": "Lo spettacolo del calcio e lo slalom della Coppa del Mondo si intrecciano oggi tra gol, rimonte e grandi nomi internazionali, con l'Italia protagonista indiscussa. ",
+          "text": "La Serie A si prepara a un cambiamento epocale con il ritorno di Conte alla Juve, che deve risolvere i nodi societari e il prezzo di mercato di Endrick, mentre in campo il miracolo Como si confronta con la crisi del Milan",
           "type": "plain"
         },
         {
-          "text": "Gosau",
+          "text": "Conte",
           "type": "name",
-          "detail": "Luogo della gara di sci dove la Mea ha ottenuto il suo miglior risultato."
+          "detail": "Il tecnico che salva Allegri dalla panchina"
         },
         {
-          "text": "Musetti",
-          "type": "name",
-          "detail": "Tennista italiano in lotta per una racchetta d'oro."
+          "text": "Miracolo Como",
+          "type": "deepdive",
+          "detail": "La striscia positiva che ha colto tutti di sorpresa"
         },
         {
-          "text": "Riad",
+          "text": "Milan",
           "type": "name",
-          "detail": "Città dove si disputa la sfida di tennis."
+          "detail": "La squadra che cerca un nuovo numero 9 a 70 milioni"
         },
         {
-          "text": "Napoli",
-          "type": "name",
-          "detail": "Squadra calcistica che ha coinvolto vari giocatori in questo giorno."
-        },
-        {
-          "text": "De Rossi",
-          "type": "name",
-          "detail": "Allenatore in cerca di attaccante per la sua squadra."
-        },
-        {
-          "text": "Golden State Warriors",
-          "type": "name",
-          "detail": "Squadra di basket NBA che ha acquisito un nuovo giocatore."
+          "text": "Contenuto",
+          "type": "deepdive",
+          "detail": "Il concetto che lega la gestione societaria al campo da gioco"
         }
       ],
-      "aforisma": "Lo spettacolo non è tutto, ma è la forma in cui il gioco si fa bello.",
-      "autore": "Giulio Marangoni",
-      "approfondimento": "Il calcio italiano cerca nuove soluzioni per aumentare l'attenzione del pubblico, mentre lo sci e il tennis offrono momenti di puro spettacolo tecnico. La sportività si esprime sia sul prato verde sia sulle piste innevate.",
+      "aforisma": "Il mercato non compra talento, compra la capacità di gestire il caos.",
+      "autore": "Egidio Bellini",
+      "approfondimento": "Il mercato del calcio si trasforma in una sfida strategica dove il prezzo del giocatore diventa simbolo del potere dell'allenatore e della dirigenza. Il miracolo Como dimostra che la qualità poteva sopravvivere anche senza soldi, mentre il Milan affronta un momento critico che richiede decisioni coraggiose per non rischiare di perdere la propria identità competitiva.",
       "fonti": [
         {
-          "nome": "FISI | Federazione Italiana Sport Invernali",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOGMxQm5qaWIyYlJpRzh2NjNqc0NnUXBzNXhNMUF4ZEJkVDN3b29OVmsyY3Y4a2FzelFfTklJZVA2M3R3dXJXaGdITlg3TFB4dVNmQTA3T3ZmUVVvLXVrdmstNXNJcUZXaVVienNLSWV4ZS1Mejg5cnFkZXNUUmtwRlRYdVlNRXNqTzl4c2N5dVBXU0loVnpNekk5U0tnYXZqWHhVMy1FeVN6UQ?oc=5"
-        },
-        {
-          "nome": "ANSA",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPUklIWEhaaXgwd3JSTGtFYU40UEZTWExKbTVSZGk0alZ1S1RMNGJzblpDUjNpNFI0ck90ZmxvUHpFQ0NsRWdFeGY1el9BeDgzTWxpQmJTblRPZTBfZkI3U3BaRHl6Vld0Mmk3cXRITjVGS0xYY2h6MDNGLWdmSlJpaUI4Z2JXYldlbjBULU1YU0IzYlBYMUh0VWdiUzZlWUVDQW1acDlmcWJldHpfR1VHcWE5bm10R3h1X2FqdDl2VlNTLWdDMFk3NGFnOW9VR09teEMxU0YwN1FjakpySGhrcjM2U2Y5VEJNa2Y3QTFYWU83MVBVUGNIbXd0WG9LSGkwaXfSAYcCQVVfeXFMTnNoZHhTdmFCdFBsLXd1b3plV1JxRm9xeHB2VHE1SEJQdU9xTV9sbzZWNEFNekFyZWJmX1YyTTJlS01wMi1ZZTlOZ3JrU1Q5TXFPbTF4R1dUS0NRQm5TV0UxOTVtN1p6b2FyRl9WbUp5bS0yUlRlb1dfcGtMZ2JDa1lfXzR5Q2Z6TDVQc3BzeGxobTFEZFNjOHFkN1F0V0xNVHJRREVnbGRhR0NfR1VGTWo4VGFfWm5kazJZU2xvamsxR1c4NWNEYTV5QXprMHFVaEhSNTdsT2tZS1NPYnFjOWQ2WWV5T19rcHFXZW96R3NOeXB2WWRJR3NPVjZiQVlNaXVWdEYzLTA?oc=5"
-        },
-        {
-          "nome": "La Gazzetta dello Sport",
-          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPcVctX2N5SEt3Z3pZdGhPRXlGRlp1OXVsd0dwWDA1c0J0ZlBEaFo4elJBWDRlMVYwTDBEMmdTOWlVd2x3QURJQU9sb3o3Q0JUX3IyR1JIR0pYQmwxT1VTTi1ITXJZMThpZTBQUnJ6QXRmWHhkaUtyaElXalgzbkhTZWdHaUxIazJVRHZha2NDN09qNGlENm1vaVBRcEhDaUNra3YzTjdKOXoyY1dERjRsVDI3d3JKUUZYXzNveGNJRC1SeUZKRloxREpfMXlOY21ad0lPb01oUWpxZw?oc=5"
-        },
-        {
-          "nome": "Tuttosport",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNT25nZ0I5QmtYN0l5T3Y0dThDQllQcDlUMDFmd0pLVjI0c0JlRWVzRDMzbDNyT05EU1MwMEI3TERFMzd1ZVBUTHM0SE5vajFuR21WZ0tEU1hzUk15S0gwVDZybF9fcmdrZjdBdFppZ2lmc1owSUVOQV9xVF9RTVJRTU9EQzVVenR3SDRvWDFzenVtdWJ4bWttZV9RbXlWT2xIWjRFV0RENXE2cklpX0o3ZUtaOW10YUJqc3RhZmExSGFJSVJvMUFyYXJRVTE4RU5SaU42T3E3Q2VXNzVidV9CNDhLV2tLVkxWc3kwYm1DLVJpY1nSAfYBQVVfeXFMUHlrLWl6WDRkYmdyQmt2cnBEWC1RTzI2QTFVOW9CM3NMVHdSOV93Y2N2TGFZdE5IWmVqV2tKc0FnRkpJWVgzNmJKaFlFX1ZSVi1MakFRckRpdDJkT0hIV0RiNDZJanRwWFdOUVpvcXJmNTFITGJIbFZsTVZ2Y0NnaFF6Smh0TWs2Ukhmckt5X2lSczVlT2p3ajd5RXN6T1ltdk0zY2Zwd1hkbUdHaXQtZmtGOGVEZV9PUFk4X0tmRlYwTmJmM2ZzelJUN1Z6aTVhRWc3dEdnQ1hCQXlWNDE4YV8tRHRtLVlBNldwVEJ0V3V5SHBrZ2hR?oc=5"
-        }
-      ],
-      "parola_foto": "football stadium"
-    },
-    "cultura": {
-      "id": "cultura",
-      "label": "Cultura & Spettacolo",
-      "segments": [
-        {
-          "text": "Cultura e spettacolo nel 2027 vedono la morte di Piero Castiglioni, la morte di Eve Brenner, il capodanno con eventi in piazza e concerti di cantanti famosi, il ritorno a Harry Potter e l'arrivo di Sanremo con nuovi nomi e le confessioni degli artisti.",
-          "type": "plain"
-        },
-        {
-          "text": "2027",
-          "type": "date",
-          "detail": "L'anno in cui si susseguono i grandi eventi culturali."
-        },
-        {
-          "text": "Piero Castiglioni",
-          "type": "name",
-          "detail": "Il celebre architetto scomparso."
-        },
-        {
-          "text": "Eve Brenner",
-          "type": "name",
-          "detail": "L'attrice di Star Trek scomparsa."
-        },
-        {
-          "text": "Sanremo",
-          "type": "name",
-          "detail": "Il festival musicale con i nuovi protagonisti."
-        }
-      ],
-      "aforisma": "Il tempo trascorre, ma il fascino della musica e dell'arte resta immutato.",
-      "autore": "Elena Moretti",
-      "approfondimento": "La morte di figure iconiche come Castiglioni e Brenner lascia un vuoto nel panorama culturale, mentre eventi di massa come Capodanno e Sanremo dimostrano come la cultura continui a essere il motore sociale.",
-      "fonti": [
-        {
-          "nome": "Il Sole 24 ORE",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdW9Od0FWMXRXOC1LMFN1SzMyeW8tSXhfWWJHMXgycGREZzNQUU1kVkd6VS00Q3JDZTdOeTNnMUhqUEhkbV9xcjBHZ1M5WGJKZ2cwMDNULWhRZFV1bXlGMGUxX0FkOXZSc3VxOTdHc2hUNTBaQjIzOWY1ZGNkN1c5OUJydTUyQ1dxRTdzRm1MTkZkX0Q1LTNtdTA3alJSZm9zUDlQNjNuLTM4UQ?oc=5"
-        },
-        {
-          "nome": "Tgcom24",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVzNMUndwRk90WWgwOFlpYk13ak5oQW5FeVFHbC13N1pBSmswaDRXWEpGVDhPQUxscklxRWhsVEdhOWQxc3htV3lGc0JaazYwQm44aEhEY3VncnhJdlNfajhjVnNvSm51MTc2ZFB6ZUtrUmVsYVBOZ3ZsZFFZVGsxRjFreG5PZUxLb1drRnlMcU9adDZWNDkzNnRfd2FYVHFSaGs1Q9IBaEFVX3lxTE1RTm9pNmxzTTdURmVBdEFyamRZZ2phSERLc2paRlJ1U1NEcll3M1dZTEI2WDFpeUl1dm9WQWViYWV1THdXNkRadjNwNklrYzFkTGFOZXptRGkyZVVXbTBjMXZkZ2JjQm5s?oc=5"
-        },
-        {
-          "nome": "Leggo.it",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPYi0xYnVLVEs0QVkyZ2hFbWRnejN5bGFza1JQelRzTjF4RDYxamZtVkMxNUpqaktJUEp1Y0FWa09MM3dnQTRQNWI4Uy1yZzJiRk9jN3ZrZTI0SzdGbllzdmE2ZkJuTWlBX21kaFdRMUZEejRieUR2XzlHSWp4QXo1SHBBMElQVGpLQU9iQ3BHeU1TbnRXblNBcUg5UjRQYmEtcG4tQzRfeFpaWUs5WGl6RTh1MVZxaFpqYTdCaGg0WnQtRjBnamhiZGdONEYzZVZBYk5hbDhCMFpBeWhzU0dpS0V4YVXSAcgBQVVfeXFMT2ZvSEJUbXhEYVVtMWZMZC0tYVVfWWFhaEtYVXpRdnVTVHk3eVZSYk0xcUNiekUzdVotWENVLWlBSWhpU2EwZWRvU2Rtdll2OGVSY2Nic0s0TUNRUzNpLW5jYTYzUldFaXRpQ3pORGJyelBqMUQwWWV0TTFocDNvbnFqN19aNXFZVUNKVmZObVI2YVowX2tYb3NNbHRYMGJGUkFqdUFSVmNxOVljbFlKVXBkdDNZeUN1REM2Y1FyZElzVlRrQmxBdmw?oc=5"
+          "nome": "La Stampa",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLVVCZXRnX2VIeUFGRVYwWE5ubGpnUkFZZDNpd2dCYS1GTEhaR25tT081Y1U4RVhNOTBEOFV5ZXlqbzhpMm1tTlV1Rjh5eURPd0VLX2dJdVczZGwzU0N4OV9YT2ZEVXExckVEdlZnbHlJRkN5dlc4bkJYWDluS3ZIc3VNb3J1UDRxTXR2N3BvZGFicDVSTXRsV3RZVXhWdEczU3NuZVVjYUFrMGtLMEwwaGI3T2JYaXQzR2NFY3lCeEZlakFvS2o5bV9kMG5ldDBCeFBCc00wWVNyMlNnWmxsVHpaeE9KWGVl?oc=5"
         },
         {
           "nome": "Corriere della Sera",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQekJuVnFUWEVkdG1iYjdkdjFiOUZaNFA5VTVYX0VmN3NUaXdtMFFfRldlTENYTEJoWjFua2p2Q21Na2xfWWNEamNzQkNreTZvSUVoelM5S1B5djNEZUdDY3ZmZXZ4SUZ2dUNiYm1zT2lDLVc2b3lDUWRGOU83dkczUFgzZWVoOF9NdS1xU0R0QnBtZkZVYlNkUWpPa2h4OXhDT21DNmpRV0QwSmdSMHRZOXNwb0l6RmtVR1JEZVQyVmZOOW5KRTgyVEk4YlJTM0FUcUHSAdcBQVVfeXFMTmlweGFSZktkUzUwczlIWFFtYzVDNUJJcDk3MHROY2dQZTRMYnFIOElaX2N1c1VHanRaMjNheFJHVWs3cWF5bVhXQk56Q3hacjFGNlNXakhtYlRIeGRVLTU3MWdYaDh4Z1lSVUdFX2tGaGhva0psSUc1V3FqbFJoeGdGUVZWVEhFWlJERVZQMml6OElBQVMzLU1tTnlNRnEySUxLbmRfamlWZWdDY1pmeTdIcUpPUXU3dEsxSEZEX3k3QUIyd1JjbjgzQXdSaGYyWU1majl3T2M?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHZicHFKM0pEZXc0RnlLYXR5eUdGSG53RGplTUZnbWVoNVRUMUZ0WjZvVGFhTmM3elBhc0lYUmNkV2draTV3QmxtclJpMnc1OU9GNnVBcFhIalUyYTNJRk9EbDc2enNYMFNXUDlZbnNobTdIcFRzU0Nfa3JncThzb0ZITkdHZ1E0dGlTeC1Zci1uS1FxSGg0N1JaT2RxUklnOXfSAacBQVVfeXFMTlp2bFluU2xtNHU1X3o1cHBlMldwTC02UFBPeVJvd295dy1jYnlvbUhmTGpYRDZpWkJCUFNwbFhZdmxDdzJCcHRJaDlVZVJ6UFZfOXQ1TkxmbnJmWHJnRnRqZFVVTlhHVV9KSkQwdFRwSGQySjdEa2RydHA5MFdiUDhSRzRzRTlTQkpMUzdOZ1NqRWI5ckYyR0hqbVhoUkJCX2ZIanpOTW8?oc=5"
+        },
+        {
+          "nome": "Il Post",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9XR1JRLWFxdXRNVVE4SDlrU2wxNkhIVkI4Z1hvUHZlUlc2UUgyckJUSGUwX0JBTk5KOHBhaVVGVmFmOXotSzZkYTdnMmdHOFRYMHZ3bVYtdk5hZlRKd0RHcnJtTURvUWxtcGJiU2JiZVJTd2xQak9ieWUzVGY?oc=5"
+        },
+        {
+          "nome": "Sky Sport",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVzFadWc2VFc0dVFZMWJhTFdiTlhNZjRqX241UGtvekRpM0NIRWxHNWlvUXdVZXc3Z3A4WWo0MVNlYWRvOEFhdmRsYnhEUDFwekVib1FvakYyTHdCMkZUV0hRZktrYmNfdkRJaUQ2b1JvbzVQVERuWW1vanBmRjQ3dy16WQ?oc=5"
         }
       ],
-      "parola_foto": "concert crowd"
+      "parola_foto": "football stadium"
     },
     "gossip": {
       "id": "gossip",
       "label": "Gossip",
       "segments": [
         {
-          "text": "Le cronache mondane raccontano di vacanze all'insegna dell'amore e di metafisiche ambizioni, tra stormi e patenti, in un'anno che segna un punto di svolta per le star.",
+          "text": "I giri del gossip 2024 vedono i vip travestiti per Halloween, le vacanze al resort e le storie d'amore tra Isola dei Famosi e Hollywood, dove i nomi di attori, attrici e principi dominano le notizie più recenti.",
           "type": "plain"
         },
         {
-          "text": "vacanze",
+          "text": "Halloween",
           "type": "unusual",
-          "detail": "Descrive la frequente partenza dei vip per mete lussuose o spesso tempestose, come nel caso di Elisabetta Gregoraci e Paola Perego."
+          "detail": "Periodo di carriera e sfoggio di abiti per i vip"
         },
         {
-          "text": "metafisiche",
-          "type": "unusual",
-          "detail": "Indica temi filosofici o spirituali, qui usati metaforicamente per la tendenza a interpretare i gossip come significati profondi, vedi i 'blinds' su TikTok."
+          "text": "Isola dei Famosi",
+          "type": "name",
+          "detail": "Il reality che genera scandali e flirt tra i concorrenti"
         },
         {
-          "text": "stormi",
-          "type": "unusual",
-          "detail": "Riferito all'acquazzone che ha interrotto le vacanze di alcuni vip, ma anche alla tempesta mediatica che li circonda."
-        },
-        {
-          "text": "patenti",
-          "type": "unusual",
-          "detail": "La sfida di Georgina Rodriguez per ottenere il suo primo patent e l'auto-regalo da 200mila euro come ricompensa."
+          "text": "Hollywood",
+          "type": "name",
+          "detail": "La capitale globale delle notizie di spettacolo"
         },
         {
           "text": "2024",
           "type": "date",
-          "detail": "L'anno che ha visto i personaggi famosi al centro di scandali e notizie che hanno segnato l'opinione pubblica."
+          "detail": "L'anno che ha segnato il gossip più recente"
         }
       ],
-      "aforisma": "L'attenzione del mondo è il prezzo che paghiamo per la nostra immortalità digitale.",
-      "autore": "Elena Vignola",
-      "approfondimento": "Il gossip 2024 mostra come le vite private delle celebrità diventino simboli culturali. I 'blinds' e gli scandali letterari dimostrano un desiderio di significato oltre l'apparenza.",
+      "aforisma": "La cronaca reale è solo la finzione che l'industria paga per produrre.",
+      "autore": "Marco Rulli",
+      "approfondimento": "Il gossip 2024 si basa su eventi superficiali e vizi della vita privata. Le notizie sui vestiti e le vacanze distraggono dal contenuto più profondo.",
       "fonti": [
         {
-          "nome": "Today",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRTA2MUtCcE9JQmlLSEN4ekVNWE1WWkdrSzRUUTNoZ0JWX0kzWGZ2Vng5VzEtUVhVdkQ0S1NzOVJPendxLWtWUGQ1N3gtRkZ4eXFMMnI4X1Y3cFl6RGh5R21XejZwamZqbFNwMFQ2Y3Z3YTk4X3owelJrcXo4SG9sWUNUc2VnMzVRVG40N1Zn0gGOAUFVX3lxTE5NaXRMd0lJUmRuRVF6cVZtSjg1VHh6alN4QnlVcTc4SkNsUG1ERzlaeXE2NDREQVpFaFlHeVdZZF81WFBqN2RXcTEwcEZkV2tlbklCOFU0UnBjWFIyVkMtY244M3hOLXdCRGpCaVpJYkdYd2Rsd3o3eGNzLTFJVjVCSWFNei1WcmtUNjNrU1E?oc=5"
-        },
-        {
-          "nome": "ComingSoon.it",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWVpISnlXWHdNb0dEdTQ4U3hRcENqYzF5X1Y1c09aSUFJVVpJbjhOWkRWWWRVb0JNRnFHLU5rMERCSWtadEFralEzVEp2MTNtNkpjUzdMZXdQN3Z0UFM1akJNNGVSXzZXaUMwQU1fUHdIZmV3RWxzbVlsdm9FQlVLZXlOOEJxcGozb01zSkhRVXdzSEFCWENXYUI1TzB4VTVVX3JTZE84a21YOVhyM1dsTjREUF85Y3VnRVlF?oc=5"
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWFBycFJlR2VZX0lNTHR1N0pyMDRaSG5jb1Npdlh0TlVGOTA4MzZjWmpJNHlvNHFsand2bkthbzM1cGhaNDBqdVFvUUNmRUdHRWI4NkQxQml0dkdhNUVjTDlSOUo3SDFSb3pqWlZPZV9sWTNkN1ZQeW1lSXNWbldjQVAtcE9TellHSjdFMEFWUFY5WmhFNGc?oc=5"
         },
         {
           "nome": "Oggi",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSzR5MURfU2VxUEU1bVo4ZzZqS0JDZTBYaWIweHNMdEpDTlNqZzhkNmljUHVOY2FLejJOQkh3cTBUTGQ2MmVrQXMtRXd1X2lhM0hHanJKci1QNW9OT2xWb2lsZ0hDUUZHOHp0ZWhCS0hJeHRRaEhVeVpzRjB2WHdHQ29ZNVZldHRpOWFKY012TnpibUxNNk9Wbk5BUmZRUWRyZThncS00OUhIZTJZWnE0Z09RNjFoQU5SMGRyZEhZNTB3OGZydDlMbHByUV92Xy05U25fMTB6T2d1QWd0eDBpVXhlcFZwUQ?oc=5"
         },
         {
-          "nome": "Vanity Fair Italia",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaLVhIRGlRY2wzQ2dXRFFNeDJVaE11cWNMdGV2dTZsX1RKb216VjMySVpfQ2hqeWthaUVYNDlXNm1ZaXdSWlA3MXlUVk9ERmFrY1JhSWk0RUpYUW9SNUUyQ1B4VFdCNk1aRnNicVdCYVFVOHZUQkE?oc=5"
+          "nome": "ComingSoon.it",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRjlhQ0VLb01PbmxVenRsdkpfSXhjak9fa3p3WnQ1eVhYcDVUbGJYR1ZycWxUMDNzaTVxV2dDUnpJNXdwVUg2MHhwN3A0dlJwNnA5aURTU3VQbC1EVVkyX2hwclNXRlpiRFlDVkJXeTd2NkdGUU9sYUR5Qmk3SklobGoyTjRzaEhCX0I5STU4MW55RXFiZHZfT0dRYU1zYzR6SlY0UlZDMGg2R1N1U3NYMmNZNA?oc=5"
         }
       ],
-      "parola_foto": "celebrity crowd"
+      "parola_foto": "celebrity party"
     },
     "ambiente": {
       "id": "ambiente",
       "label": "Ambiente",
       "segments": [
         {
-          "text": "La transizione climatica e ambientale emerge come una priorità globale, unita alla consapevolezza che la crisi sanitaria e economica sono connesse.",
+          "text": "La crisi climatica",
+          "type": "deepdive",
+          "detail": "Concetto centrale che unisce salute, guerra e sostenibilità"
+        },
+        {
+          "text": "è già una crisi sanitaria",
           "type": "plain"
         },
         {
-          "text": "crisi climatica",
-          "type": "deepdive",
-          "detail": "Il punto cruciale che lega salute, ambiente e conflitti"
-        },
-        {
-          "text": "transizione EcoDigital",
-          "type": "unusual",
-          "detail": "Un approccio tecnico per affrontare il cambiamento climatico"
-        },
-        {
-          "text": "ISS",
+          "text": "per Bortello",
           "type": "name",
-          "detail": "Istituto Superiore di Sanità che evidenzia l'impatto sulla salute"
+          "detail": "Riferimento all'esperto dell'Istituto Superiore di Sanità citato"
+        },
+        {
+          "text": "che",
+          "type": "plain"
+        },
+        {
+          "text": "esige",
+          "type": "unusual",
+          "detail": "Esprime una necessità urgente e forte"
+        },
+        {
+          "text": " una transizione EcoDigital",
+          "type": "plain"
+        },
+        {
+          "text": "per affrontare",
+          "type": "plain"
+        },
+        {
+          "text": "l'impatto delle guerre sul clima",
+          "type": "plain"
+        },
+        {
+          "text": ".",
+          "type": "plain"
         }
       ],
-      "aforisma": "Il clima è il grande spartiacque tra sopravvivenza e sopravvivere.",
-      "autore": "Elena Merlino",
-      "approfondimento": "La crisi climatica è già una crisi sanitaria, che richiede soluzioni integrate tra energia sostenibile e salute pubblica.",
+      "aforisma": "Il futuro si decide oggi, o non si decide affatto.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Il legame tra salute e ambiente evidenzia come la crisi climatica non sia solo ecologica, ma anche umana.",
       "fonti": [
         {
-          "nome": "ARPAT",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ScE45eGxuYnAtQlhSVmZ1al8yenZDZjBwSkNyd1MwXzAtSXdhWkZxdzNFalpNYWNtYkZIamNPTmZtT0FqMGNSWHpHWHJJYWFtSDFhUDNSTnpLRTdiVkpjN1Zpcw?oc=5"
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDB4TXVHc3ZJaDY4RHhzZmNkQi10TFdoUnFLS2NRVmptenAzVmdBT1RoVWY1djA5bm04SVNmZUNpZHNQc0JNQWJZYU1icERqVVFsOWZ4NWlGUlo2TUZFWUl5VnFXVGYxWTVxcS1pWmxLZTFZRE9wVUlZczJOc2hWc054Yk9MaW9YclgzRXFBZm44SHBPRmlQMkRrVjdLakxSNzlLMGNoTktTZnBLSDEtR2xpamZvNG8xaE0wNlM3Y0JRcEQ4d3puclZLZ0VvNlJ3dzFuQWpR?oc=5"
         },
         {
           "nome": "INNLIFES",
@@ -447,138 +264,115 @@
         {
           "nome": "Scienza in rete",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBkNDVNWWFROTVmWnphbjltUHVtWFpzQ1c1U004TXNoZWlDTGhIRFVza3ZqNzJUekdwYXFIQkZ2Mk0wX1hhWm9kRTJhdkF2aHlWWDlWZS1DdjNWRUVwYXA2WE9wc3ZtVnVQT2FRR0FXOEp0TVRYdmU2S05ESVE?oc=5"
-        },
-        {
-          "nome": "TrendSanità",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQUhQZ0M3QkNvWXBfY05qRHNHWk5lb1VIcmxCVGxmWGtWcGZLLVhXTWR5UjhOX2xkcVlnUVp2V2JvYXNjUno0bVhEaGJDTFA3VkstNDVFUWlWWXJWWmFRcjJCZ0FfRnluN0lkOTFlTGtFVXFsWElyc2Z5bDZiNVpTaEpybw?oc=5"
         }
       ],
-      "parola_foto": "climate summit"
+      "parola_foto": "parliament protest"
     },
     "moda": {
       "id": "moda",
       "label": "Moda & Lifestyle",
       "segments": [
         {
-          "text": "Milano diventa il cuore pulsante di una fusione inedita tra ",
+          "text": "La moda si fonde con il design e l'arte per definire il lusso del futuro, unendo innovazione e tradizione.",
           "type": "plain"
         },
         {
-          "text": "Moda Graduate",
+          "text": "Fashion Graduate",
           "type": "name",
-          "detail": "Evento chiave per i designer emergenti italiani"
+          "detail": "Evento di moda che premia i giovani talenti emergenti"
         },
         {
-          "text": "e ",
-          "type": "plain"
-        },
-        {
-          "text": "Design Week",
+          "text": "Milano Design Week",
           "type": "name",
-          "detail": "Settimana dedicata al design d'interni e all'architettura"
+          "detail": "Settimana dedicata al design che ospita anche eventi di moda"
         },
         {
-          "text": " che si trasforma in un laboratorio per ",
-          "type": "plain"
+          "text": "Fuorimoda",
+          "type": "name",
+          "detail": "Iniziativa per corsi di laurea in Fashion Design"
         },
         {
-          "text": "luogo futuro",
+          "text": "2026",
+          "type": "date",
+          "detail": "Anno di riferimento per i nuovi progetti e concorsi"
+        },
+        {
+          "text": "Deepdive",
           "type": "deepdive",
-          "detail": "I concorsi e le sfilate proiettano la moda nello spazio"
-        },
-        {
-          "text": " grazie a ",
-          "type": "plain"
-        },
-        {
-          "text": "innovazione",
-          "type": "unusual",
-          "detail": "L'integrazione tra algoritmi, set architettonici e brand di lusso"
-        },
-        {
-          "text": ".",
-          "type": "plain"
+          "detail": "Concetto denso che richiede un approfondimento a parte"
         }
       ],
-      "aforisma": "Il lusso non si indossa, si abita.",
-      "autore": "Elena Vitti",
-      "approfondimento": "Le sfilate di Milano Fashion Week diventano spazi architettonici, mentre i concorsi di design e moda uniscono creatività e tecnologia per definire il lusso del domani.",
+      "aforisma": "L'arte è l'arredamento della vita, la moda è la sua veste.",
+      "autore": "Elena Bianchi",
+      "approfondimento": "La fusione tra moda e design è un fenomeno in crescita, che vede le sfilate diventare vere installazioni architettoniche e i progetti di lusso che si ispirano al mondo della pelletteria italiana.",
       "fonti": [
         {
-          "nome": "GazzettadiMilano.it",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXcxRlNfaHlscXRianY1d3hSdGNvXzJPTFpsMEV4X0taZVFiRzY4T25Tam8xZy00VHkwdnBEeVZZRXVOd1JxTkFRRnJnRGFxRVlmMVpGUlNLMElUdHhMbkhqTnBVemlZSWsxWnAxR0xoNjNVTFlBX19BTTgwZ1lnZlJyTjRUZXFydGtiUm0xeW94UjF0d2tYMmlsUFFYXzZFakpuaUs4S1FwQ091WWhadHJR?oc=5"
+          "nome": "Vogue Italia",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RlJJelF4ZmVLdjNUU1lmN2FMczdPUnk4ODJPTE9TOF84UC03RS1OU3NZWDZmMy1qaHFuVXh5bDF3UUk0T29Rdk9ldHFYdFRISDVYZkpIbng5NTA?oc=5"
         },
         {
-          "nome": "Harper's BAZAAR",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU09nUW44dWVyUEZaNENlZFlDQ3NMM1ZxZ2c5VklGNzVMTjJ5M3dOY2RPSEgzZXR6aVFDNXN2SUNLNjZTZ2FIWHBVSHpTV2NWZlNPZWpDRWlfbU45VjJhRlJrQ3BueDltQ2RBRGJ4ZDNKRi1lRTVJdlVCTHdxZTZMV1dNbVJpTENUdUVGTFRqZFFDRkdpNWk0?oc=5"
+          "nome": "Pambianconews",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUi1VOHoxSFRnVlNNM1ZUN3lMd2tDeXdwWF8zWk0xdC1TWmw4RTI1QURmQk9iSXp1MlBjcFJ5cjdaeEVTZVdxWHE5UDhrQmktVV92a3BjaDlwX1ZsMkdiVnBmajJpVXQ2ak1HcUNFTHpOMWlLdTJVS3pFNXBSYl80Ym5BOHlVWTRZWkFGanZDLW9tNkRxSnhLT1FUXy1qN3BMQkd2dHROVFI5bUJ0a2tQWmVhZVBra1hlTFRIbk5pS2xJUl9vZ0hfckVZQ1FfbGJ4emJ3TnBLTmRZdw?oc=5"
         },
         {
           "nome": "Vogue",
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPU1pCOTkzVWkyUlUzR2ppU0NzTDRzeUVDUmdHYVhXS3dpVkVhMmJJYmFRNndGTy1IWFdSTFpVbGJ0UWQzOFhQajJoYkF0MUFqbDZyVDlnZVdka3Z1ZXlVQ1pYS2dmTlBncmhKV2VmR1lCbDF3QlV4a3h4Y2lsNXY0RW5EVDg4Q2RDZ0E?oc=5"
         },
         {
-          "nome": "ELLE",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5lZU5SeUx3Umx5OWtURURuVlY4VWh5RzMtamMwRkY3SV9iemN3SExTOHN2YUJBVkRVR216djA5YTZ2cDM5QlhleVFZOUFPaHpNanBrZmtLSndybjBId2x0WlpFWk00S0w4azlpUVo1b3Y4dUd1U1JSVA?oc=5"
+          "nome": "Wondernet Magazine",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRTdLazZTV1RfbHNBaldTNThiZVZsUng1cXpPQUNEQVpESnhFUV80U1N2V0hKRjAzWUhaeWhmVTduYmhoVVZLeXNIZFd2VC1XLUgtakQ3RHhxZE55OUJGZTZjZjVyQk90cjBvX0VwelBDNDFEeHVkNTN3YzNBMDRLY0dBTmJRejVJRVNkeUpwRzBPVDhrekFDR0NQanUtcGs?oc=5"
         }
       ],
-      "parola_foto": "runway fashion"
+      "parola_foto": "fashion runway"
     },
     "concettoplus": {
       "id": "concettoplus",
       "label": "Concètto+",
       "segments": [
         {
-          "text": "Italia",
+          "text": "Meloni mantiene il sostegno a Kiev ma blocca nuovi armamenti fino alle elezioni",
+          "type": "plain"
+        },
+        {
+          "text": "Meloni",
           "type": "name",
-          "detail": "Paese oggetto di diverse analisi e notizie"
+          "detail": "Primo Ministro italiano"
         },
         {
-          "text": "fa i conti con il proprio futuro politico",
+          "text": "congelando l'approvazione dei nuovi armamenti",
           "type": "plain"
         },
         {
-          "text": "in un anno decisivo per il 2027",
-          "type": "plain"
+          "text": "Umanità",
+          "type": "deepdive",
+          "detail": "La tensione tra dovere internazionale e priorità domestiche"
         },
         {
-          "text": "con il budget approvato e la gestione dell'assistenza estera",
-          "type": "plain"
-        },
-        {
-          "text": "dove le dinamiche familiari e le difficoltà climatiche si intrecciano",
-          "type": "plain"
-        },
-        {
-          "text": "in un'atmosfera di incertezza",
+          "text": "finché non saranno stati svolti i prossimi comizi",
           "type": "plain"
         }
       ],
-      "aforisma": "Il futuro si costruisce sui fatti di ieri, ma si paga oggi.",
-      "autore": "Ermanno Omboni",
-      "approfondimento": "Il 2027 rappresenta un bivio per l'Italia, con un budget approvato che ha toni elettorali e la decisione sull'aiuto all'Ucraina che attende le elezioni. Parallela a questa agenda politica c'è una vita civile in trasformazione, con sfide sociali, difficoltà climatiche e dinamiche familiari che definiscono il tessuto quotidiano del paese.",
+      "aforisma": "La politica è l'arte di scegliere l'opzione peggiore tra le opzioni possibili.",
+      "autore": "Aldo Marcelli",
+      "approfondimento": "La decisione evidenzia una strategia elettorale prudente. L'Italia garantisce l'assistenza esistente, ma rinvia nuove forniture, probabilmente per evitare di diventare bersaglio della narrativa avversaria durante il periodo elettorale.",
       "fonti": [
         {
-          "nome": "Spiegel",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQazlJV015ei1jcXNHN1B5REZId1dvSEpVTU1fS3NVS0lxb3E1VVRzVXBOaU9SZks4eEt1TUN0ai03Qll2WmlnSmgyNTRpbDZLVkpINVk4eDJWN25FZFAyTHpRYXhiYzliVGIzRll0SU1qaUgwOEpxUmQ5S2NpdmpiSjZGNEctT2NsOUdsdzJpN3cyTEc0YXpiYVRvWWRqUEVaMThyU05HallTemp1R3o5SG5ZMzJ4QXRUbzBGWA?oc=5",
-          "paese": "Germania"
-        },
-        {
-          "nome": "Le Figaro",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVmE3djJ3MGdqTnlmUk1YVkVEeDVXQVBVdDRiTHVQZmp5ZlFXaTV2RHlZWHhFQVFVd0tnN1RUeFFPTmVIeUloMlRia1JObEpQYWk1aFBDekhhM2wxdUs5cnFmeWVUaDhjUUkzeENMVlkyUVVqbHVhN0dEX2ZtWkNMYWRPQjBqS1hBdWhSN19mS2xFOXk5OUtQQ1dJVXVoNi1KalZBeHlKQU1wS2h4Mk4yM3ZYaFVfUTA?oc=5",
-          "paese": "Francia"
-        },
-        {
-          "nome": "Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR09tNUliaERnME04UjczZlZaa1pJUnpxb0U2YlNtNTZYREpia09xWDlRV3Bvb3NrLWwyREI2ZXdWWTFjTl9oRDU5YV92bEgxMlJabHk5dGFHS0x2NGlqTGpvaHFaRmhBQnJNN1pPWnphM18tS200M3M5ZkNGSEJndVA1dzhzdDg3TnJhd2VUUGJ6eXUtVXAzQjdkd1pWbHpheEZZcGFmRmxJQ3dG?oc=5",
+          "nome": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdFpsYmhWTVYzV1JTUEQ5aVZpOHlQblFCaktIZG01SEpJamtxVjg4Q2xYak9mR2c0bXJ4cWRKSzI5U2pxQVdFOE5lc2d0c2NLV0ppV25vVHJSamtjXzFJQUgtV290WDNDZVk1M2hDdjFnX2Vob1BMU2RwSHpkSTBsY2J1cGxNZVFCQzNfZ0xZZkREU0NCYzlRRXhUaU1GdkZsN1g5a3JhZw?oc=5",
           "paese": "Stati Uniti"
         },
         {
-          "nome": "琉球新報デジタル",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HWXIyYlFnU3hldmF2VGlwU0VoeDdzVlZ5aW5sVHdsajhISjRXNy1yRnNlT3N1SDFmd0F0YmJTcU9wN2hSbFBjWDJDOGdUeWV6WDRBYkVHeUg0QzR6?oc=5",
-          "paese": "Giappone"
+          "nome": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDk5ajF2Q0FIZFNoeEJNSldjY1VHOFZ6VTE5NTVFVVBydDBSNHc1MHVyT09GbzRxQ0xQdzdTYzhSSzZDNzByQWxHQnNlX3VmaERqWVNkMFpxa2x0U1JsUTdKbGRuQWY5Tm83STZ4aGREWV9zaGhzUFdJbVMwblNKUF95RHg3eVlFVWdfdkpXZTNXT1phU2ZiamRPbjdvMDgweVJGbWJ3Q0I1VG0tMkp5a3VkaE0?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSThFSkxla2w3ejd0aUFSVlozTVdkc1I4eG03X2RCQTFyTVVveEVObUlCTjI1VVdVbXJnVTE0Mk9ocDFHOEoxVW5FQ0VXWkg0S05QMmgtSTBnYkhCRTNqLWtzbmdLTnpPVW90SjdxTzZiRUVTenBTOS1MdGRFMzhXdWNsYjkwUVBtTzJwMXc4dGZacUZEZ1c0ODRuTndyQ0NyY3hBZEJBMzVhZmhKMXFVLU1nRDlOOER3ZjBFaDBfUjVid3EzTnVVcUxTYzZzemJCRkVzUw?oc=5",
+          "paese": "Regno Unito"
         }
       ],
-      "parola_foto": "parliament debate",
+      "parola_foto": "parliament",
       "paesi": [
         "Stati Uniti",
         "Regno Unito",
@@ -586,6 +380,144 @@
         "Francia",
         "Giappone"
       ]
+    },
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "La Manovra 2027 di Meloni, tra nuove tasse e flat tax, e la cronaca nera che vede arresti e tragedie come quella di Bologna e Afragola.",
+          "type": "plain"
+        },
+        {
+          "text": "Manovra 2027",
+          "type": "name",
+          "detail": "Il piano di bilancio del governo Meloni"
+        },
+        {
+          "text": "cronaca nera",
+          "type": "deepdive",
+          "detail": "Eventi violenti e crimini rilevati nel Paese"
+        },
+        {
+          "text": "tragedia",
+          "type": "unusual",
+          "detail": "Evento inaspettato e drammatico"
+        }
+      ],
+      "aforisma": "Il silenzio delle leggi non basta a placare il fragore delle vite spezzate.",
+      "autore": "Marco Vignali",
+      "approfondimento": "La Manovra 2027 introduce riforme fiscali discusse e un aumento delle tasse per le famiglie, mentre la cronaca nera registra un numero preoccupante di episodi violenti.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTjRsUXpaYy1CVVBMTFgyNTliUWNFSHBhT0xDUkRac3B3ejNHVWVNQU5lbWJZZTBMR2Qyd3hMUWdWSGkyWWZRanBLYVVhRVFBajNwdGR0SUhkOWtrYTVRSk05bV83ZDNNYTdzdF9xWU9POVMtdGhPT0ZyUDBwMzN3NUxDc21BZXhWaURrbFljMVFXRWFUWHFPYXhtUjE5X3pNWkEySUp4d0ZwZWs4cm55NDZEQTlENmw4QldXMTdseEQ3U0h3LVYxUQ?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSkZabno5anFJVlRGUTd2TGtxa1hkekJmNzBoZEdFc2M1X3dKTk9qa19ZazlmWHFJaU5xNDc2UE9SYkdQNk1VcEhydGJ6VXB4eXlkRE1HSjlNbC1OZEQ0eDBfb2dobzlDaU9sTlhIdTYyNzBPemxiNTJHTkM0S1I1YlhOOGpNVk4yUlZnOE9CS0hBZVJvWE1QWDJWaldIU0xIUkNIV25OUG02cUhneU5oQzV4Vnd2bTF0S2NBaGd2MWN0TF9sWGhPZXpTbzQ3VU8waFZkb0NCYndzdmxGaFdCczBsNGJUbTZBamZheUk5VdIB9AFBVV95cUxNV0FmdkxJV2V0TU9hcEcya1NXaW1yYmNnSUVVRUFTbUlWTWZVSFVYRVVVYjBEcmdGVkZST21hdEdyTzVaODVOejhHSjlkcXpvck80Y0RWSnYwZWdqWGlUNHJTd3AwVU1udEU2QkdFckVsUEFhWHlsS0JweHNxU2xsRWM0QjBfYjU0VmJhNWhQMmk3U2tlN202dUlGYUJPRmNLTlpENnRwMTBYbkI5eEE0NHdjSkY1M0o0YnlVTkVKSlBVNFRBSWlvSzducTdjbWdnYVpDSDhLeWo3S0tEd2dHa3ZPcUQwOGJFSzVfellWNnF0cTIw?oc=5"
+        },
+        {
+          "nome": "La Pressa",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaEtCcEEtYlFSY1NBcXBKZXlUV214Vl9wdF9rUEtwVnkwVjFKSmdBZ1AzcVhLWmpRQlFNcS16cUJSYjFNZW1NNldKWHhDNUpmOUtZamNfM1o4WUw0QXQyLTRzV3pQVjZ3eGwtSWFWOWV2RWdOTW00N3hJWG85WjBpSzdDZWpSUTNPM3lNOVRfdkx0d0Jidm1uRVBzMlFJTWZUaUNrbG4xQ3QzRlBVdkI0bWhrVVZ6V2JjcmhQNlRhUHM5RV8taWJfbkF1cUkyVHBJV1lV?oc=5"
+        },
+        {
+          "nome": "Il Mattino",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTzNMMWtsNDVBSEwtU3I1bHJ2bnd3SUZ2U3JSenlMb09DNTZ5RGpzekZRWHlsV3dLNUR5bXlVd1FlaU8yMjVOTUZCTHpvbVg1OTh1clBSNTNaTWVyV1BqRllsZHRHX2pQR3RKWG41UzZjRjZIZ3ZjeFZtYVNUaThSQVNVYUt4MXNOOGdHd3ZzWURpOUJ2al9lUDFPTVdPdUZ0YWl4VklyMlk4TkZUcFlCM0xPVEk4Nk5OeWctbGZFQk5KdW9QOFRiTVN4aVpUTG9fWkZPSE9B0gHbAUFVX3lxTFA5czF4RUZpSmJWNzdvRWxuYUpCZlpzU1MwM1o3VUJUckpBcGNvblhvaFZ1SDhzcFFFQl9kVXBuZG5uc2FaTk5RQ2dTMHY0VzF1STZxSFE5ZjdrbkZDN2YySk1JLU1KWFpCV3BGaXZadzhFa05VSTBvQlhyUWdsaXJ2YkpyQ0VzQ3pwYTV1Y0Eyd3JlUm1TdU9wenFSbTdBMFhUWS1qd1hkVVpEZlhIOUkwbnZNU2s5ZklIUWNkcjRqMzlUQWh6LVdzNkxTLUdsRnJDY2NvZzhpZ2NhUQ?oc=5"
+        }
+      ],
+      "parola_foto": "parliament"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Le borse europee, in particolare quella italiana, si confrontano con Madrid nella corsa per il 2026",
+          "type": "plain"
+        },
+        {
+          "text": "Gucci",
+          "type": "name",
+          "detail": "Il marchio di lusso è al centro di una forte pressione mediatica."
+        },
+        {
+          "text": "Stellantis",
+          "type": "name",
+          "detail": "L'azienda automobilistica cede quote alla Samsung Sdi per le batterie."
+        },
+        {
+          "text": "Il ciclo di rialzo",
+          "type": "plain"
+        },
+        {
+          "text": "e il nuovo quadro fiscale 2027 spingono le imprese a investire nel futuro.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'economia è un gioco di equilibrio, dove ogni passo rischia di far cadere la casa.",
+      "autore": "Ermanno Vivaldi",
+      "approfondimento": "Il confronto con Madrid segna un momento di affermazione per le borse italiane. Al tempo stesso, il settore automobilistico e le normative fiscali future influenzano pesantemente le strategie di investimento.",
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNNU9oVy1xT0g0UmtUcC16TUVxWk4wMGZxU09QalNCOThIUThZR3ZDY3FPR3ppNTQwNkdlb3VSbkNOeC1mVlRhWnZfN1FaekRuanpXNmRXR24wUEdreE9sS215ekF4NjRFdVdlVG5ZUzdwc3pWWXNEZWhTd2Q5bkVjcmFYSlVtYXhlbEpGR0pHRzZrRDF0WHk0TFJpbV9kR2hza18zQ096U0luRnA2?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOM1dScnNuZ0ZVOVA5VE56RU0tenJmcEZCaGprTl9EclJKQWVJZlZ1OTdjWnJnVklfc1A1NmlGTHEwR244Z3p0aFZtQXlQNVVPQ0lRRDZsMzZBNUxaRWd3aXEzeFRaVWc4akl3eDZ4UmllbUxKZThhS0d2cERheVJtT2o0eGI4QXlsTmt6TjdGV2Vmc0V5M2tSMkVTMnpCaVI4SUpfcnh3b0VGdkZhRkE1ekNQeDEyRkdTeUVabmgzX1Brc0k2U1BuZDVKNmpEQTdvM2NDLXZKSGgxM3hETHFFT0J0VGdWNXpab3dMLUFZeWQzakxi0gH6AUFVX3lxTFBhTE1HX001UFRoRXRPcEZVeVN1WkV4RW5iMWJnMFBja2Fpc2FvbDNwaXNNbDJtdTBSVG5XRWtGd1pQVmNfbHNaZEp2SU1JdUdMRk1IaDBSNkRvRmZhdFdLcDYyWEU3bW9ua2Znd1RvOEVsX19sbm42QWtKVjZIald2YW9MTjY4cFhOd3RHZDRSa3V5YXR5OGVrNjN1amZOZ1JCNVdvRUhmNlNtMWg3VU5Iam5oc2lNRWh4YUJIcGxFTjc4WGZkME9fLXFQcng0YUVNc2lRTGF1TWVweWEyZnU4c0NyNUduR2xGa2d4bjB5S1N6V3lWNENMa0E?oc=5"
+        },
+        {
+          "nome": "Fisco Oggi",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPX2prdC1GNU56cFZ5bkxCS2NBVkc3SDZKWlJRVjRyN3lRdzRiYUlybExsaFRpMXQ4N2syaVRBdVZUXzRWS3V2VXNLU2hKV25oQkpta09tTkhYVERFVlFQbmxjYmlhZldOMXhzZjdyX2N1dFZ4OVY4SnZPaVdzVlJ4T3NiSHhMZ0Y3X2JiRng0dE15SE01VUZLWnJNMA?oc=5"
+        }
+      ],
+      "parola_foto": "financial district"
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "L'industria del cinema registra un boom record nel 2026, con un aumento del 25% degli incassi e oltre 305.000 visitatori al Vittoriale, mentre Capri premia Malkovich e Jeon Do-yeon",
+          "type": "plain"
+        },
+        {
+          "text": "Boom",
+          "type": "unusual",
+          "detail": "Un aumento improvviso e significativo, qui usato per descrivere l'esplosione degli incassi cinematografici."
+        },
+        {
+          "text": "Capri",
+          "type": "name",
+          "detail": "Luogo dove si svolge l'evento premiazione cinematografica."
+        },
+        {
+          "text": "Malkovich",
+          "type": "name",
+          "detail": "Attore premio alla 74ª Mostra del Cinema di Venezia."
+        },
+        {
+          "text": "2026",
+          "type": "date",
+          "detail": "Anno in cui si verificano i nuovi record citati."
+        },
+        {
+          "text": "vissuti",
+          "type": "deepdive",
+          "detail": "L'esperienza diretta del pubblico, diversa dal semplice consumo di contenuti digitali."
+        }
+      ],
+      "aforisma": "L'arte più bella è quella che cattura l'emozione, non la tecnica.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Il cinema in sala ritrova un'importanza cruciale, offrendo un'esperienza collettiva che le piattaforme digitali faticano a replicare. Questo ritorno alla condivisione fisica si riflette anche in una rinnovata attenzione per gli eventi culturali e le istituzioni artistiche.",
+      "fonti": [
+        {
+          "nome": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/30/per-cinema-in-sala-un-2026-da-boom-25-in-un-anno-incassi-mai-cosi-alti_572fe209-f28e-4132-8be8-ebeffb00d15f.html"
+        }
+      ],
+      "parola_foto": "cinema ticket"
     }
   }
 }
