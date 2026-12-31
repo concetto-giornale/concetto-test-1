@@ -1,0 +1,581 @@
+{
+  "generato_il": "2026-12-31T15:06:43.546Z",
+  "data": "2026-12-31",
+  "edizione": "sera",
+  "id_edizione": "2026-12-31-sera",
+  "categorie": {
+    "italia": {
+      "id": "italia",
+      "label": "Italia",
+      "segments": [
+        {
+          "text": "La gestione politica",
+          "type": "unusual",
+          "detail": "una terminologia tecnica per l'azione di governo"
+        },
+        {
+          "text": "Meloni",
+          "type": "name",
+          "detail": "la presidente del Consiglio e protagonista centrale"
+        },
+        {
+          "text": "ha posto in evidenza",
+          "type": "plain"
+        },
+        {
+          "text": "l'assistenza alle famiglie",
+          "type": "deepdive",
+          "detail": "il valore sociale su cui si fonda la frase"
+        },
+        {
+          "text": " mentre le disastrose condizioni ferroviarie e le continue notizie di cronaca nera e criminalità",
+          "type": "plain"
+        },
+        {
+          "text": "turbano quotidianamente la quotidianità",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il governo è l'arte di gestire l'imprevisto senza smarrire la speranza.",
+      "autore": "Elena Moretti",
+      "approfondimento": "La priorità istituzionale verso le famiglie si confronta quotidianamente con la fragilità sociale e la criminalità diffusa.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOLTNFb1F5Ym9hbXZUMVh1NlA0LTVoMW5TdFd3WXhFOURtbEJsUC1aWjVhN01odjl3cnNLZGZJLUlUeXI0Q3B3VFFPUW9sZS10eWN5MDBUWVJDY2VwMHdlcVlzSTRoMWZrMmVIVFdXd2hCTENEbl9QSHZvdkI5QXB3cnVidVJBSmpaQWJpYm4zektfMDVlMEZCbkdjenV0WUdwaWdyMHZiVFFsa2dKQWxxRHBrZmJxRGMtZTVmUlNvd2tQcnEwTDFtR3lKTm5JYzlfSlJGWFFUc19nejRE0gHiAUFVX3lxTE9XQzAzRFRma3M2bFNuU0p4NjhfSW54WlB6Q29JUWlxZlFQUWd5V29WT1BPVWRQT2tBN1Y4RXBLbWVSdVRQUGluNDdPSVUyWjJVZTFtdUw4LXpJbmUtOVJSZFg5TGdqOXVhVlVsSzVKOFJwTk9YZFdXVVAwejBhanV6bUluRzB6ZWRhV1ZsbUZlOTk5NHFFRkJ1ZFA2VDctajliVEJQLVB4bGlJR2xDc3FvMGxpQV96WmkwRElDYUdKeFNrWkc0UWsxR24wdjUtM0EyUjRaY0o3a3lOWlNERURwZ1E?oc=5"
+        },
+        {
+          "nome": "Corriere Roma",
+          "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOSEd1Qk1Vc3MxOUpZbDVDUTZYWVd5R1o2Nnh1ZmQyd3pIeGNvOGFZMUJ5c1YwaEtRMEc0UlpWNTZCOWRseTJFdzQxMUs2WjJnUEowNGZrSFVldnZEaGpDYnJBSUNPREk3SFFkSUZmSVF1UnhiTGVFV3lzZHF6VFJnTk9kel83bmJfX25rd3JkR2lQUU1DZnBKRDhsQnZ4UmZqM1ZiLXd3enFabHVycURRc1hidnRTUUV1cVdOUjlyZHQ0YVFzaG5WSFZHWjlyd0dpOGRPcFFmejhRU096aVVPajhWMDVFR3dSZWM5UWRFcFlodGhsX2lJd2JKRm5JTlVrUlc3ZjdRZmVPQ2lONVY3UVVSbDhSNUJtVmJsRGFRTDg2NXdlWGhvVnJhTHV2MElZQU5taEFXLVVyQnJfWk50WHZB0gHHAkFVX3lxTE5peE9Ta2tMQ2t4N1hEMHBvS2l2c3k4eV9uM3BiMzhYM1lnSGtrcFgzZFVUZll4aXktYnRSd2lhLWYzUzRYM0EyTWJJel9kbFV3UnRCV3FNaURJNlNSR0RGYzR1RGZmbUVCTHdFamNLU1l6Q0M3ZGxnSXBRajNqUS1pQ2lGTEZDdW13Zl9YQnZwdVo0cTlmeDdad0dkZHpOT2V0MmNuMGhzZ0hjQ3JxdDM3Z2lob1ptUmtEVmpneDdIWkc0SjAyMkJZNmVwUUFjUGNnbHBNZVhVUUVZN3g3WllYeDQyWGRLZnNmaU5iNkt3RGNhZXcwUVdQV0otUzh6YUw1R3VaVkxOMDFSY2JVS25TTUpXMmZheDYtNjQ3QzlkTmFQSy1SVnZFR3JXYi1nOGZHSG15YTUzNzJWTkJRT3JzN1dYbWw5TQ?oc=5"
+        },
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNVByUVhJU0xfc1RlenFneFlOalpyS1VpUDU5Y1lHZ0luZ3JrUnBfRmdNNUtKeU02MHE3N295RDlEUVp1NXY4YkRkMUlWZHhpMzNuc0hXNUFJVmNyTm1IRkpDRWFzMEx4Z0RXek05ZHZ0YkM0TVNFNXlGMFNTQTJIR2JB?oc=5"
+        },
+        {
+          "nome": "Open",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5CQUxpM0hpTi0wYmtjRkIwMUpfR1FCdWtQUU1nTFJPWjhOelNxVlo2ZldjQXFZYnFCNTlsWjNWX1NGbno5d29FMGxWU3R4WTl6Vm9BcTQxaENhWGhxQnlGYTRKWk80bzJISVhTVDVnbUdDOHJYX3dXV0RVY0o0a0k?oc=5"
+        }
+      ],
+      "parola_foto": "political debate"
+    },
+    "esteri": {
+      "id": "esteri",
+      "label": "Esteri",
+      "segments": [
+        {
+          "text": "La crisi globale si intensifica con conflitti in Ucraina, Iran e Asia, mentre Cuba diventa un punto strategico per Cina e Usa",
+          "type": "plain"
+        },
+        {
+          "text": "War",
+          "type": "unusual",
+          "detail": "Un termine denso per sintetizzare la complessità dei conflitti in corso."
+        },
+        {
+          "text": "World",
+          "type": "unusual",
+          "detail": "Un concetto ampio che unisce geopolitica e conflitti globali."
+        },
+        {
+          "text": "Eisenkot",
+          "type": "name",
+          "detail": "Generale israeliano coinvolto nelle discussioni di sicurezza."
+        },
+        {
+          "text": "Trump",
+          "type": "name",
+          "detail": "Presidenza USA oggetto di manipolazioni mediatiche e tensioni."
+        },
+        {
+          "text": "AI",
+          "type": "unusual",
+          "detail": "Tecnologia usata per generare video falsi contro la politica."
+        },
+        {
+          "text": "Samoa",
+          "type": "name",
+          "detail": "Isola con curiosità geografica sul tempo."
+        }
+      ],
+      "aforisma": "Il conflitto è solo la punta dell'iceberg, la vera guerra è nelle menti.",
+      "autore": "Elena Moretti",
+      "approfondimento": "Le tensioni geopolitiche non sono isolate, ma interconnesse in una rete globale di potere.",
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPM2lmZGJQWkxsaGxMWjJHV3pjamlQWkhiR3JQNU9nelNsWXdwajNLZ2FuSnl1d0o1T1NVX095VGR4QmtrbjdXN3hWRVdHRFBZS0JnVzJaT2UxSFRQaFkyZ3JuWUlBcENCenYxTkpxVHNpZzlRZVdYRkh5NUpHRDVOeHUyZFdEbjM0d0wtWGIxaWpIOHRDQ3RTRkc5eFpHMnRwajNsMzk1NlZVRE9xSk5rU0JCZmFxa21ZMW45SHBjX1NYZWktc3RwdGtsSmN0dVlVdjVsU3BXV29NZ2th?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPZ3doaWtvZHBtUUE3di1nX085Z3FDRFcwUS1yYjFxeWhrZDhTdi1INkpTUEU3Z1dRUVdJN2hzRzB0Qm9hdzhma2FTNl9Fc29COTZBQjdMTFk0ZkVvMXZ1bmExcnVzX1l2RG9GM2FwWmY3TXk2LUY1UUczNGJBZS1KZXJ1Yk0yc2liY254MEZibUVCT1F0TDZqTzJjU3VDaWpEU0ptcVNJV3plOWVzRjlOZk03cFRJUGZyZHJNdjJobW1CMkpzS0xvbWM4c24xNFJtcmUzbjhsSlpINVlYUUJQWWhfYnNWcWhpNm85LVpDMU82eFRUM204ZXV4dDNHb2Fhb19GUFpVNHhxQnNNdFdDZl9ScGZSbFZw?oc=5"
+        },
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPb3dLWm84d1V4YmdITnVOb1cwWFh3UjRLY1VEVHlTNDZ2VHNuNWVVS3hCeDY3SldKN29TR2tEQS1ITll4anROMDZ5RVc2bFl2VG9yRDdJT0hNdFM4bFlxM21ITmpuZFF5Snpoa3RDTzVUakExQ0V4YmhuWm5xVmJPZjhZNy1QMGplVml5S0YxMDNraUYyTVpXT0tWVVNYbUFmZFFHYXNOTTZwQUk5WTV4eldmbmRWR3lmOW5BMUc3ZDhtSlhpX3ZNdTY4dnRNQWd5enYzOUNjYl9uQ2lhQzk4M0xOMUIyUFFUQlZtS19BeHAtWkR0Y3hEVld3OWl2U1VubzZnbHplMFA?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNRGVlbzU1TnFvOEpCTHY2cFFvZHBrWHA0TWNYcDU1MzBMSWpnR2hkcU5fMTlCN3YybmxHQ3M4ZUhCeFBIdUxsUTdPQUlXcDkzUHNiUHRnUk9HNGxSVW8wSU5ndkczRHhZaFRGbXg0X0MxSzMzWU1LR3Z0YjY4WDdqOUVwOTFFd3ZBSmtRYnYzT2NrWWN5OGNxUDZ2U0c5QzA3ZTVFbW9EcnpqNXppcHl1MTE2X0haLVZ3eE1zWDh4NE41cU5XcFRacEpETm9fQzMzaWJWR0NLaDFmM1BKSGFKOXZ5WnFpb3lka3ZmUWFqdjRxekluNDR1aVNxRDgzT3lR?oc=5"
+        }
+      ],
+      "parola_foto": "parliament"
+    },
+    "economia": {
+      "id": "economia",
+      "label": "Economia",
+      "segments": [
+        {
+          "text": "Le Borse europee chiudono il 2026 in calo, mentre la Fed predice ulteriori rialzi dei tassi che premono sull'economia e il carburante",
+          "type": "plain"
+        },
+        {
+          "text": "Hacker",
+          "type": "name",
+          "detail": "Attacchi informatici che colpiscono sistemi critici e servizi finanziari"
+        },
+        {
+          "text": "2027",
+          "type": "date",
+          "detail": "L'anno prossimo segnato da nuove tecnologie e bollette più care"
+        },
+        {
+          "text": "Intelligenza Artificiale",
+          "type": "deepdive",
+          "detail": "Il futuro del lavoro e della vita quotidiana è in cambiamento radicale"
+        },
+        {
+          "text": "Stati Uniti",
+          "type": "name",
+          "detail": "L'America chiude il mercato alle auto cinesi"
+        },
+        {
+          "text": "Gas",
+          "type": "name",
+          "detail": "Il prezzo scende leggermente ma le bollette restano alte"
+        }
+      ],
+      "aforisma": "Il futuro non ci viene addosso, ci viene in bolletta.",
+      "autore": "Aldo Fossoli",
+      "approfondimento": "Le tensioni geopolitiche e i cambiamenti climatici influenzano direttamente i mercati energetici e il costo della vita. La tecnologia promette soluzioni ma introduce nuove vulnerabilità.",
+      "fonti": [
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcjBpY3pvOEJlSjhRYmZubk1TdTBLTi02ekRxbDdWQ3poTDdJQWtscDk1MHdxNUNKeFNHemYxazl1NGlnc0FaME1aSjdyRzRaWXkwa0F4djBqdkttcXJsU2NSd1BmdWd4MTVmSWhJbmpiZDlvUXJFVzdkencwQjBDMUlVTnB1YjRneXFsN0hWMzZSbTE5WXBreUZKQl9iZw?oc=5"
+        },
+        {
+          "nome": "ANSA",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWi1iOXBUdzc4SmFtU0h3QjV5YkoyVk16MEVUblM4MzBOcWhlclFrSl9xcG1jd0FaWG5YeWdBdFprVjB4WjRSSExCTVJCVmdsWDQzMVQ4cnMwcm5NbWx0eFZvbUgtanZCOURRWHRRbkNtN0l4N3dpbldoNFVETnRpRHZJYVRtN2xaS2g0ZnBJc3A4M1Y4Q1p1RTFEOGFZT2c3eEFBbWNvZDRGVkpiQjEtazNHTmY2Zi03NFRKRUNnaVI0a28zaTdPR3VsOTlvalZqUHgySG9HWDEyM2ZtU0VoMzE3WU5iNTNpaWZnenl3WXZaS3E2NXRUbQ?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZVFqUlFWRFhRZmZfczJyNmhWMjVLNGdmOEduSUVER040MGpIYzVRcDFlMVpkSkFBQVRuX0Y0aXMzbnlkX1pJOXRrUURCalZDVjlpQnFLcm5TNXVZZjhlb2dkR2lDa0VhMG4taU9TYXNHdEVpUUlxY3RZekU2d0QwOFNwTDUyMjg1eU45TmxnRGwtTnJDNTZfLQ?oc=5"
+        },
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxPdVVWR0t3UmQ4Y2tqRXBON3c0aUhXeVpnd0pTdjlnMkx0azljam1MXzZFek5MbEFuRTh6YmVCVXZKOW5SdjQyT1VjVEFCVU8xYmNMeDdUcnEzcFE3SzU4YVVDbUpYWGdXZV9sVXVHUHU1cy1zYlVjLW9YdWNkUmpNZzhOUEk4cGNMODhtZkJqcDRVX0VPZldmWmNsS1UyMkFpRWh6ODNmSGc5U1I1XzRVbzhMNGFRUXp1YlRtYzZYWlpRWU1DN2EwSjBWMjZueHNDYk9Fb3lqeHdfZkthZEN4Wmc5ZlEtZm52R3lqYXhzWXlQaTZPOG5VOGRMQnVQV2lKUlZna01WMmMzTDZBRk1GRHdDN3pPNmZrWHl1c19vdHgyZEQ0S2N1Zkc4eFNiUGtlSkdhRVBLdmJ6ekHSAcACQVVfeXFMUDBTQ0Vpb2d0Q0FQRkEtSFpwTmtST1MxOGJ1bWtUOHlnTXRULVVHejh1eDhqSHdBbWlWYVNuOFRrdHA2Z1VkN0VXZ05rQ0lZVFZSaV9vaFp6dFIzMi14elBndUtmN2RsbncyQkRYOWZ1MWNFcGxJTkcydllMbHRaVTdoZmZHaUlFTGk5UHhtT2dCMXprRXdxMEdiQ3VpMFBKa2U5T0dEaDBsbDQ4UzZfMGR5ak4yeXh4aDFRc2Q4TWN5VG9hMjdOMktKSGhVOFl2R3NZa1Y2TjdMSkhQM2VEeXQ3cHMyWm94azZYeG5FOVFYejh2cTlvYUc4b1pqR09teTJ6dE1xbEV5UmZIdFhJZzktZW82aVhmN3RFLVlLd1pZdmJKTmhJTVVtV1Nybmc3QkJZY191bDJmUGtUcmRubXY?oc=5"
+        }
+      ],
+      "parola_foto": "financial news"
+    },
+    "tecnologia": {
+      "id": "tecnologia",
+      "label": "Tecnologia",
+      "segments": [
+        {
+          "text": "L'intelligenza artificiale",
+          "type": "name",
+          "detail": "Riferito ai modelli e alle aziende coinvolte"
+        },
+        {
+          "text": "di Meta",
+          "type": "name",
+          "detail": "La tecnologia e l'azienda al centro dell'attenzione"
+        },
+        {
+          "text": "ha spopolato il mercato finanziario",
+          "type": "plain"
+        },
+        {
+          "text": "e ha creato un nuovo e potente attacco hacker",
+          "type": "plain"
+        },
+        {
+          "text": "messo in sicurezza da Anthropic",
+          "type": "plain"
+        },
+        {
+          "text": "sotto l'occhio vigile del governo italiano",
+          "type": "plain"
+        },
+        {
+          "text": "che ha bandito la gigafactory",
+          "type": "plain"
+        },
+        {
+          "text": "per Capodanno 2027",
+          "type": "date",
+          "detail": "Il periodo temporale chiave"
+        },
+        {
+          "text": "in un mondo sempre più interconnesso",
+          "type": "plain"
+        },
+        {
+          "text": "con droni e robot",
+          "type": "plain"
+        },
+        {
+          "text": "che cambiano la nostra realtà",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "L'automazione è la più grande invenzione della storia, ma solo se l'essere umano resta l'architetto.",
+      "autore": "Elena Mercuri",
+      "approfondimento": "L'IA di Meta ha sfidato le banche e la sicurezza informatica, ma Anthropic ha fermato l'attacco. L'Italia è in gara per una gigafactory, ma il governo vigila.",
+      "fonti": [
+        {
+          "nome": "Corriere della Sera",
+          "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNMmtIR3dnakdDTDlYZGliU3ZQQ2daR2lTWm5CUFo3bUJQWUQxM0ozNXhqOG1sZ2U5aldLV1pfbDdzMEJJQ1RWd0NNc2xadkhwcS13WlZQbHhEMnN4bjNRWVVYdDlTSmw4OXdVbVJYcHJ2V0kzb1FtNG1rcXlIa0V0LW5fSTZZRV81VEJNc2swVktNZGYyUC1CMC1ScXZMNU5kZk1hMDR3VDBfckt5NXluQkF0Tm04Y1NkMG9fN0t1NHZJOTQyMnRjQnRaUTcxaFRhWTFIX3pVQWhsQzF6R0Z1dG05aG92OUIxMG5XdDNRY3FHVXZOVFVGd3pJTzJoV282M3pCZk00VWpuMHVIUGlDZTNoTFlWM1lNcFdvRTV2T2VFc1hZX19FMmUtV3NWNFNlTTNZb3otdjJiUHMtUDRZcg?oc=5"
+        },
+        {
+          "nome": "Il Fatto Quotidiano",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlJLU25VMmdzYzFuSnhIbnZYWmw1UGJsc0VBTlktTXlPMzJBMmYtQ2loTXlsQmd2VFd0b1lUU3NpUkxxTFN1SG9LS3NJMjN4M3ZvRWo0R01Hd1VWU0dWX195VVpfQ2dhSzctTncxdUlPSHIzdUw4dTdWQVV5cHFDWmlydDFYWld5UDJabDEwY0wxOEZrLWJGSnNwSQ?oc=5"
+        },
+        {
+          "nome": "Focus.it",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQTDN2SlBHMkpYV1dRS05ZM2V0a19LbmxybFlYZ3g4NkNMN25iZmpSTnpaaG5EZE9QWGxFODBjaUFfU0ZGZjZ5RXVoSTRVOUZDYjlvU21mN0NfeEZ2eWxXQUlPQjl0dDJNaUZCeXl4RUx6VGwyM29hZndEODBJR0hJWVZ5R0s4NHNlRG55ODUzTTZhZkpSN1BNN2NmYTJwTEdQdGJNME43NW9UcnFsNXl3ZVgxZXI4Nlhpc3JuWEg5dDZ2SWJSMElHaF9sWThVUHpxQ09tZTI0OFN3Mnl6aFBGOUNYS18tbG8tcUI0aVQxSkhQTzlRNmFiVA?oc=5"
+        }
+      ],
+      "parola_foto": "technology future"
+    },
+    "sport": {
+      "id": "sport",
+      "label": "Sport",
+      "segments": [
+        {
+          "text": "Il calendario del tennis è stato dominato dal",
+          "type": "plain"
+        },
+        {
+          "text": "Six Kings Slam",
+          "type": "unusual",
+          "detail": "torneo esibizione di alto profilo"
+        },
+        {
+          "text": "dove",
+          "type": "plain"
+        },
+        {
+          "text": "Musetti",
+          "type": "name",
+          "detail": "campione italiano"
+        },
+        {
+          "text": "ha sconfitto",
+          "type": "plain"
+        },
+        {
+          "text": "Djokovic",
+          "type": "name",
+          "detail": "numero uno al mondo"
+        },
+        {
+          "text": "affermandosi come protagonista indiscusso.",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il talento vince solo chi sa farsi notare.",
+      "autore": "Elio Stiletto",
+      "approfondimento": "Il Six Kings Slam ha dimostrato come l'esibizione possa diventare un palcoscenico per nuove stelle del tennis.",
+      "fonti": [
+        {
+          "nome": "Sky TG24",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSE9Yck9ZdERRZE5HWUozOVRrVE9xQTVEZDhZTzBuZ2V0Sk85aGhQODdiQXY0djgzNklEaExjbXdDaTVqSGRzQU1GTHJXZGVKSVh6UEFNS3VfckZjYlFCdGs4aXZ2NE9HM1F1c0pjRm9oODRteUJNdXoxZDJsNDZLOHpEQmJMTmIwVnJsMkJTVm92WE9u?oc=5"
+        },
+        {
+          "nome": "la Repubblica",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVYyQ1U1a01KLTlkTmdhODZHX0lTc203Y04wVEg3Z0lfMlVhdW85Si1Ld2s2d0hFLTB4Y0dYcUl5dURWTFRfV19DdFYzZFRfeEV3UWx6SUhBTmljVWR2aGZsUTFCVHAzdGwxTXIyemd4NmRzelpUM0hkVWk5MGlRR1gxWm9NcnRNU3BiRndJZGFyYXpybDJHUlY4bndjcnB5b1o0cmNXVUVNWG9wTEE?oc=5"
+        }
+      ],
+      "parola_foto": "tennis court"
+    },
+    "gossip": {
+      "id": "gossip",
+      "label": "Gossip",
+      "segments": [
+        {
+          "text": "La Milano Fashion Week",
+          "type": "plain"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "Venezia 2026",
+          "type": "date",
+          "detail": "Riferimento alla Mostra del Cinema prevista per il 2026"
+        },
+        {
+          "text": "attraggono",
+          "type": "plain"
+        },
+        {
+          "text": "numerosi vip",
+          "type": "plain"
+        },
+        {
+          "text": "che",
+          "type": "plain"
+        },
+        {
+          "text": "vivono scandali e sfoggiano i loro look più esibiti",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La fama è una trappola che ti costringe a recitare per sempre.",
+      "autore": "Elena Rossi",
+      "approfondimento": "Il mondo dello spettacolo unisce eventi prestigiosi e scandali personali, creando un paradosso dove la vita privata diventa pubblico spettacolo.",
+      "fonti": [
+        {
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMGcySTQxLWVCRUpTN2k2N09Hc1BIYThSNVB5aGltRjU2bi0xYzNQaXYydGdwMVE3Zy1aUTIxWk5PUzJRUG05SHg3SWdkbmJsSzI3Z3VMc1MzVGx6NDNDLURubS1JaUFWcFF6WERzaFFpT0M0YkJ1aXU0bXJ0czZPdzRtWldFcU9STFQ3RENDNXAxQk12Y1dWZGxmX1RFVUJwbnhvREJzNU85aENBUE1qYmwwMGM2UQ?oc=5"
+        }
+      ],
+      "parola_foto": "fashion week"
+    },
+    "ambiente": {
+      "id": "ambiente",
+      "label": "Ambiente",
+      "segments": [
+        {
+          "text": "La crisi climatica si connette profondamente alla salute e alle emissioni militari, richiedendo una transizione sostenibile che coinvolga istituzioni e comunità locali, come dimostrano le iniziative europee e i festival ambientali.",
+          "type": "plain"
+        },
+        {
+          "text": "Deepdive",
+          "type": "deepdive",
+          "detail": "Il rapporto tra salute, ambiente e clima evidenzia come l'ecocidio e le emissioni belliche influenzino direttamente la nostra qualità di vita e i sistemi sanitari globali."
+        },
+        {
+          "text": "COP31",
+          "type": "date",
+          "detail": "Il vertice internazionale sul clima a Antalya pone l'accento su questioni cruciali per il futuro dell'ecosistema terrestre."
+        }
+      ],
+      "aforisma": "Cambiare clima non è un'opzione, è l'unica sopravvivenza possibile.",
+      "autore": "Elena Varesco",
+      "approfondimento": "La transizione necessaria deve unire gli sforzi globali, come la COP31, alle azioni concrete locali, per affrontare l'impatto delle guerre e delle emissioni sulla salute pubblica.",
+      "fontes": [
+        3,
+        4,
+        8,
+        17
+      ],
+      "fonti": [
+        {
+          "nome": "ARPAT",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9ScE45eGxuYnAtQlhSVmZ1al8yenZDZjBwSkNyd1MwXzAtSXdhWkZxdzNFalpNYWNtYkZIamNPTmZtT0FqMGNSWHpHWHJJYWFtSDFhUDNSTnpLRTdiVkpjN1Zpcw?oc=5"
+        },
+        {
+          "nome": "Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeDB4TXVHc3ZJaDY4RHhzZmNkQi10TFdoUnFLS2NRVmptenAzVmdBT1RoVWY1djA5bm04SVNmZUNpZHNQc0JNQWJZYU1icERqVVFsOWZ4NWlGUlo2TUZFWUl5VnFXVGYxWTVxcS1pWmxLZTFZRE9wVUlZczJOc2hWc054Yk9MaW9YclgzRXFBZm44SHBPRmlQMkRrVjdLakxSNzlLMGNoTktTZnBLSDEtR2xpamZvNG8xaE0wNlM3Y0JRcEQ4d3puclZLZ0VvNlJ3dzFuQWpR?oc=5"
+        },
+        {
+          "nome": "Scienza in rete",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBjNlZrR3I0OWJ3aVN6Q2xuSzZDcjlleGh0Vjl5VEFNX3BHZXFTd3ltN1U1bDU0LUNKNTV5Z2RfSVB3ZkNjS0lONll1WHlGY180Y0dDSzNfYjltQlB6TTdyOUVxSXBXa1hHdENwQnBkTUE5ak1uclVn?oc=5"
+        }
+      ],
+      "parola_foto": "climate summit"
+    },
+    "moda": {
+      "id": "moda",
+      "label": "Moda & Lifestyle",
+      "segments": [
+        {
+          "text": "La moda e il design si fondono sempre più strettamente, ispirando progetti di lusso e riscoprendo il passato con Archives RE-edited e Balenciaga, fino a dominare la Milano Design Week 2026, mentre gli studenti emergenti lanciano il futuro della stilistica in Fashion Graduate Italia 2026",
+          "type": "plain"
+        },
+        {
+          "text": "Milano Design Week 2026",
+          "type": "plain"
+        },
+        {
+          "text": "Fashion Graduate Italia 2026",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il lusso non è solo vestire, ma progettare un mondo.",
+      "autore": "Elara Vane",
+      "approfondimento": "Il confine tra moda e design si assottiglia sempre di più, generando spazi ibridi dove l'artigianato incontra la tecnologia. Allo stesso tempo, il passato, grazie a progetti come Archives RE-edited, continua a ispirare il design contemporaneo, rinnovandone il linguaggio.",
+      "fontasi": [
+        2,
+        4,
+        7,
+        15
+      ],
+      "fonti": [
+        {
+          "nome": "GazzettadiMilano.it",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXcxRlNfaHlscXRianY1d3hSdGNvXzJPTFpsMEV4X0taZVFiRzY4T25Tam8xZy00VHkwdnBEeVZZRXVOd1JxTkFRRnJnRGFxRVlmMVpGUlNLMElUdHhMbkhqTnBVemlZSWsxWnAxR0xoNjNVTFlBX19BTTgwZ1lnZlJyTjRUZXFydGtiUm0xeW94UjF0d2tYMmlsUFFYXzZFakpuaUs4S1FwQ091WWhadHJR?oc=5"
+        },
+        {
+          "nome": "Vogue Italia",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81RlJJelF4ZmVLdjNUU1lmN2FMczdPUnk4ODJPTE9TOF84UC03RS1OU3NZWDZmMy1qaHFuVXh5bDF3UUk0T29Rdk9ldHFYdFRISDVYZkpIbng5NTA?oc=5"
+        },
+        {
+          "nome": "Cosmopolitan",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdGo1Vi1iZmcxTmpkXzZYU0pxc0hRd0FCMFZkaWxGM193QjZqZkRRNG9mTVpyZ0NXeEtQUktocFpwWHQtajg2S2tLNnRnTXJocUxmN3p6dEEtSXhqSzA5bi10S1N5Z2lBQXhuanl3dnpJNm9tRWRUdmRCWEh1c09hRW1aa2xMM000aUZ0U21ZMlk4VTVrVk9OWGZUUTcxbXdJazkzVmdmbVdnY1VzMkRLdmZGQQ?oc=5"
+        }
+      ],
+      "parola_foto": "runway fashion"
+    },
+    "concettoplus": {
+      "id": "concettoplus",
+      "label": "Concètto+",
+      "segments": [
+        {
+          "text": "Il governo italiano",
+          "type": "plain"
+        },
+        {
+          "text": "Meloni",
+          "type": "name",
+          "detail": "Prime Minister Giorgia Meloni"
+        },
+        {
+          "text": "posticipa",
+          "type": "plain"
+        },
+        {
+          "text": "2027",
+          "type": "date",
+          "detail": "Elections in Italy"
+        },
+        {
+          "text": "e",
+          "type": "plain"
+        },
+        {
+          "text": "militari",
+          "type": "unusual",
+          "detail": "Arms deliveries context"
+        },
+        {
+          "text": "in Ucraina",
+          "type": "plain"
+        },
+        {
+          "text": "dando priorità",
+          "type": "plain"
+        },
+        {
+          "text": "ai grandi progetti",
+          "type": "deepdive",
+          "detail": "Strategic AI infrastructure"
+        },
+        {
+          "text": "mentre",
+          "type": "plain"
+        },
+        {
+          "text": "diventa",
+          "type": "plain"
+        },
+        {
+          "text": "meta",
+          "type": "name",
+          "detail": "Tech giant fined by EU"
+        },
+        {
+          "text": "di multe europee",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "Il potere si misura non per ciò che si concede, ma per ciò che si trattiene.",
+      "autore": "Aldo Volpi",
+      "approfondimento": "L'assegnazione delle risorse militari e digitali all'anno delle elezioni evidenzia un mutamento strategico. Al contempo, la federazione europea colpisce duramente i giganti tech italiani.",
+      "fonti": [
+        {
+          "nome": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZjVpYXE5SzlyamtPU0E2UDNjVWl3S3FrVVlZNDFDeDh1bmd5RWNOWVdidHRpUmlWY3ZjQzdIZGhMUlpXeHI3TTA4VkhNZXAxT0d1Z0Z4T2xGNEhnSXkxR09DSWJ5dzVqNjNFa0RXcFdtTlZ6bC1RUm1uTTl3YU9RMWp6dTdJNkVpZHFTUTdXZnZoUUdGejh0TlJhaWJVN2pCN2ZUblY5dVpEV3N4TWF3TXZ6Z0RRdw?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "UNITED24 Media",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSThFSkxla2w3ejd0aUFSVlozTVdkc1I4eG03X2RCQTFyTVVveEVObUlCTjI1VVdVbXJnVTE0Mk9ocDFHOEoxVW5FQ0VXWkg0S05QMmgtSTBnYkhCRTNqLWtzbmdLTnpPVW90SjdxTzZiRUVTenBTOS1MdGRFMzhXdWNsYjkwUVBtTzJwMXc4dGZacUZEZ1c0ODRuTndyQ0NyY3hBZEJBMzVhZmhKMXFVLU1nRDlOOER3ZjBFaDBfUjVid3EzTnVVcUxTYzZzemJCRkVzUw?oc=5",
+          "paese": "Stati Uniti"
+        },
+        {
+          "nome": "heise online",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZzE5N0xIZ3plUDM4MFlVMVlxSF9lZDg2TWpxRlltdFJXa0UyeUp2eGZTa0RjYnZDQTNaaUx0STR0U3JsX2o5aTVxN3J0Tkt3cmlrWGVxUGNsWHZBekNtTUpmTWsxTTV3YVFKVVpIU3VKZ3JNYW5rWm5QdUdKaUFvRzVwT3ZvTXUwc1JPVXJxeGNtYVE?oc=5",
+          "paese": "Germania"
+        },
+        {
+          "nome": "Spiegel",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQazlJV015ei1jcXNHN1B5REZId1dvSEpVTU1fS3NVS0lxb3E1VVRzVXBOaU9SZks4eEt1TUN0ai03Qll2WmlnSmgyNTRpbDZLVkpINVk4eDJWN25FZFAyTHpRYXhiYzliVGIzRll0SU1qaUgwOEpxUmQ5S2NpdmpiSjZGNEctT2NsOUdsdzJpN3cyTEc0YXpiYVRvWWRqUEVaMThyU05HallTemp1R3o5SG5ZMzJ4QXRUbzBGWA?oc=5",
+          "paese": "Germania"
+        }
+      ],
+      "parola_foto": "parliament session",
+      "paesi": [
+        "Stati Uniti",
+        "Regno Unito",
+        "Germania",
+        "Francia",
+        "Giappone"
+      ]
+    },
+    "cultura": {
+      "id": "cultura",
+      "label": "Cultura & Spettacolo",
+      "segments": [
+        {
+          "text": "Il cinema riscopre la felicità post-pandemia",
+          "type": "plain"
+        },
+        {
+          "text": "Capodanno",
+          "type": "date",
+          "detail": "Tempo di festa con Rai, concerti e TV a tutto volume"
+        },
+        {
+          "text": "conduce il grande spettacolo",
+          "type": "plain"
+        },
+        {
+          "text": "Vasco Rossi",
+          "type": "name",
+          "detail": "Il rocker anticipa una sorpresa per l'8 gennaio"
+        },
+        {
+          "text": "che unisce storie d'arte e intrattenimento",
+          "type": "plain"
+        }
+      ],
+      "aforisma": "La vera magia si ritrova dove l'emozione si fonde con la tradizione.",
+      "autore": "Elena Zaffina",
+      "approfondimento": "Il ritorno dei numeri record nel cinema segnala un cambiamento culturale positivo. L'attenzione si sposta verso produzioni che riscoprono il piacere di andare a vedere una pellicola in sala.",
+      "fonti": [
+        {
+          "nome": "Sentieri selvaggi",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNczFPZS1PTjB1bmdnZTBfR082c2ttbzNYZUZEeWtZb082cVlCY2tMS241SjlDRm9nV0pDWnhES1E2N3gwV2xnWlB6UUtmQ01WR0FwSUNnNEdCX3RaWGxrN3dKbjJyT1VoWkFqZm1QRm52c1hKa1ZEc0JxeEpMOWVUMm9EdjFyV09CVFp3dFhSYnQ?oc=5"
+        },
+        {
+          "nome": "Balarm.it",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNGhydGdER0VfcVVPejFZUE9WVjYybkZMQ2kzNG80ZU1QVnB4QUxwUmczdDBfcWVPdzA1YjZKaTk5c1dhZXJOWWRQdF9vSVVGZkE0RDN1YWRBSWpZaGFmUm9US2Eza2ttQWNNRVRVTnhqM2JfU0lNY2hzWXBNVDY5NzJVeGJTQ1pYZEhkTXB2YVdsMVhIQWpDa2RJcnFyNlRtUnJMYUZGS25GYWdaZkt3V1dwak5aUUpZbFpDUg?oc=5"
+        },
+        {
+          "nome": "Amica",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOMjNpdVdndUpuZXc2RUF2LUpRN0lHQ1c4ZS1FWnFQcXBpZUlSSldBWkkteng3WEQwMDhXNjIwTjQwREltQ2xEcmh1Z1hqLVdtR2QtVjlfS0tDRjF0UnpYLWtCbHl4cThydnVaMHhpXzhnRzVrUjBTMC1WNHJiUXNPNXZ3V3AxOUR2bUFJV0RONElqdjJTejhCZnE3d1BCTzlqQXlHZGZsWjJhUHZWV2hucTE2dFREQmFlM3Nsaw?oc=5"
+        },
+        {
+          "nome": "RaiNews",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSFhCSFpxbkptWkpLR0Y5R2tleEpkSFBRcm9rMUtMV0QzYlUwN3I2TzJneWJ6UTFWTS1XTTIyQ1UtOUhQbEpZbGhuU3lScGhyNzZsTXNTZzhjRFFPakhWaEQxMGFITi0wTl9FSXRMZ1FnSHRRMXpBbndZZjhkdk5wS2o4MTdmcGw3MnFUc3UySUNRaFhrTmYtSFowclh6bTZpS1pYVEh0eUloX2g2NEoyT0xPVzdWbWU2R0IybjU4cXZlNEwtM2fSAcsBQVVfeXFMTVRNMm9tVkhaN2NaQTdac0NaWi1qOGVTRVpZYWdpUnFkaW9UUUJhZ3NEVURjSkdUMjdGdTJOWU9KaXBZZVFrOElTaWxuT1dxZzNMWlNNVDA5ekNPTzdCSGtRaUFtSXEwaFdxQ1RvZzVBWFNXbUprcTNwMVZyNm9yM0lFYm16TXpodVNqbEhBejNJME91SFNHLW5TZ0xwVHU3S04wd0U2TjJGSjVUQjc5WVJfbjYyZWJnU0hQR1F4VktJSFg2SHduOTMzSEk?oc=5"
+        }
+      ],
+      "parola_foto": "candle lights celebration"
+    }
+  }
+}
